@@ -1,14 +1,14 @@
 {
-  "name": "Journal de Bord — Cap sur l'anglais",
-  "short_name": "Logbook",
+  "name": "Bilingue — apprendre l'anglais",
+  "short_name": "Bilingue",
   "description": "Apprendre l'anglais de zéro jusqu'au niveau C2, hors ligne.",
   "lang": "fr",
   "start_url": "./#/",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#e9dab7",
-  "theme_color": "#e9dab7",
+  "background_color": "#F6F5FA",
+  "theme_color": "#F6F5FA",
   "icons": [
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },

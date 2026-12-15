@@ -6,13 +6,13 @@ export const EXAM_PASS = 0.75;  // score minimal à l'examen de niveau
 
 /** Étapes d'une unité, dans l'ordre pédagogique. `min` = durée estimée en minutes. */
 export const STEPS = [
-  { id: 'vocab', label: 'Vocabulaire', min: 6, icon: 'chest' },
-  { id: 'lesson', label: 'Leçon', min: 7, icon: 'quill' },
-  { id: 'dialogue', label: 'Dialogue', min: 5, icon: 'parrot' },
-  { id: 'practice', label: 'Exercices', min: 7, icon: 'anchor' },
-  { id: 'pron', label: 'Prononciation', min: 4, icon: 'shell' },
-  { id: 'task', label: 'À toi de parler & d’écrire', min: 6, icon: 'bottle' },
-  { id: 'test', label: 'Épreuve', min: 6, icon: 'seal' },
+  { id: 'vocab', label: 'Vocabulaire', min: 6, icon: 'cards' },
+  { id: 'lesson', label: 'Leçon', min: 7, icon: 'book' },
+  { id: 'dialogue', label: 'Dialogue', min: 5, icon: 'chat' },
+  { id: 'practice', label: 'Exercices', min: 7, icon: 'bolt' },
+  { id: 'pron', label: 'Prononciation', min: 4, icon: 'wave' },
+  { id: 'task', label: 'À toi de parler & d’écrire', min: 6, icon: 'pen' },
+  { id: 'test', label: 'Épreuve', min: 6, icon: 'medal' },
 ];
 
 export const emptyProgress = () => ({ units: {}, levels: {} });

@@ -1,19 +1,20 @@
-# Logbook : le journal de bord de l'anglais
+# Bilingue : apprendre l'anglais
 
 Application web installable (PWA) pour apprendre l'anglais britannique et américain de zéro jusqu'au C2. Elle est faite pour un usage personnel, d'abord sur iPhone et iPad. Elle n'a pas de compte ni de serveur : tout reste sur l'appareil et elle fonctionne hors ligne.
 
 ## Ce que contient l'appli
 
-- **Cap** : la séance du jour, composée selon le temps dont tu disposes. Elle enchaîne les révisions espacées, les récifs (tes erreurs), l'étape suivante de ton unité, puis de l'écoute et de l'oral.
-- **Carte** : 7 îles (A0 à C2) et 130 unités, à faire dans l'ordre. Une unité est validée à 80 % à l'épreuve, un niveau à 75 % à l'examen.
-- **Le pourquoi** (accessible depuis la Carte) : un diagnostic de 62 questions sur 31 points de grammaire, du A1 au B2. Pour chaque question, tu choisis la phrase, tu indiques si tu étais sûr, hésitant ou si tu as répondu au hasard, puis tu choisis la raison. Chaque point reçoit un profil : maîtrisé, intuition solide (juste et sûr, sans savoir l'expliquer), fragile, à apprendre ou erreur ancrée. Chaque point a sa fiche : la logique, une image mentale, le piège du francophone, des exemples, puis un entraînement « la phrase, puis la raison » qui revient en révision. Les unités A0/A1 dont la grammaire est solide peuvent être validées directement.
-- **Coffre** : tout ton vocabulaire avec l'API (alphabet phonétique) US et UK, l'audio, des phrases de locuteurs natifs et le dictionnaire.
-- **Atelier** : pratique libre (« Pourquoi ? » pour faire expliquer une phrase, dictées, shadowing, thème, paires minimales, écriture corrigée, jeux de rôle avec Claude, immersion).
-- **Journal** : statistiques, assiduité, prévisions de révision, réglages, sauvegarde et restauration.
+L'interface tient en 4 onglets, avec un thème clair, sombre ou automatique (réglable dans Profil).
+
+- **Aujourd'hui** : la séance du jour, composée selon le temps dont tu disposes. Elle enchaîne les révisions espacées, tes erreurs à reprendre, l'étape suivante de ton unité, puis de l'écoute et de l'oral.
+- **Parcours** : 7 niveaux (A0 à C2) et 130 unités, à faire dans l'ordre. Une unité est validée à 80 % à l'épreuve, un niveau à 75 % à l'examen.
+- **Le pourquoi** (deuxième volet de Parcours) : un diagnostic de 62 questions sur 31 points de grammaire, du A1 au B2. Pour chaque question, tu choisis la phrase, tu indiques si tu étais sûr, hésitant ou si tu as répondu au hasard, puis tu choisis la raison. Chaque point reçoit un profil : maîtrisé, intuition solide (juste et sûr, sans savoir l'expliquer), fragile, à apprendre ou erreur ancrée. Chaque point a sa fiche : la logique, une image mentale, le piège du francophone, des exemples, puis un entraînement « la phrase, puis la raison » qui revient en révision. Les unités A0/A1 dont la grammaire est solide peuvent être validées directement.
+- **Pratique** : les révisions, puis la pratique libre (« Pourquoi ? » pour faire expliquer une phrase, erreurs à reprendre, dictées, shadowing, thème, paires minimales, écriture corrigée, jeux de rôle avec Claude, immersion) et **Mes mots** : tout ton vocabulaire avec l'API (alphabet phonétique) US et UK, l'audio, des phrases de locuteurs natifs et le dictionnaire.
+- **Profil** : statistiques, assiduité, prévisions de révision, réglages (apparence, sons, voix), sauvegarde et restauration.
 
 Chaque unité comporte 7 étapes : vocabulaire, leçon, dialogue, exercices, prononciation, production (oral et écrit), puis l'épreuve.
 
-**Contenu rédigé à ce jour : A0 (8 unités) et A1 (18 unités).** Les niveaux suivants apparaissent déjà sur la carte (unités marquées d'un sablier) et seront rédigés au fur et à mesure.
+**Contenu rédigé à ce jour : A0 (8 unités) et A1 (18 unités).** Les niveaux suivants apparaissent déjà dans le parcours (unités marquées « bientôt ») et seront rédigés au fur et à mesure.
 
 ## Essayer en local
 
@@ -31,7 +32,7 @@ Puis ouvrir http://localhost:8080. Le service worker et le micro exigent `localh
 
 ## Sauvegarde
 
-Les données sont dans IndexedDB, sur l'appareil. Exporte régulièrement un fichier depuis **Journal › Sauvegarde** (dans Fichiers ou iCloud Drive). Ce fichier sert aussi à passer d'un appareil à l'autre.
+Les données sont dans IndexedDB, sur l'appareil. Exporte régulièrement un fichier depuis **Profil › Sauvegarde** (dans Fichiers ou iCloud Drive). Ce fichier sert aussi à passer d'un appareil à l'autre.
 
 ## Développement
 

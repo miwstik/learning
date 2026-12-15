@@ -29,7 +29,7 @@ export async function finishStep(unitId, stepId, { score = 1, grades = {} } = {}
   const unit = C.getUnit(unitId);
   const before = unitProgress(state.progress, unitId);
   await setProgress(completeStep(state.progress, unitId, stepId, { score }));
-  // Les mots entrent dans le coffre après la découverte ; la grammaire après les exercices.
+  // Les mots entrent en révision après la découverte ; la grammaire après les exercices.
   if (stepId === 'vocab') {
     // Mot raté pendant l'entraînement : première révision dès demain.
     const g = Object.fromEntries(Object.entries(grades).map(([id, n]) => [id, n <= 1 ? 2 : n]));
@@ -71,8 +71,8 @@ export function runUnitSeries(unitId, stepId, done) {
     return runPlayer({
       title: 'Épreuve', items: unitTest(unit), mode: 'test', doneLabel: 'Retour à l’unité',
       summary: r => r.score >= UNIT_PASS
-        ? html`<p class="center stamp good">Unité validée</p><p class="center">Seuil : ${Math.round(UNIT_PASS * 100)} %. Les mots et la grammaire de l'unité restent dans tes révisions.</p>`
-        : html`<p class="center stamp bad">Pas encore</p><p class="center">Il faut ${Math.round(UNIT_PASS * 100)} %. Revois la leçon et les points ci-dessous, puis retente : les questions changent à chaque fois.</p>`,
+        ? html`<p class="center stamp good">Unité validée</p><p class="center small muted">Seuil : ${Math.round(UNIT_PASS * 100)} %. Les mots et la grammaire de l'unité restent dans tes révisions.</p>`
+        : html`<p class="center stamp bad">Pas encore</p><p class="center small muted">Il faut ${Math.round(UNIT_PASS * 100)} %. Revois la leçon et les points ci-dessous, puis retente : les questions changent à chaque fois.</p>`,
       onDone: async r => { if (r) await finishStep(unitId, 'test', { score: r.score }); done?.(r); },
     });
   }
@@ -116,8 +116,8 @@ export function startPointDrill(pointId, done) {
   return runPlayer({
     title: p.title, items, mode: 'learn', doneLabel: 'Retour au point',
     summary: r => r.score >= 0.8
-      ? html`<p class="center stamp good">Point maîtrisé</p><p class="center">Ces questions reviendront dans tes révisions pour que la règle tienne dans le temps.</p>`
-      : html`<p class="center stamp bad">Pas encore</p><p class="center">Relis la logique et le piège, puis recommence : il faut 80 %, phrase <b>et</b> raison justes.</p>`,
+      ? html`<p class="center stamp good">Point maîtrisé</p><p class="center small muted">Ces questions reviendront dans tes révisions pour que la règle tienne dans le temps.</p>`
+      : html`<p class="center stamp bad">Pas encore</p><p class="center small muted">Relis la logique et le piège, puis recommence : il faut 80 %, phrase <b>et</b> raison justes.</p>`,
     onDone: async r => {
       if (r) {
         await recordPointTraining(pointId, r.score);
@@ -149,14 +149,14 @@ export function startReview({ count = 30, ahead = false, done } = {}) {
     const item = C.itemForCard(c.id, state.custom);
     if (item) items.push(reviewExercise(c, item));
   }
-  if (!items.length) { toast('Rien à réviser pour l’instant. Bon vent !'); return null; }
+  if (!items.length) { toast('Rien à réviser pour l’instant.'); return null; }
   return runPlayer({
     title: 'Révisions', items: shuffle(items), mode: 'review',
     onDone: r => { if (r) markBlock({ kind: 'review' }); done?.(r); },
   });
 }
 
-// ---------- Récifs ----------
+// ---------- Erreurs à reprendre ----------
 export function reefList() {
   return Object.values(state.errors).sort((a, b) => b.count - a.count || a.last - b.last);
 }
@@ -164,10 +164,10 @@ export function startReefs({ count = 10, done } = {}) {
   const now = Date.now();
   // On ne repropose pas une erreur vue il y a moins de 2 heures (pour un vrai rappel).
   const list = reefList().filter(e => now - e.last > 2 * 3600_000).slice(0, count);
-  if (!list.length) { toast('Aucun récif à contourner pour le moment.'); return null; }
+  if (!list.length) { toast('Aucune erreur à reprendre pour le moment.'); return null; }
   const items = list.map(e => ({ ...e.item, id: e.key, ref: null, tiles: e.item.t === 'order' ? shuffle(e.item.a[0].replace(/[.!?]+$/, '').split(/\s+/)) : undefined }));
   return runPlayer({
-    title: 'Récifs', items, mode: 'reefs',
+    title: 'Erreurs', items, mode: 'reefs',
     onDone: r => { if (r) markBlock({ kind: 'reefs' }); done?.(r); },
   });
 }
@@ -242,10 +242,10 @@ export async function startExam(levelId, done) {
   const units = await C.loadLevel(levelId);
   const level = C.getCurriculum().levels.find(l => l.id === levelId);
   return runPlayer({
-    title: `Examen ${level.cefr}`, items: levelExam(units), mode: 'test', doneLabel: 'Retour à la carte',
+    title: `Examen ${level.cefr}`, items: levelExam(units), mode: 'test', doneLabel: 'Retour au parcours',
     summary: r => r.score >= EXAM_PASS
-      ? html`<p class="center stamp good">${level.cefr} validé</p><p class="center">Cap sur l'île suivante !</p>`
-      : html`<p class="center stamp bad">Pas encore</p><p class="center">Il faut ${Math.round(EXAM_PASS * 100)} %. Fais tes révisions quelques jours, puis retente.</p>`,
+      ? html`<p class="center stamp good">${level.cefr} validé</p><p class="center muted">Le niveau suivant est ouvert.</p>`
+      : html`<p class="center stamp bad">Pas encore</p><p class="center small muted">Il faut ${Math.round(EXAM_PASS * 100)} %. Fais tes révisions quelques jours, puis retente.</p>`,
     onDone: async r => {
       if (r) {
         await setProgress(completeExam(state.progress, levelId, r.score));

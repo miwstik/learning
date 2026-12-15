@@ -33,43 +33,46 @@ export function renderUnit(view, unitId) {
   const cur = C.getCurriculum();
   const st = unitState(cur, state.progress, unitId, C.isAvailable);
   if (!unit || st === 'planned') {
-    return mount(view, html`${backBar('#/carte', 'Carte')}
-      <section class="page"><p class="kicker">${o.levelName}</p><h1 class="title-en" lang="en">${o.en}</h1><h2 class="title-fr">${o.fr}</h2>
-      <div class="paper-card"><p>${icon('hourglass')} Cette unité est sur la carte mais son contenu n'est pas encore rédigé.</p>
-      <p class="small muted">Au programme : ${o.g} · ${o.l} · prononciation : ${o.p}.</p></div></section>`);
+    return mount(view, html`${backBar('#/parcours', 'Parcours')}
+      <section class="page"><p class="eyebrow">${o.levelName}</p><h1 class="title-en" lang="en">${o.en}</h1><h2 class="title-fr">${o.fr}</h2>
+      <div class="card"><h3>${icon('clock')} Bientôt disponible</h3><p class="small muted">Le contenu de cette unité n'est pas encore rédigé. Au programme : ${o.g} · ${o.l} · prononciation : ${o.p}.</p></div></section>`);
   }
   if (st === 'locked') {
-    return mount(view, html`${backBar('#/carte', 'Carte')}
-      <section class="page"><h1 class="title-en" lang="en">${o.en}</h1><div class="paper-card">${icon('lock')} Valide d'abord l'unité précédente : le parcours se suit dans l'ordre.</div></section>`);
+    return mount(view, html`${backBar('#/parcours', 'Parcours')}
+      <section class="page"><h1 class="title-en" lang="en">${o.en}</h1><div class="card"><h3>${icon('lock')} Pas encore ouverte</h3><p class="small muted">Valide d'abord l'unité précédente : le parcours se suit dans l'ordre.</p></div></section>`);
   }
   const p = unitProgress(state.progress, unitId);
   const next = nextStep(state.progress, unitId);
+  const nextLabel = STEPS.find(x => x.id === next)?.label;
   mount(view, html`
-    ${backBar('#/carte', 'Carte')}
+    ${backBar('#/parcours', 'Parcours')}
     <section class="page unit-page">
-      <p class="kicker">${o.levelName} · ${unitId.toUpperCase()} ${o.pro ? html`<span class="badge pro">pro</span>` : ''}</p>
-      <h1 class="title-en" lang="en">${o.en}</h1>
-      <h2 class="title-fr">${o.fr}</h2>
-      <p class="goal">${icon('compass')} ${unit.goal}</p>
-      <ol class="route">
+      <header class="head">
+        <p class="eyebrow">${o.levelName} · ${unitId.toUpperCase()} ${o.pro ? html`<span class="badge pro">pro</span>` : ''}</p>
+        <h1 class="title-en" lang="en">${o.en}</h1>
+        <p class="title-fr">${o.fr}</p>
+        <p class="unit-goal">${icon('target')} ${unit.goal}</p>
+        ${next && stepOpen(unitId, next) ? html`<a class="btn big block" href="#/unite/${unitId}/${next}">${Object.keys(p.steps).length ? 'Continuer' : 'Commencer'} · ${nextLabel} ${icon('arrow')}</a>` : ''}
+        ${p.done ? html`<p class="stamp good">${icon('check')} Unité validée</p>` : ''}
+      </header>
+      <ol class="card list route">
         ${STEPS.map((s, i) => {
           const done = !!p.steps[s.id];
           const open = stepOpen(unitId, s.id);
           const isNext = s.id === next;
           return html`<li class="route-step ${done ? 'done' : ''} ${isNext ? 'next' : ''} ${open ? '' : 'locked'}">
             <a href="${open ? `#/unite/${unitId}/${s.id}` : '#'}" data-step="${s.id}" ${open ? '' : raw('aria-disabled="true"')}>
-              <span class="route-mark">${done ? icon('check', 'mark-x') : open ? icon(s.icon) : icon('lock')}</span>
+              <span class="route-mark">${done ? icon('check') : open ? icon(s.icon) : icon('lock')}</span>
               <span class="route-label"><b>${s.label}</b><small>${s.id === 'test' && p.best ? `meilleur score ${Math.round(p.best * 100)} %` : `~${s.min} min`}</small></span>
               ${isNext ? html`<span class="route-go">${icon('next')}</span>` : ''}
             </a></li>`;
         })}
       </ol>
-      ${p.done ? html`<p class="stamp good center">Unité validée</p>` : ''}
-      <div class="paper-card">
-        <h3>${icon('parrot')} Pour aller plus loin</h3>
-        <p class="small">Fais une vraie conversation sur ce thème avec Claude (dans ton abonnement, gratuit en plus) : le prompt est copié, il te reste à le coller.</p>
-        <button class="btn ghost" data-roleplay>${icon('copy')} Jeu de rôle avec Claude</button>
-      </div>
+      <section class="card">
+        <h3>${icon('chat')} Pour aller plus loin</h3>
+        <p class="small muted">Fais une vraie conversation sur ce thème avec Claude : le prompt est copié, il te reste à le coller.</p>
+        <button class="btn ghost block" data-roleplay>${icon('copy')} Jeu de rôle avec Claude</button>
+      </section>
     </section>`);
   $$('[aria-disabled]', view).forEach(a => a.onclick = e => { e.preventDefault(); toast('Termine d’abord l’étape précédente.'); });
   $('[data-roleplay]', view).onclick = async () => {
@@ -81,7 +84,7 @@ export function renderUnit(view, unitId) {
 export function renderStep(view, unitId, stepId) {
   const unit = C.getUnit(unitId);
   if (!unit || !stepOpen(unitId, stepId)) return go(`#/unite/${unitId}`);
-  // Retour : à la séance du jour si l'étape a été lancée depuis « Cap du jour », sinon à l'unité.
+  // Retour : à la séance du jour si l'étape a été lancée depuis « Aujourd'hui », sinon à l'unité.
   const back = () => {
     if (session.returnTo === `${unitId}/${stepId}`) { session.returnTo = null; go('#/'); }
     else go(`#/unite/${unitId}`);
@@ -105,8 +108,8 @@ function vocabStep(view, unit, back) {
     mount(view, html`
       ${backBar(`#/unite/${unit.id}`, unit.en)}
       <section class="page">
-        <p class="kicker">Vocabulaire · ${i + 1}/${words.length}</p>
-        <article class="word-card">
+        <p class="eyebrow">Vocabulaire · ${i + 1}/${words.length}</p>
+        <article class="card word-card">
           <p class="word" lang="en">${v.en}</p>
           <p class="ipa" aria-live="polite"></p>
           <div class="audio-row">
@@ -119,12 +122,12 @@ function vocabStep(view, unit, back) {
           ${v.ex ? html`<div class="example"><button class="say-line" data-line="${v.ex}">${icon('speaker')}</button><div><p lang="en">${v.ex}</p><p class="small muted">${v.exFr ?? ''}</p></div></div>` : ''}
         </article>
         <div class="row nav-row">
-          <button class="btn ghost" data-prev ${i === 0 ? raw('disabled') : ''}>${icon('back')}</button>
+          <button class="btn ghost big" data-prev ${i === 0 ? raw('disabled') : ''} aria-label="Mot précédent">${icon('back')}</button>
           ${i < words.length - 1
-            ? html`<button class="btn grow" data-next>Mot suivant ${icon('next')}</button>`
-            : html`<button class="btn grow" data-drill>S'entraîner sur ces ${words.length} mots</button>`}
+            ? html`<button class="btn grow big" data-next>Mot suivant ${icon('arrow')}</button>`
+            : html`<button class="btn grow big" data-drill>S'entraîner sur ces ${words.length} mots ${icon('bolt')}</button>`}
         </div>
-        <details class="all-words"><summary>Voir toute la liste</summary>
+        <details class="card all-words"><summary>Voir toute la liste</summary>
           <ul>${words.map((w, k) => html`<li><button class="link" data-goto="${k}" lang="en">${w.en}</button> — ${w.fr}</li>`)}</ul></details>
       </section>`);
     $$('[data-acc]', view).forEach(b => b.onclick = () => speech.speak(v.en, { accent: b.dataset.acc || undefined }));
@@ -145,9 +148,9 @@ function vocabStep(view, unit, back) {
 function lessonBlock(b) {
   if (b.h) return html`<h2 class="lesson-h">${b.h}</h2>`;
   if (b.p) return html`<p>${rich(b.p)}</p>`;
-  if (b.rule) return html`<aside class="note-box rule"><b>Règle</b><p>${rich(b.rule)}</p></aside>`;
-  if (b.tip) return html`<aside class="note-box tip"><b>Astuce</b><p>${rich(b.tip)}</p></aside>`;
-  if (b.trap) return html`<aside class="note-box trap"><b>Piège du francophone</b><p>${rich(b.trap)}</p></aside>`;
+  if (b.rule) return html`<aside class="note-box rule"><b>${icon('key')} Règle</b><p>${rich(b.rule)}</p></aside>`;
+  if (b.tip) return html`<aside class="note-box tip"><b>${icon('bulb')} Astuce</b><p>${rich(b.tip)}</p></aside>`;
+  if (b.trap) return html`<aside class="note-box trap"><b>${icon('warning')} Piège du francophone</b><p>${rich(b.trap)}</p></aside>`;
   if (b.ukus) return html`<aside class="note-box ukus"><b>${flag('uk')} ${flag('us')}</b><p>${rich(b.ukus)}</p></aside>`;
   if (b.table) return html`<div class="table-wrap"><table>
     ${b.head ? html`<thead><tr>${b.head.map(c => html`<th>${rich(c)}</th>`)}</tr></thead>` : ''}
@@ -161,10 +164,10 @@ function lessonStep(view, unit, back) {
   mount(view, html`
     ${backBar(`#/unite/${unit.id}`, unit.en)}
     <article class="page lesson">
-      <p class="kicker">Leçon · ${o.g}</p>
+      <p class="eyebrow">Leçon · ${o.g}</p>
       <h1 class="title-en" lang="en">${o.en}</h1>
       ${unit.lesson.map(lessonBlock)}
-      <div class="end-actions"><button class="btn grow" data-done>J'ai compris ${icon('check')}</button></div>
+      <div class="end-actions"><button class="btn big grow" data-done>J'ai compris ${icon('check')}</button></div>
     </article>`);
   $$('[data-line]', view).forEach(b => b.onclick = () => speech.speak(b.dataset.line));
   $('[data-done]', view).onclick = async () => { await finishStep(unit.id, 'lesson'); back(); };
@@ -181,7 +184,7 @@ function dialogueStep(view, unit, back) {
     mount(view, html`
       ${backBar(`#/unite/${unit.id}`, unit.en)}
       <section class="page dialogue">
-        <p class="kicker">Dialogue</p>
+        <p class="eyebrow">Dialogue</p>
         <h1 class="title-en" lang="en">${d.title}</h1>
         <p class="scene">${d.scene}</p>
         <ol class="method">
@@ -190,7 +193,7 @@ function dialogueStep(view, unit, back) {
           <li>Répète chaque réplique (shadowing).</li>
         </ol>
         <div class="row wrap">
-          <button class="btn" data-playall>${icon('play')} Tout écouter</button>
+          <button class="btn small" data-playall>${icon('play')} Tout écouter</button>
           <button class="btn ghost small" data-toggle-text>${icon('eye')} ${hidden ? 'Afficher le texte' : 'Masquer le texte'}</button>
           <button class="btn ghost small" data-toggle-fr>${showFr ? 'Masquer' : 'Afficher'} le français</button>
         </div>
@@ -200,7 +203,7 @@ function dialogueStep(view, unit, back) {
             <button class="bubble" data-k="${k}"><span lang="en">${l.en}</span>${showFr ? html`<small>${l.fr}</small>` : ''}</button></li>`)}
         </ul>
         <div class="end-actions column">
-          <button class="btn grow" data-shadow>${icon('mic')} Shadowing : répéter les répliques</button>
+          <button class="btn big grow" data-shadow>${icon('mic')} Répéter les répliques</button>
           <button class="btn ghost" data-done>Terminer l'étape</button>
         </div>
       </section>`);
@@ -239,7 +242,7 @@ function pronStep(view, unit, back) {
   mount(view, html`
     ${backBar(`#/unite/${unit.id}`, unit.en)}
     <section class="page pron">
-      <p class="kicker">Prononciation · ${p.focus}</p>
+      <p class="eyebrow">Prononciation · ${p.focus}</p>
       <h1 class="title-fr">${p.title}</h1>
       <p>${rich(p.explain)}</p>
       <h3>Écoute et répète</h3>
@@ -247,10 +250,10 @@ function pronStep(view, unit, back) {
         <span class="pw-acc"><button data-w="${w}" data-acc="us">${flag('us')}</button><button data-w="${w}" data-acc="uk">${flag('uk')}</button></span></div>`)}</div>
       ${p.pairs?.length ? html`<h3>Paires minimales</h3><p class="small muted">Deux mots qui ne diffèrent que par un son : entraîne ton oreille.</p>
         <ul class="pairs">${p.pairs.map(([a, b]) => html`<li><button data-w="${a}" lang="en">${a}</button><span>/</span><button data-w="${b}" lang="en">${b}</button></li>`)}</ul>` : ''}
-      ${p.tip ? html`<aside class="note-box tip"><b>Astuce</b><p>${rich(p.tip)}</p></aside>` : ''}
+      ${p.tip ? html`<aside class="note-box tip"><b>${icon('bulb')} Astuce</b><p>${rich(p.tip)}</p></aside>` : ''}
       <p class="small"><a href="https://youglish.com/search/${encodeURIComponent(p.words[0])}/english" target="_blank" rel="noopener">${icon('globe')} Entendre « ${p.words[0]} » dans de vraies vidéos (YouGlish)</a></p>
       <div class="end-actions column">
-        <button class="btn grow" data-game>${p.pairs?.length ? 'Jeu d’écoute puis répétition' : 'Répéter les phrases'}</button>
+        <button class="btn big grow" data-game>${p.pairs?.length ? 'Jeu d’écoute puis répétition' : 'Répéter les phrases'} ${icon('arrow')}</button>
       </div>
     </section>`);
   $$('[data-w]', view).forEach(b => b.onclick = () => speech.speak(b.dataset.w, { accent: b.dataset.acc || undefined }));
@@ -275,27 +278,27 @@ function taskStep(view, unit, back) {
   mount(view, html`
     ${backBar(`#/unite/${unit.id}`, unit.en)}
     <section class="page task">
-      <p class="kicker">À toi !</p>
+      <p class="eyebrow">À toi</p>
       <h1 class="title-fr">Parler & écrire</h1>
-      <div class="paper-card">
+      <div class="card">
         <h3>${icon('mic')} À l'oral</h3>
         <p>${t.speak}</p>
-        ${speech.recorderAvailable() ? html`<button class="btn" data-rec>${icon('mic')} M'enregistrer</button><div class="rec-out"></div>` : html`<p class="small muted">Parle à voix haute : l'enregistrement n'est pas disponible sur cet appareil.</p>`}
+        ${speech.recorderAvailable() ? html`<button class="btn ghost" data-rec>${icon('mic')} M'enregistrer</button><div class="rec-out"></div>` : html`<p class="small muted">Parle à voix haute : l'enregistrement n'est pas disponible sur cet appareil.</p>`}
       </div>
-      <div class="paper-card">
-        <h3>${icon('quill')} À l'écrit</h3>
+      <div class="card">
+        <h3>${icon('pen')} À l'écrit</h3>
         <p>${t.write}</p>
         <textarea class="writing" lang="en" rows="6" autocapitalize="sentences" spellcheck="false" placeholder="Écris en anglais…"></textarea>
         <div class="row wrap">
-          <button class="btn" data-check>Vérifier (LanguageTool)</button>
-          <button class="btn ghost small" data-claude>${icon('copy')} Correction détaillée par Claude</button>
+          <button class="btn small" data-check>${icon('check')} Vérifier</button>
+          <button class="btn ghost small" data-claude>${icon('copy')} Correction par Claude</button>
         </div>
         <div class="lt-out" aria-live="polite"></div>
         ${t.checklist ? html`<ul class="checklist">${t.checklist.map(c => html`<li><label><input type="checkbox"> ${c}</label></li>`)}</ul>` : ''}
         <details><summary>Voir un modèle</summary><pre class="model" lang="en">${t.model}</pre>
           <button class="btn ghost small" data-model>${icon('speaker')} Écouter le modèle</button></details>
       </div>
-      <div class="end-actions"><button class="btn grow" data-done>Terminer l'étape ${icon('check')}</button></div>
+      <div class="end-actions"><button class="btn big grow" data-done>Terminer l'étape ${icon('check')}</button></div>
     </section>`);
   const area = $('.writing', view);
   const draftKey = `draft:${unit.id}`;
@@ -344,7 +347,7 @@ function taskStep(view, unit, back) {
 
 /** Texte avec les problèmes surlignés + liste de suggestions LanguageTool. */
 export function renderMatches(text, matches) {
-  if (!matches.length) return html`<p class="good-text">${icon('check')} Aucune erreur détectée. Bravo ! (Un correcteur ne voit pas tout : compare aussi au modèle.)</p>`;
+  if (!matches.length) return html`<p class="good-text">${icon('check')} Aucune erreur détectée.</p><p class="small muted">Un correcteur ne voit pas tout : compare aussi au modèle.</p>`;
   let out = '', pos = 0;
   matches.forEach((m, k) => {
     out += escapeText(text.slice(pos, m.offset));

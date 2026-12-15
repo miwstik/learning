@@ -1,6 +1,6 @@
 // Service worker : l'application fonctionne entièrement hors ligne après la première visite.
 // La liste SHELL et VERSION sont générées par tools/build-sw.mjs.
-const VERSION = '8dea9d5707';
+const VERSION = '35b490b261';
 const SHELL = [
   "./",
   "index.html",
@@ -22,25 +22,17 @@ const SHELL = [
   "js/services/web.js",
   "js/ui/dom.js",
   "js/ui/flows.js",
+  "js/ui/fx.js",
   "js/ui/icons.js",
   "js/ui/player.js",
   "js/ui/router.js",
-  "js/ui/screens/atelier.js",
-  "js/ui/screens/chest.js",
   "js/ui/screens/grammar.js",
-  "js/ui/screens/journal.js",
-  "js/ui/screens/map.js",
+  "js/ui/screens/path.js",
+  "js/ui/screens/practice.js",
+  "js/ui/screens/profile.js",
   "js/ui/screens/today.js",
   "js/ui/screens/unit.js",
-  "fonts/eb-garamond-latin-400-italic.woff2",
-  "fonts/eb-garamond-latin-400-normal.woff2",
-  "fonts/eb-garamond-latin-600-italic.woff2",
-  "fonts/eb-garamond-latin-600-normal.woff2",
-  "fonts/homemade-apple-latin-400-normal.woff2",
-  "fonts/im-fell-english-latin-400-italic.woff2",
-  "fonts/im-fell-english-latin-400-normal.woff2",
-  "fonts/im-fell-english-sc-latin-400-normal.woff2",
-  "fonts/pirata-one-latin-400-normal.woff2",
+  "js/ui/screens/words.js",
   "icons/icon.svg",
   "icons/apple-touch-icon.png",
   "icons/icon-192.png",

@@ -1,4 +1,4 @@
-// Le Coffre : tout le vocabulaire appris, sa solidité en mémoire, et une fiche par mot
+// Mes mots : tout le vocabulaire appris, sa solidité en mémoire, et une fiche par mot
 // (prononciations, exemples natifs, définitions anglaises, liens utiles).
 
 import { html, raw, mount, $, $$, sheet, toast, confirmBox } from '../dom.js';
@@ -36,26 +36,24 @@ function entries() {
     .filter(x => x.v);
 }
 
-export function renderChest(view) {
+export function renderWords(view) {
   const all = entries();
   const mature = all.filter(x => isMature(x.c)).length;
   const grammar = Object.keys(state.cards).filter(id => id.startsWith('g:')).length;
   mount(view, html`
-    <section class="page chest">
-      <header class="screen-head">
-        <h1 class="display">Le Coffre</h1>
-        <p class="muted">${all.length} mots et expressions · ${mature} bien ancrés · ${grammar} phrases de grammaire en révision.</p>
+    <a class="back" href="#/pratique">${icon('back')} Pratique</a>
+    <section class="page words">
+      <header class="head">
+        <div class="head-row"><h1 class="h1">Mes mots</h1><button class="btn small ghost" data-add>${icon('plus')} Ajouter</button></div>
+        <p class="muted small" style="margin-top:.4rem">${all.length} mots et expressions · ${mature} bien ancrés · ${grammar} phrases de grammaire en révision</p>
       </header>
       <div class="search">
-        ${icon('search')}<input type="search" placeholder="Chercher un mot (anglais ou français)…" value="${query}" lang="en" autocapitalize="off" autocorrect="off">
+        ${icon('search')}<input type="search" placeholder="Chercher en anglais ou en français" value="${query}" lang="en" autocapitalize="off" autocorrect="off">
       </div>
       <div class="chips">${[['all', 'Tous'], ['due', 'À réviser'], ['weak', 'Fragiles'], ['strong', 'Ancrés']].map(([k, l]) => html`<button class="chip ${filter === k ? 'on' : ''}" data-f="${k}">${l}</button>`)}</div>
-      <div class="row wrap">
-        <button class="btn small" data-review>${icon('chest')} Réviser maintenant</button>
-        <button class="btn ghost small" data-add>${icon('plus')} Ajouter un mot</button>
-      </div>
-      <ul class="word-list"></ul>
+      <button class="btn block" data-review>${icon('cards')} Réviser maintenant</button>
       <p class="lookup-row"></p>
+      <ul class="card list word-list"></ul>
     </section>`);
   const list = $('.word-list', view);
   const draw = () => {
@@ -69,18 +67,18 @@ export function renderChest(view) {
     mount(list, rows.length ? html`${rows.map(({ c, v }) => html`<li><button class="word-row" data-id="${c.id}">
         <span class="wr-main"><b lang="en">${v.en}</b><small>${v.fr}</small></span>
         <span class="wr-side"><span class="pips" title="Solidité en mémoire">${[1, 2, 3, 4, 5].map(k => html`<i class="${k <= strength(c) ? 'on' : ''}"></i>`)}</span><small>${dueText(c)}</small></span>
-      </button></li>`)}` : html`<li class="empty muted">${all.length ? 'Aucun mot ne correspond.' : 'Ton coffre est vide : termine l’étape Vocabulaire d’une unité pour le remplir.'}</li>`);
-    $$('[data-id]', list).forEach(b => b.onclick = () => wordSheet(b.dataset.id, () => renderChest(view)));
+      </button></li>`)}` : html`<li class="empty muted">${all.length ? 'Aucun mot ne correspond.' : 'Aucun mot pour l’instant : termine l’étape Vocabulaire d’une unité pour commencer ta liste.'}</li>`);
+    $$('[data-id]', list).forEach(b => b.onclick = () => wordSheet(b.dataset.id, () => renderWords(view)));
     const lk = $('.lookup-row', view);
-    mount(lk, q && /^[a-z' -]+$/i.test(q) ? html`<button class="btn ghost small" data-lookup>${icon('book')} « ${q} » dans le dictionnaire anglais</button>` : '');
+    mount(lk, q && /^[a-z' -]+$/i.test(q) ? html`<button class="btn ghost small block" data-lookup>${icon('book')} « ${q} » dans le dictionnaire anglais</button>` : '');
     const lb = $('[data-lookup]', lk);
     if (lb) lb.onclick = () => lookupSheet(q);
   };
   const input = $('input', view);
   input.oninput = () => { query = input.value; draw(); };
-  $$('[data-f]', view).forEach(b => b.onclick = () => { filter = b.dataset.f; renderChest(view); });
-  $('[data-review]', view).onclick = () => startReview({ count: 30, ahead: true, done: () => renderChest(view) });
-  $('[data-add]', view).onclick = () => addSheet(() => renderChest(view));
+  $$('[data-f]', view).forEach(b => b.onclick = () => { filter = b.dataset.f; renderWords(view); });
+  $('[data-review]', view).onclick = () => startReview({ count: 30, ahead: true, done: () => renderWords(view) });
+  $('[data-add]', view).onclick = () => addSheet(() => renderWords(view));
   draw();
 }
 
@@ -99,11 +97,11 @@ export function wordSheet(id, onChange) {
     <p class="meaning">${v.fr}</p>
     ${v.note ? html`<p class="note">${v.note}</p>` : ''}
     ${v.ex ? html`<div class="example"><button class="say-line" data-line="${v.ex}">${icon('speaker')}</button><div><p lang="en">${v.ex}</p><p class="small muted">${v.exFr ?? ''}</p></div></div>` : ''}
-    <h3>Phrases de locuteurs natifs</h3><ul class="examples native-ex"><li class="muted small">Recherche…</li></ul>
-    <h3>Dictionnaire anglais</h3><div class="dict"><button class="btn ghost small" data-dict>${icon('book')} Voir les définitions (en ligne)</button></div>
+    <h3>${icon('headphones')} Phrases de natifs</h3><ul class="examples native-ex"><li class="muted small">Recherche…</li></ul>
+    <h3>${icon('book')} Dictionnaire anglais</h3><div class="dict"><button class="btn ghost small" data-dict>Voir les définitions (en ligne)</button></div>
     <p class="links small">
-      <a href="https://youglish.com/search/${encodeURIComponent(v.en)}/english" target="_blank" rel="noopener">${icon('globe')} YouGlish</a> ·
-      <a href="https://dictionary.cambridge.org/dictionary/english-french/${encodeURIComponent(v.en.replace(/ /g, '-'))}" target="_blank" rel="noopener">Cambridge</a> ·
+      <a href="https://youglish.com/search/${encodeURIComponent(v.en)}/english" target="_blank" rel="noopener">YouGlish</a>
+      <a href="https://dictionary.cambridge.org/dictionary/english-french/${encodeURIComponent(v.en.replace(/ /g, '-'))}" target="_blank" rel="noopener">Cambridge</a>
       <a href="https://tatoeba.org/eng/sentences/search?query=${encodeURIComponent(v.en)}&from=eng&to=fra" target="_blank" rel="noopener">Tatoeba</a>
     </p>
     ${c ? html`<p class="small muted">Révisé ${c.reps} fois · ${c.lapses} oubli${c.lapses > 1 ? 's' : ''} · stabilité ${c.s ? c.s.toFixed(1) : 0} j · prochaine révision ${dueText(c)}.</p>` : ''}
@@ -122,7 +120,7 @@ export function wordSheet(id, onChange) {
   $('[data-dict]', el).onclick = () => showDict(v.en, $('.dict', el));
   const del = $('[data-del]', el);
   if (del) del.onclick = async () => {
-    if (!(await confirmBox(`Retirer « ${v.en} » du coffre ?`, { ok: 'Retirer', danger: true }))) return;
+    if (!(await confirmBox(`Retirer « ${v.en} » de tes mots ?`, { ok: 'Retirer', danger: true }))) return;
     await removeCard(id);
     s.close();
     onChange?.();
@@ -164,25 +162,25 @@ async function showDict(word, box) {
 
 function lookupSheet(word) {
   const s = sheet(html`<p class="word" lang="en">${word}</p><div class="dict"></div>
-    <button class="btn ghost small" data-add>${icon('plus')} Ajouter au coffre</button>`);
+    <button class="btn ghost small" data-add>${icon('plus')} Ajouter à mes mots</button>`);
   showDict(word, $('.dict', s.el));
   $('[data-add]', s.el).onclick = () => { s.close(); addSheet(null, word); };
 }
 
 function addSheet(onDone, en = '') {
-  const s = sheet(html`<h2 class="hand-title">Nouveau mot</h2>
+  const s = sheet(html`<h2 class="card-title">Nouveau mot</h2>
     <form class="form" data-form>
       <label>Anglais<input name="en" required lang="en" value="${en}" autocapitalize="off" autocorrect="off"></label>
       <label>Français<input name="fr" required></label>
       <label>Exemple (anglais, facultatif)<input name="ex" lang="en"></label>
       <label>Traduction de l'exemple (facultatif)<input name="exFr"></label>
-      <button class="btn grow" type="submit">Ranger dans le coffre</button>
+      <button class="btn big block" type="submit">Ajouter</button>
     </form>`);
   $('[data-form]', s.el).onsubmit = async e => {
     e.preventDefault();
     const f = Object.fromEntries(new FormData(e.target));
     const id = `v:${f.en.trim().toLowerCase()}`;
-    if (state.cards[id]) { toast('Ce mot est déjà dans ton coffre.'); return; }
+    if (state.cards[id]) { toast('Ce mot est déjà dans ta liste.'); return; }
     await addCustomWord({ en: f.en.trim(), fr: f.fr.trim(), ex: f.ex.trim() || null, exFr: f.exFr.trim() || null, note: 'ajouté par toi' });
     toast('Mot ajouté : il reviendra en révision.', 'good');
     s.close();

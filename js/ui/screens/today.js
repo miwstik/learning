@@ -1,6 +1,6 @@
-// « Cap du jour » : la séance quotidienne composée selon le temps disponible.
+// « Aujourd'hui » : la séance quotidienne composée selon le temps disponible.
 
-import { html, raw, mount, $, $$, plural } from '../dom.js';
+import { html, mount, $, $$, plural } from '../dom.js';
 import { icon } from '../icons.js';
 import { buildSession, sessionMinutes } from '../../core/session.js';
 import { currentTarget, nextStep } from '../../core/progress.js';
@@ -18,7 +18,7 @@ const TIPS = [
   'Mieux vaut 15 minutes chaque jour que 2 heures le dimanche : la mémoire se construit par rappels espacés.',
   'Dis les phrases à voix haute, même seul : parler active une autre mémoire que lire.',
   'Avant de retourner une carte, force-toi à chercher la réponse : c’est cet effort qui ancre le mot.',
-  'Les erreurs sont précieuses : elles vont dans les Récifs pour être retravaillées au bon moment.',
+  'Tes erreurs reviennent d’elles-mêmes au bon moment : c’est là que tu progresses le plus.',
   'À partir du niveau A2, passe ton téléphone en anglais : c’est de l’immersion gratuite.',
   'Écoute des contenus que tu comprends à 80-90 % : c’est la zone où l’on progresse le plus vite.',
   'Pense en anglais : décris ce que tu fais pendant une minute (I’m making coffee, I’m tired…).',
@@ -26,17 +26,17 @@ const TIPS = [
   'Le shadowing (répéter juste après l’audio, avec la même mélodie) transforme ton rythme et ton accent.',
   'Relis à voix haute ce que tu écris : l’oreille repère des erreurs que l’œil laisse passer.',
   'Un mot n’est vraiment acquis que si tu sais le dire, l’écrire et le reconnaître à l’oral.',
-  'Garde un carnet de phrases entendues dans les séries ou podcasts : ajoute-les à ton Coffre.',
+  'Note les phrases entendues dans les séries ou podcasts : ajoute-les à tes mots depuis Pratique.',
 ];
 
 const KIND = {
-  review: { icon: 'chest', label: b => `Révisions · ${plural(b.count, 'carte')}` },
-  reefs: { icon: 'reef', label: b => `Récifs · ${plural(b.count, 'erreur')} à retravailler` },
-  step: { icon: 'anchor', label: b => `${C.outline(b.unit)?.en} · ${stepLabel(b.step)}` },
-  grammar: { icon: 'key', label: b => `Le pourquoi · ${C.getPoint(b.point)?.title ?? ''}` },
-  exam: { icon: 'seal', label: b => `Examen de fin de niveau ${b.level.toUpperCase()}` },
-  listen: { icon: 'ear', label: () => 'Dictées de phrases natives' },
-  speak: { icon: 'mic', label: () => 'Shadowing : répéter à voix haute' },
+  review: { icon: 'cards', title: () => 'Révisions', sub: b => plural(b.count, 'carte') },
+  reefs: { icon: 'refresh', title: () => 'Erreurs à reprendre', sub: b => plural(b.count, 'erreur') },
+  step: { icon: 'book', title: b => C.outline(b.unit)?.en ?? '', sub: b => stepLabel(b.step) },
+  grammar: { icon: 'help', title: b => C.getPoint(b.point)?.title ?? '', sub: () => 'Le pourquoi' },
+  exam: { icon: 'medal', title: b => `Examen ${b.level.toUpperCase()}`, sub: () => 'Fin de niveau' },
+  listen: { icon: 'headphones', title: () => 'Dictées', sub: () => 'Phrases enregistrées par des natifs' },
+  speak: { icon: 'mic', title: () => 'Répéter à voix haute', sub: () => 'Shadowing' },
 };
 
 function plan(minutes) {
@@ -63,112 +63,133 @@ export function renderToday(view) {
   const tip = TIPS[Math.floor(Date.now() / DAY) % TIPS.length];
   const needBackup = sum.total > 30 && Date.now() - (state.settings.lastBackup || state.started) > 14 * DAY;
   const date = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+  const running = session.blocks.length > 0;
+  const blocks = running ? session.blocks : plan(state.settings.duration);
 
   mount(view, html`
     <section class="page today">
-      <header class="screen-head">
-        <p class="kicker">${date}</p>
-        <h1 class="display">Cap du jour</h1>
+      <header class="head">
+        <p class="eyebrow">${date}</p>
+        <div class="head-row">
+          <h1 class="h1">Aujourd’hui</h1>
+          <span class="streak ${s.days ? '' : 'off'}" title="${s.days} jour${s.days > 1 ? 's' : ''} de suite${s.buoysLeft ? ` · ${s.buoysLeft} jour${s.buoysLeft > 1 ? 's' : ''} de joker` : ''}">${icon('flame')}${s.days}</span>
+        </div>
       </header>
 
-      <div class="log-strip">
-        <div class="ring" style="--p:${ratio}" title="Objectif du jour">
-          <svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5"/><circle class="fill" cx="18" cy="18" r="15.5" pathLength="100" stroke-dasharray="${(ratio * 100).toFixed(1)} 100"/></svg>
+      ${state.grammar.diagDone ? '' : diagCard()}
+      ${hero(blocks, running)}
+
+      <section class="card goal-card">
+        <div class="ring ${ratio >= 1 ? 'full' : ''}" title="Objectif du jour">
+          <svg viewBox="0 0 70 70"><circle class="track" cx="35" cy="35" r="30" pathLength="100"/><circle class="val" cx="35" cy="35" r="30" pathLength="100" style="stroke-dasharray:${(ratio * 100).toFixed(1)} 100"/></svg>
           <span><b>${Math.round(today)}</b><small>/${goal} min</small></span>
         </div>
-        <div class="strip-item">${icon('flame')}<b>${s.days}</b><small>jour${s.days > 1 ? 's' : ''} de suite</small>${s.buoysLeft ? html`<small class="muted">${icon('buoy')} ${s.buoysLeft} bouée${s.buoysLeft > 1 ? 's' : ''}</small>` : ''}</div>
-        <div class="strip-item">${icon('chest')}<b>${sum.due}</b><small>à réviser</small></div>
-        <div class="strip-item">${icon('reef')}<b>${reefs}</b><small>récifs</small></div>
-      </div>
+        <div class="minis">
+          <div class="mini"><b>${sum.due}</b><small>à réviser</small></div>
+          <div class="mini"><b>${reefs}</b><small>erreurs</small></div>
+          <div class="mini"><b>${sum.words}</b><small>mots</small></div>
+        </div>
+      </section>
 
-      ${state.grammar.diagDone ? '' : diagCard()}
+      ${planCard(blocks, running)}
       ${first ? welcome() : ''}
-      ${session.blocks.length ? running() : chooser()}
-
-      ${needBackup ? html`<a class="paper-card warn-card" href="#/journal">${icon('download')} Pense à sauvegarder ton journal : tes données ne sont que sur cet appareil.</a>` : ''}
-
-      <aside class="tip-card">
-        <span class="hand">Conseil du maître d'équipage</span>
-        <p>${tip}</p>
-      </aside>
-
-      ${target.type === 'planned' ? html`<div class="paper-card">${icon('hourglass')} Tu es arrivé au bout du contenu rédigé (${C.outline(target.unit)?.en}). Continue tes révisions et l'Atelier en attendant la suite !</div>` : ''}
-      ${target.type === 'finished' ? html`<div class="paper-card"><h3>Tu as atteint le Cap de la Maîtrise.</h3><p>Continue de réviser et d'écrire : la maîtrise s'entretient.</p></div>` : ''}
+      ${needBackup ? html`<a class="card warn-card" href="#/profil">${icon('download')}<span>Pense à sauvegarder : tes progrès ne sont que sur cet appareil.</span></a>` : ''}
+      ${target.type === 'planned' ? html`<div class="card"><p>Tu es arrivé au bout du contenu rédigé (${C.outline(target.unit)?.en}). Continue tes révisions et la pratique en attendant la suite.</p></div>` : ''}
+      ${target.type === 'finished' ? html`<div class="card"><h3>Niveau C2 atteint</h3><p>Continue de réviser et d'écrire : la maîtrise s'entretient.</p></div>` : ''}
+      <aside class="tip">${icon('bulb')}<p>${tip}</p></aside>
     </section>`);
 
-  if (!session.blocks.length) bindChooser(view);
-  else bindRunning(view);
-  const d = $('[data-diag]', view);
-  if (d) d.onclick = () => startDiagnostic(() => (state.grammar.diagDone ? go('#/pourquoi') : renderToday(view)));
+  bind(view, blocks, running);
+}
+
+function hero(blocks, running) {
+  const k = running ? nextBlockIndex() : 0;
+  const total = sessionMinutes(blocks);
+  if (running && k < 0) {
+    return html`<section class="hero">
+      <p class="eyebrow">Séance terminée</p>
+      <h2>C’est fait pour aujourd’hui</h2>
+      <p>Bravo. Tu peux continuer librement dans Pratique.</p>
+      <div class="steps">${blocks.map(() => html`<i class="done"></i>`)}</div>
+      <a class="btn white big" href="#/pratique">Pratiquer encore ${icon('arrow')}</a>
+      <button class="reset" data-reset>Composer une nouvelle séance</button>
+    </section>`;
+  }
+  const b = blocks[k];
+  if (!b) return '';
+  return html`<section class="hero">
+    <p class="eyebrow">${running ? `Étape ${k + 1} sur ${blocks.length}` : `Séance du jour · ${total} min`}</p>
+    <h2 ${b.kind === 'step' ? html`lang="en"` : ''}>${KIND[b.kind].title(b)}</h2>
+    <p>${KIND[b.kind].sub(b)}${!running && blocks.length > 1 ? ` · puis ${plural(blocks.length - 1, 'activité')}` : ''}</p>
+    <div class="steps">${blocks.map((_, i) => html`<i class="${running && session.done.has(i) ? 'done' : ''}"></i>`)}</div>
+    <button class="btn white big" data-go="${k}">${running ? 'Continuer' : 'Commencer'} ${icon('arrow')}</button>
+    ${running ? html`<button class="reset" data-reset>Recomposer la séance</button>` : ''}
+  </section>`;
+}
+
+function planCard(blocks, running) {
+  const minutes = state.settings.duration;
+  const k = running ? nextBlockIndex() : -1;
+  return html`<section class="card list">
+    <div class="plan-head">
+      <h3 style="margin:0">Au programme</h3>
+      ${running ? '' : html`<div class="chips" role="radiogroup" aria-label="Durée">${DURATIONS.map(d => html`<button class="chip ${d === minutes ? 'on' : ''}" data-min="${d ?? 'libre'}" role="radio" aria-checked="${d === minutes}">${d ? `${d} min` : 'Libre'}</button>`)}</div>`}
+    </div>
+    <ol class="plan">${blocks.map((b, i) => {
+      const done = running && session.done.has(i);
+      return html`<li><button class="item ${done ? 'done' : ''} ${i === k ? 'current' : ''}" data-go="${i}">
+        <span class="ico">${icon(done ? 'check' : KIND[b.kind].icon)}</span>
+        <span class="t"><b>${KIND[b.kind].title(b)}</b><small>${KIND[b.kind].sub(b)}</small></span>
+        <span class="side">${done ? 'Fait' : `${b.min} min`}</span>
+      </button></li>`;
+    })}</ol>
+  </section>`;
 }
 
 function diagCard() {
   const total = diagnosticSize();
   const left = pendingDiagnostic().length;
-  return html`<div class="paper-card diag-card">
-    <h2 class="hand-title">Tu as déjà des bases ?</h2>
-    <p>Le <b>diagnostic</b> repère, point de grammaire par point, ce que tu maîtrises, ce que tu fais bien <b>sans savoir pourquoi</b>, et les erreurs ancrées. Ta séance du jour commencera ensuite par ce qui compte le plus pour toi.</p>
-    ${left < total ? html`<p class="small muted">Il te reste ${left} questions sur ${total}.</p>` : html`<p class="small muted">${total} questions, 15 à 20 minutes, reprise possible.</p>`}
-    <div class="row"><button class="btn grow" data-diag>${left < total ? 'Reprendre' : 'Faire le diagnostic'} ${icon('next')}</button><a class="btn ghost small" href="#/pourquoi">En savoir plus</a></div>
-  </div>`;
+  const started = left < total;
+  return html`<section class="card tinted">
+    <div class="row" style="margin:0 0 .5rem;align-items:flex-start">
+      <span class="ico">${icon('help')}</span>
+      <div class="grow"><h3 style="margin:.1rem 0 .2rem">Tu as déjà des bases ?</h3>
+        <p class="small muted" style="margin:0">Le diagnostic repère ce que tu maîtrises, ce que tu fais bien <b>sans savoir pourquoi</b>, et tes erreurs ancrées. ${started ? `Il reste ${left} questions.` : `${total} questions, 15 à 20 min.`}</p></div>
+    </div>
+    <button class="btn block" data-diag>${started ? 'Reprendre le diagnostic' : 'Faire le diagnostic'}</button>
+  </section>`;
 }
 
 function welcome() {
-  return html`<div class="paper-card welcome">
-    <h2 class="hand-title">Bienvenue à bord</h2>
-    <p>Deux routes se complètent. <b>Les îles</b> mènent de zéro au C2, unité après unité ; <b>le pourquoi</b> explique la grammaire point par point. Si tu as déjà des bases, commence par le diagnostic ci-dessus. Chaque unité suit le même cap :</p>
+  return html`<details class="card welcome">
+    <summary>Comment ça marche ?</summary>
+    <p class="small">Deux chemins se complètent : <b>les niveaux</b>, de zéro au C2, unité après unité, et <b>le pourquoi</b>, qui explique la grammaire point par point. Chaque unité suit le même ordre :</p>
     <ol class="small">
-      <li><b>Vocabulaire</b> avec la prononciation US et UK,</li>
-      <li><b>leçon</b> en français avec les pièges des francophones,</li>
-      <li><b>dialogue</b> à écouter puis répéter,</li>
-      <li><b>exercices</b>, <b>prononciation</b>, <b>expression</b>, puis une <b>épreuve</b> (80 % pour avancer).</li>
+      <li>vocabulaire avec la prononciation US et UK,</li>
+      <li>leçon en français avec les pièges des francophones,</li>
+      <li>dialogue à écouter puis répéter,</li>
+      <li>exercices, prononciation, expression, puis une épreuve (80 % pour avancer).</li>
     </ol>
-    <p class="small">Chaque mot appris revient en révision au moment où tu allais l'oublier (algorithme FSRS). Fais-en un peu chaque jour.</p>
-    <p class="small muted">Sur iPhone : touche ${icon('upload')} Partager › « Sur l'écran d'accueil » pour installer l'appli. Elle marche ensuite hors ligne.</p>
-  </div>`;
+    <p class="small">Chaque mot revient en révision juste avant que tu l'oublies. Un peu chaque jour suffit.</p>
+    <p class="small muted">Sur iPhone : Partager › « Sur l'écran d'accueil » pour installer l'appli. Elle marche ensuite hors ligne.</p>
+  </details>`;
 }
 
-function chooser() {
-  const minutes = state.settings.duration;
-  const blocks = plan(minutes);
-  return html`<div class="paper-card session-card">
-    <h2 class="hand-title">Combien de temps aujourd'hui ?</h2>
-    <div class="chips" role="radiogroup">${DURATIONS.map(d => html`<button class="chip ${d === minutes ? 'on' : ''}" data-min="${d ?? 'libre'}" role="radio" aria-checked="${d === minutes}">${d ? `${d} min` : 'Libre'}</button>`)}</div>
-    <ol class="plan">${blocks.map(b => html`<li>${icon(KIND[b.kind].icon)}<span>${KIND[b.kind].label(b)}</span><small>${b.min} min</small></li>`)}</ol>
-    <p class="small muted">Durée estimée : ${sessionMinutes(blocks)} min.</p>
-    <button class="btn big grow" data-start>Larguer les amarres ${icon('next')}</button>
-  </div>`;
-}
-
-function bindChooser(view) {
+function bind(view, blocks, running) {
   $$('[data-min]', view).forEach(b => b.onclick = async () => {
     const v = b.dataset.min === 'libre' ? null : Number(b.dataset.min);
     await setSettings({ duration: v });
     renderToday(view);
   });
-  $('[data-start]', view).onclick = () => {
-    setSession(plan(state.settings.duration));
-    renderToday(view);
-    launch(0, view);
-  };
-}
-
-function running() {
-  const k = nextBlockIndex();
-  return html`<div class="paper-card session-card">
-    <h2 class="hand-title">${k < 0 ? 'Séance terminée !' : 'Séance en cours'}</h2>
-    <ol class="plan">${session.blocks.map((b, i) => html`<li class="${session.done.has(i) ? 'done' : i === k ? 'current' : ''}">
-      ${session.done.has(i) ? icon('check') : icon(KIND[b.kind].icon)}<span>${KIND[b.kind].label(b)}</span>
-      ${session.done.has(i) ? '' : html`<button class="btn small ghost" data-run="${i}">${i === k ? 'Go' : 'Faire'}</button>`}</li>`)}</ol>
-    ${k >= 0 ? html`<button class="btn big grow" data-run="${k}">Continuer ${icon('next')}</button>` : html`
-      <p>Bravo, cap tenu pour aujourd'hui. Tu peux continuer librement dans l'Atelier, ou recomposer une séance.</p>`}
-    <button class="btn ghost small" data-reset>Recomposer la séance</button>
-  </div>`;
-}
-
-function bindRunning(view) {
-  $$('[data-run]', view).forEach(b => b.onclick = () => launch(Number(b.dataset.run), view));
-  $('[data-reset]', view).onclick = () => { setSession([]); renderToday(view); };
+  $$('[data-go]', view).forEach(b => b.onclick = () => {
+    const i = Number(b.dataset.go);
+    if (!running) setSession(blocks);
+    else if (session.done.has(i)) return;
+    launch(i, view);
+  });
+  $$('[data-reset]', view).forEach(b => b.onclick = () => { setSession([]); renderToday(view); });
+  const d = $('[data-diag]', view);
+  if (d) d.onclick = () => startDiagnostic(() => (state.grammar.diagDone ? go('#/pourquoi') : renderToday(view)));
 }
 
 function launch(i, view) {

@@ -1,5 +1,5 @@
-// L'Atelier : pratique libre en dehors du parcours (révisions, récifs, écoute, oral,
-// traduction, écriture libre, conversation avec Claude, immersion).
+// Pratique : entraînement libre en dehors du parcours (révisions, erreurs, écoute, oral,
+// traduction, écriture libre, conversation avec Claude, immersion, mes mots).
 
 import { html, mount, $, $$, sheet, toast, plural } from '../dom.js';
 import { icon } from '../icons.js';
@@ -11,6 +11,7 @@ import * as web from '../../services/web.js';
 import { state, saveWriting, addMinutes, recordError } from '../../services/state.js';
 import { dueCards, reefList, startReview, startReefs, startListening, startSpeaking, comprehensibleSentences } from '../flows.js';
 import { renderMatches } from './unit.js';
+import { go } from '../router.js';
 
 const WRITING_PROMPTS = {
   a0: ['Présente-toi : nom, âge, nationalité, ville.', 'Décris 5 objets de ta chambre avec leur couleur.'],
@@ -41,33 +42,40 @@ function reachedLevel() {
   return t.level ?? 'c2';
 }
 
-export function renderAtelier(view) {
+export function renderPractice(view) {
   const due = dueCards().length;
-  const reefs = reefList().length;
+  const reefs = reefList();
   const lv = reachedLevel();
+  const words = Object.keys(state.cards).filter(id => id.startsWith('v:')).length;
   const tiles = [
-    ['why', 'key', 'Pourquoi ?', 'fais expliquer une phrase'],
-    ['review', 'chest', 'Révisions', due ? `${plural(due, 'carte')} à revoir` : 'à jour : révision anticipée'],
-    ['reefs', 'reef', 'Récifs', reefs ? `${plural(reefs, 'erreur')} à contourner` : 'aucune erreur en attente'],
-    ['listen', 'ear', 'Dictées natives', 'phrases enregistrées par des natifs'],
-    ['speak', 'mic', 'Shadowing', 'répéter pour l’accent et le rythme'],
-    ['translate', 'quill', 'Thème', 'traduire du français vers l’anglais'],
-    ['pairs', 'shell', 'Paires minimales', 'muscler l’oreille'],
-    ['write', 'bottle', 'Écriture libre', 'corrigée par LanguageTool'],
-    ['talk', 'parrot', 'Conversation', 'jeux de rôle avec Claude'],
-    ['immersion', 'globe', 'Immersion', 'ressources gratuites et temps d’écoute'],
+    ['why', 'help', '', 'Pourquoi ?', 'Fais expliquer une phrase'],
+    ['reefs', 'refresh', 'pop', 'Mes erreurs', reefs.length ? plural(reefs.length, 'erreur') + ' à reprendre' : 'Aucune en attente'],
+    ['listen', 'headphones', '', 'Dictées', 'Phrases de natifs'],
+    ['speak', 'mic', 'pop', 'Répéter', 'Accent et rythme'],
+    ['translate', 'translate', '', 'Traduire', 'Du français vers l’anglais'],
+    ['pairs', 'ear', 'pop', 'Paires de sons', 'Muscler l’oreille'],
+    ['write', 'pen', '', 'Écrire', 'Texte libre corrigé'],
+    ['talk', 'chat', 'pop', 'Conversation', 'Jeux de rôle avec Claude'],
+    ['words', 'book', '', 'Mes mots', plural(words, 'mot')],
+    ['immersion', 'globe', 'pop', 'Immersion', 'Ressources gratuites'],
   ];
   mount(view, html`
-    <section class="page atelier">
-      <header class="screen-head">
-        <h1 class="display">L'Atelier</h1>
-        <p class="muted">Pour pratiquer à ta guise, en plus du parcours.</p>
+    <section class="page practice">
+      <header class="head">
+        <p class="eyebrow">Entretenir</p>
+        <h1 class="h1">Pratique</h1>
       </header>
-      <div class="tiles-grid">${tiles.map(([k, ic, t, d]) => html`<button class="tile-card" data-go="${k}">${icon(ic)}<b>${t}</b><small>${d}</small></button>`)}</div>
-      ${reefs ? html`<details class="paper-card"><summary>${icon('reef')} Voir mes récifs</summary>
-        <ul class="err-list">${reefList().slice(0, 40).map(e => html`<li>${describe(e.item)} → <b lang="en">${answerOf(e.item)}</b> <small class="muted">×${e.count}</small></li>`)}</ul></details>` : ''}
+      <button class="card review-card" data-go="review">
+        <span class="eyebrow">Révisions</span>
+        <span class="go">${icon('play')}</span>
+        <span><span class="n">${due}</span> <span class="muted">${due ? (due > 1 ? 'cartes à revoir' : 'carte à revoir') : 'à jour'}</span></span>
+        <span class="small muted">${due ? `Environ ${Math.max(1, Math.round(due * 0.25))} min` : 'Révision anticipée possible'}</span>
+      </button>
+      <div class="tiles-grid">${tiles.map(([k, ic, tone, t, d]) => html`<button class="tile-card" data-go="${k}"><span class="ico ${tone}">${icon(ic)}</span><span><b>${t}</b><small>${d}</small></span></button>`)}</div>
+      ${reefs.length ? html`<div class="section-title"><h2>Erreurs récentes</h2><button data-go="reefs">Reprendre</button></div>
+        <ul class="card list">${reefs.slice(0, 6).map(e => html`<li><div class="item"><span class="t"><b>${describe(e.item)}</b><small>→ <span lang="en">${answerOf(e.item)}</span></small></span>${e.count > 1 ? html`<span class="streak" style="height:28px;font-size:.78rem">×${e.count}</span>` : ''}</div></li>`)}</ul>` : ''}
     </section>`);
-  const back = () => renderAtelier(view);
+  const back = () => renderPractice(view);
   const actions = {
     review: () => startReview({ count: 30, ahead: true, done: back }),
     reefs: () => startReefs({ count: 12, done: back }),
@@ -79,6 +87,7 @@ export function renderAtelier(view) {
     write: () => writeSheet(lv),
     talk: () => talkSheet(lv),
     immersion: () => immersionSheet(lv),
+    words: () => go('#/mots'),
   };
   $$('[data-go]', view).forEach(b => b.onclick = () => actions[b.dataset.go]());
 }
@@ -116,12 +125,12 @@ function corrected(text, matches) {
 function whySheet() {
   const variant = state.settings.accent === 'uk' ? 'en-GB' : 'en-US';
   const s = sheet(html`
-    <h2 class="hand-title">Pourquoi ?</h2>
-    <p class="small">Écris une phrase (ou quelques-unes) dont tu veux comprendre la grammaire : une phrase dont tu doutes, ou une phrase « que tu sens juste » sans savoir l'expliquer.</p>
+    <h2 class="card-title">Pourquoi ?</h2>
+    <p class="small muted">Écris une phrase dont tu doutes, ou une phrase que tu sens juste sans savoir l'expliquer.</p>
     <textarea class="writing" rows="4" lang="en" spellcheck="false" placeholder="I live here since three years."></textarea>
     <input class="field" type="text" placeholder="Ton doute (facultatif) : since ou for ? I did ou I have done ?">
     <div class="row wrap">
-      <button class="btn" data-check>Vérifier</button>
+      <button class="btn small" data-check>${icon('check')} Vérifier</button>
       <button class="btn ghost small" data-claude>${icon('copy')} Le pourquoi par Claude</button>
     </div>
     <div class="lt-out"></div>`, { wide: true });
@@ -140,12 +149,12 @@ function whySheet() {
         ${matches.length ? html`<p class="small">Version proposée : <b lang="en">${corrected(text, matches)}</b></p>` : ''}
         <p class="small muted">LanguageTool signale les erreurs, mais n'explique pas toujours la logique et ne voit pas les tournures peu naturelles. Pour le vrai « pourquoi », demande à Claude.</p>`);
       if (grammarIssues.length) {
-        // L'erreur devient un récif : il faudra retrouver la phrase correcte plus tard.
+        // L'erreur rejoint « Mes erreurs » : il faudra retrouver la phrase correcte plus tard.
         await recordError({
           id: `why:${text.toLowerCase().replace(/\s+/g, ' ').slice(0, 80)}`, t: 'type', instr: 'Corrige cette phrase.',
           q: text, a: [corrected(text, matches)], lang: 'en', why: grammarIssues.map(m => m.message).join(' '),
         }, text);
-        toast('Phrase ajoutée à tes Récifs : tu la recorrigeras plus tard.');
+        toast('Phrase ajoutée à tes erreurs : tu la recorrigeras plus tard.');
       }
     } catch (e) { mount(out, html`<p class="warn small">${e.message}</p>`); }
   };
@@ -161,18 +170,18 @@ function writeSheet(lv) {
   const prompts = Object.entries(WRITING_PROMPTS).filter(([k]) => k <= lv).flatMap(([, p]) => p).slice(-6);
   const variant = state.settings.accent === 'uk' ? 'en-GB' : 'en-US';
   const s = sheet(html`
-    <h2 class="hand-title">Écriture libre</h2>
+    <h2 class="card-title">Écriture libre</h2>
     <p class="small muted">Idées de sujets (touche pour choisir) :</p>
     <div class="chips wrap">${prompts.map(p => html`<button class="chip" data-p="${p}">${p}</button>`)}</div>
     <p class="topic small"></p>
     <textarea class="writing" rows="9" lang="en" spellcheck="false" placeholder="Écris en anglais…"></textarea>
     <div class="row wrap">
-      <button class="btn" data-check>Vérifier (LanguageTool)</button>
+      <button class="btn small" data-check>${icon('check')} Vérifier</button>
       <button class="btn ghost small" data-claude>${icon('copy')} Correction par Claude</button>
       <button class="btn ghost small" data-save>Enregistrer</button>
     </div>
     <div class="lt-out"></div>
-    ${state.writings.length ? html`<details><summary>Mes écrits (${state.writings.length})</summary>
+    ${state.writings.length ? html`<details class="card"><summary>Mes écrits (${state.writings.length})</summary>
       <ul class="writings">${state.writings.slice(0, 30).map(w => html`<li><small class="muted">${new Date(w.t).toLocaleDateString('fr-FR')} · ${w.task ?? ''}</small><p lang="en">${w.text}</p></li>`)}</ul></details>` : ''}`, { wide: true });
   const el = s.el;
   let topic = '';
@@ -196,7 +205,7 @@ function writeSheet(lv) {
     if (!area.value.trim()) return;
     await saveWriting({ task: topic || 'Écriture libre', text: area.value.trim() });
     localStorage.removeItem('draft:free');
-    toast('Texte rangé dans ton journal.', 'good');
+    toast('Texte enregistré.', 'good');
     s.close();
   };
 }
@@ -204,9 +213,9 @@ function writeSheet(lv) {
 function talkSheet(lv) {
   const list = ROLEPLAYS.filter(r => r.lv <= lv);
   const s = sheet(html`
-    <h2 class="hand-title">Conversation avec Claude</h2>
-    <p class="small">Le prompt est copié ; colle-le dans Claude (appli ou site). Avec l'appli Claude, tu peux même parler à voix haute en mode vocal. Aucun coût en plus de ton abonnement.</p>
-    <ul class="roleplays">${list.map((r, k) => html`<li><button class="btn ghost grow" data-k="${k}">${icon('parrot')} ${r.topic} <small class="tag">${r.lv.toUpperCase()}</small></button></li>`)}</ul>`);
+    <h2 class="card-title">Conversation avec Claude</h2>
+    <p class="small muted">Le prompt est copié : colle-le dans Claude. Avec l'appli Claude, tu peux même parler à voix haute en mode vocal.</p>
+    <ul class="roleplays">${list.map((r, k) => html`<li><button class="btn ghost grow block" data-k="${k}">${icon('chat')} <span class="grow">${r.topic}</span> <small class="tag">${r.lv.toUpperCase()}</small></button></li>`)}</ul>`);
   $$('[data-k]', s.el).forEach(b => b.onclick = async () => {
     const r = list[Number(b.dataset.k)];
     const ok = await web.askClaude(web.roleplayPrompt({ level: lv, topic: r.topic, grammar: r.g }));
@@ -219,21 +228,21 @@ function immersionSheet(lv) {
   const idx = levels.findIndex(l => l.id === lv);
   const res = levels.slice(Math.max(0, idx - 1), idx + 2).flatMap(l => l.resources.map(r => ({ ...r, cefr: l.cefr })));
   const s = sheet(html`
-    <h2 class="hand-title">Immersion</h2>
-    <p class="small">Écouter et lire de vrais contenus est indispensable pour devenir bilingue. Choisis ce que tu comprends à 80 % environ.</p>
+    <h2 class="card-title">Immersion</h2>
+    <p class="small muted">Écouter et lire de vrais contenus est indispensable pour devenir bilingue. Choisis ce que tu comprends à 80 % environ.</p>
     <ul class="resources">${res.map(r => html`<li><a href="${r.u}" target="_blank" rel="noopener">${r.t}</a> <span class="tag">${r.cefr} · ${r.k}</span><br><small class="muted">${r.d}</small></li>`)}</ul>
-    <h3>Noter du temps d'immersion</h3>
+    <h3>${icon('clock')} Noter du temps d'immersion</h3>
     <form class="form row wrap" data-form>
       <input name="min" type="number" min="1" max="600" value="15" inputmode="numeric" aria-label="Minutes" style="width:6rem">
       <input name="note" placeholder="Quoi ? (podcast, série…)" aria-label="Description">
-      <button class="btn" type="submit">Ajouter</button>
+      <button class="btn small" type="submit">Ajouter</button>
     </form>`, { wide: true });
   $('[data-form]', s.el).onsubmit = e => {
     e.preventDefault();
     const f = Object.fromEntries(new FormData(e.target));
     const min = Math.max(1, Math.min(600, Number(f.min) || 0));
     addMinutes(min, f.note || 'immersion');
-    toast(`${min} min ajoutées à ton journal.`, 'good');
+    toast(`${min} min ajoutées.`, 'good');
     s.close();
   };
 }

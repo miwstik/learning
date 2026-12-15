@@ -17,6 +17,7 @@ export const DEFAULT_SETTINGS = {
   theme: 'auto',          // 'auto' | 'day' | 'night'
   textSize: 1,            // facteur de taille du texte
   showFrench: true,       // traductions visibles par défaut dans les dialogues
+  sound: true,            // sons d'interface (bonne réponse, erreur, fin de série)
   lastBackup: 0,
 };
 
@@ -27,7 +28,7 @@ const S = {
   errors: {},
   days: {},
   custom: {},     // mots ajoutés par l'apprenant
-  writings: [],   // textes écrits (atelier, tâches)
+  writings: [],   // textes écrits (pratique, tâches)
   cando: {},      // auto-évaluation des objectifs CECRL
   grammar: emptyGrammar(), // diagnostic et parcours « Le pourquoi »
   started: 0,
@@ -239,7 +240,7 @@ export async function exportData() {
 }
 
 export async function importData(data) {
-  if (data?.app !== 'journal-de-bord') throw new Error('Ce fichier n’est pas une sauvegarde du Journal de Bord.');
+  if (data?.app !== 'journal-de-bord') throw new Error('Ce fichier n’est pas une sauvegarde de l’appli.');
   for (const s of db.STORES) await db.clear(s);
   for (const k of ['settings', 'progress', 'days', 'custom', 'writings', 'cando', 'grammar', 'started']) if (data[k] != null) await db.put('kv', k, data[k]);
   await db.putMany('cards', Object.entries(data.cards ?? {}));

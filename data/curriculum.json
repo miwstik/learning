@@ -2,7 +2,7 @@
   "version": 1,
   "levels": [
     {
-      "id": "a0", "cefr": "A0", "name": "L'Île des Premiers Mots", "tagline": "Grand débutant : poser le pied à terre",
+      "id": "a0", "cefr": "A0", "name": "Premiers pas", "tagline": "Grand débutant : les tout premiers mots",
       "hours": 30,
       "cando": [
         "Je peux saluer, me présenter et dire au revoir.",
@@ -29,7 +29,7 @@
       ]
     },
     {
-      "id": "a1", "cefr": "A1", "name": "La Baie des Bases", "tagline": "Découverte : se débrouiller dans le quotidien",
+      "id": "a1", "cefr": "A1", "name": "Les bases", "tagline": "Découverte : se débrouiller dans le quotidien",
       "hours": 100,
       "cando": [
         "Je peux parler de ma famille, de mon travail et de mes habitudes.",
@@ -67,7 +67,7 @@
       ]
     },
     {
-      "id": "a2", "cefr": "A2", "name": "L'Archipel du Quotidien", "tagline": "Survie : voyager, raconter, échanger",
+      "id": "a2", "cefr": "A2", "name": "Le quotidien", "tagline": "Survie : voyager, raconter, échanger",
       "hours": 200,
       "cando": [
         "Je peux raconter une expérience passée et parler de ce que j'ai déjà fait.",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "b1", "cefr": "B1", "name": "Le Détroit de l'Indépendance", "tagline": "Seuil : se débrouiller seul, partout",
+      "id": "b1", "cefr": "B1", "name": "L'autonomie", "tagline": "Seuil : se débrouiller seul, partout",
       "hours": 400,
       "cando": [
         "Je peux raconter, rapporter et nuancer ce que les autres ont dit.",
@@ -149,7 +149,7 @@
       ]
     },
     {
-      "id": "b2", "cefr": "B2", "name": "Les Hauts-Fonds de l'Aisance", "tagline": "Avancé : parler avec aisance et précision",
+      "id": "b2", "cefr": "B2", "name": "L'aisance", "tagline": "Avancé : parler avec aisance et précision",
       "hours": 600,
       "cando": [
         "Je peux exprimer des regrets, des hypothèses sur le passé, des nuances de certitude.",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "c1", "cefr": "C1", "name": "La Mer des Nuances", "tagline": "Autonome : précision, style et registre",
+      "id": "c1", "cefr": "C1", "name": "La précision", "tagline": "Autonome : précision, style et registre",
       "hours": 800,
       "cando": [
         "Je peux m'exprimer spontanément et couramment sans chercher mes mots.",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "c2", "cefr": "C2", "name": "Le Cap de la Maîtrise", "tagline": "Maîtrise : penser en anglais",
+      "id": "c2", "cefr": "C2", "name": "La maîtrise", "tagline": "Maîtrise : penser en anglais",
       "hours": 1100,
       "cando": [
         "Je peux comprendre sans effort pratiquement tout ce que je lis ou entends.",

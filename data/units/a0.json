@@ -1,0 +1,660 @@
+{
+  "level": "a0",
+  "units": [
+    {
+      "id": "a0-01",
+      "goal": "Saluer quelqu'un, te présenter et prendre des nouvelles.",
+      "vocab": [
+        ["hello", "bonjour", "Hello, Anna!", "Bonjour, Anna !"],
+        ["hi", "salut", "Hi, Tom!", "Salut, Tom !", "familier"],
+        ["good morning", "bonjour (le matin)", "Good morning, Mr Smith.", "Bonjour, monsieur Smith."],
+        ["good afternoon", "bonjour (l'après-midi)", "Good afternoon, everyone.", "Bonjour à tous."],
+        ["good evening", "bonsoir", "Good evening, madam.", "Bonsoir, madame."],
+        ["good night", "bonne nuit", "Good night, see you tomorrow.", "Bonne nuit, à demain.", "seulement pour partir le soir ou aller dormir"],
+        ["goodbye", "au revoir", "Goodbye, Anna.", "Au revoir, Anna."],
+        ["bye", "salut, au revoir", "Bye! See you!", "Salut ! À plus !", "familier"],
+        ["see you", "à plus tard", "See you later!", "À plus tard !"],
+        ["name", "nom, prénom", "What's your name?", "Comment t'appelles-tu ?"],
+        ["my", "mon, ma, mes", "My name is Tom.", "Je m'appelle Tom."],
+        ["your", "ton, ta, tes / votre, vos", "Is this your bag?", "C'est ton sac ?"],
+        ["I am", "je suis", "I am Anna.", "Je suis Anna.", "forme courte : I'm"],
+        ["nice to meet you", "enchanté(e)", "Nice to meet you, Tom.", "Enchanté, Tom."],
+        ["how are you?", "comment vas-tu ?", "Hi, Anna! How are you?", "Salut, Anna ! Comment vas-tu ?"],
+        ["fine", "bien (je vais bien)", "I'm fine, thanks.", "Je vais bien, merci."],
+        ["thank you", "merci", "Thank you very much.", "Merci beaucoup."],
+        ["thanks", "merci (familier)", "Thanks, Tom!", "Merci, Tom !"],
+        ["and you?", "et toi ? / et vous ?", "I'm fine. And you?", "Je vais bien. Et toi ?"],
+        ["yes", "oui", "Yes, I am.", "Oui."],
+        ["no", "non", "No, thank you.", "Non, merci."]
+      ],
+      "lesson": [
+        { "h": "Dire bonjour" },
+        { "p": "{{Hello}} marche partout, avec tout le monde. {{Hi}} est plus familier, comme « salut ». Pour être poli avec un inconnu, on peut utiliser le moment de la journée :" },
+        { "table": [["{{Good morning}}", "jusqu'à midi"], ["{{Good afternoon}}", "de midi à 18 h environ"], ["{{Good evening}}", "le soir, en arrivant"]], "head": ["Salutation", "Quand ?"] },
+        { "trap": "{{Good night}} ne veut pas dire « bonsoir » ! On le dit seulement en **partant** le soir ou en allant se coucher. Pour dire bonsoir en arrivant : {{Good evening}} ou simplement {{Hello}}." },
+        { "h": "Se présenter" },
+        { "p": "Deux façons de dire « je m'appelle » :" },
+        { "ex": [["I'm Anna.", "Je suis Anna."], ["My name is Anna.", "Mon nom est Anna."], ["Nice to meet you.", "Enchantée."], ["Nice to meet you too.", "Enchanté aussi."]] },
+        { "rule": "**I** (je) s'écrit toujours avec une majuscule, même au milieu d'une phrase. **I'm** est la forme courte de **I am** : à l'oral, on utilise presque toujours la forme courte." },
+        { "h": "Prendre des nouvelles" },
+        { "ex": [["How are you?", "Comment vas-tu ?"], ["I'm fine, thanks. And you?", "Je vais bien, merci. Et toi ?"], ["I'm good, thank you.", "Je vais bien, merci."]] },
+        { "tip": "En anglais, {{How are you?}} est souvent une simple formule de politesse. On répond court et positif, même si la journée est difficile !" },
+        { "ukus": "UK familier : {{Alright?}} (= salut, ça va ?). US familier : {{How's it going?}} ou {{What's up?}}. Tu les entendras partout, mais {{Hello}} et {{How are you?}} restent les plus sûrs." },
+        { "p": "**You** veut dire à la fois « tu » et « vous » : l'anglais ne fait pas la différence. La politesse passe par le ton et des mots comme {{please}} et {{thank you}}." }
+      ],
+      "dialogue": {
+        "title": "At a party",
+        "scene": "Anna, une Anglaise, rencontre Tom, un Américain, à une fête.",
+        "cast": { "A": { "name": "Anna", "accent": "uk" }, "T": { "name": "Tom", "accent": "us" } },
+        "lines": [
+          ["A", "Hi! I'm Anna.", "Salut ! Je suis Anna."],
+          ["T", "Hello, Anna. My name is Tom.", "Bonjour, Anna. Je m'appelle Tom."],
+          ["A", "Nice to meet you, Tom.", "Enchantée, Tom."],
+          ["T", "Nice to meet you too. How are you?", "Enchanté aussi. Comment vas-tu ?"],
+          ["A", "I'm fine, thanks. And you?", "Je vais bien, merci. Et toi ?"],
+          ["T", "I'm good, thank you.", "Je vais bien, merci."],
+          ["A", "Oh, it's late! Goodbye, Tom.", "Oh, il est tard ! Au revoir, Tom."],
+          ["T", "Bye, Anna! See you!", "Salut, Anna ! À plus !"]
+        ]
+      },
+      "pron": {
+        "focus": "/h/",
+        "title": "Le /h/ soufflé",
+        "explain": "En français, le h ne se prononce jamais. En anglais, il se **souffle** : comme de la buée sur une vitre. Mets ta main devant ta bouche : tu dois sentir l'air sur {{hello}}, mais pas sur {{and}}.",
+        "words": ["hello", "hi", "how", "house", "happy", "hand", "home", "hotel"],
+        "pairs": [["hat", "at"], ["high", "I"], ["heat", "eat"], ["hand", "and"], ["hair", "air"], ["hill", "ill"]],
+        "sentences": ["Hello, how are you?", "His house is here."],
+        "tip": "Piège inverse : dans {{hour}} et {{honest}}, le h est muet, comme en français."
+      },
+      "exercises": [
+        { "t": "mcq", "q": "___ name is Tom.", "o": ["My", "I", "Me"], "a": 0, "why": "« Mon nom » = **my** name." },
+        { "t": "mcq", "instr": "Il est 9 h du matin. Tu dis :", "q": "…, Mrs Brown!", "o": ["Good morning", "Good evening", "Good night"], "a": 0 },
+        { "t": "mcq", "instr": "Il est 23 h, tu quittes une fête. Tu dis :", "q": "…, everyone!", "o": ["Good night", "Good morning", "Good afternoon"], "a": 0, "why": "Le soir, en partant : **Good night**." },
+        { "t": "cloze", "q": "I ___ Anna.", "a": ["am"], "why": "Je suis = **I am** (ou I'm)." },
+        { "t": "cloze", "q": "Nice to ___ you.", "a": ["meet"] },
+        { "t": "cloze", "q": "How ___ you?", "a": ["are"] },
+        { "t": "tr", "fr": "Je suis Tom.", "a": ["I am Tom."] },
+        { "t": "tr", "fr": "Enchanté.", "a": ["Nice to meet you."] },
+        { "t": "tr", "fr": "Comment vas-tu ?", "a": ["How are you?"] },
+        { "t": "tr", "fr": "Je vais bien, merci.", "a": ["I'm fine, thanks.", "I'm fine, thank you.", "I'm good, thanks.", "I'm good, thank you.", "Fine, thanks."] },
+        { "t": "order", "a": "My name is Anna.", "fr": "Je m'appelle Anna." },
+        { "t": "order", "a": "Nice to meet you too.", "fr": "Enchanté aussi." },
+        { "t": "mcq", "instr": "Quelle est la réponse naturelle ?", "q": "How are you?", "o": ["I'm fine, thanks. And you?", "I'm thirty.", "Yes, I am."], "a": 0 }
+      ],
+      "task": {
+        "speak": "Présente-toi à voix haute : salue, dis ton prénom, puis demande à l'autre comment il va.",
+        "write": "Écris un petit dialogue de 4 répliques : tu rencontres quelqu'un pour la première fois.",
+        "model": "Hi! I'm Max.\nHello, Max. My name is Sarah.\nNice to meet you, Sarah. How are you?\nI'm fine, thanks. And you?",
+        "checklist": ["Une salutation (Hello / Hi)", "I'm… ou My name is…", "Nice to meet you", "How are you?"]
+      }
+    },
+    {
+      "id": "a0-02",
+      "goal": "Connaître l'alphabet anglais, épeler ton nom et comprendre un nom épelé.",
+      "vocab": [
+        ["letter", "lettre", "It's a long word: nine letters.", "C'est un mot long : neuf lettres."],
+        ["alphabet", "alphabet", "The English alphabet has 26 letters.", "L'alphabet anglais a 26 lettres."],
+        ["word", "mot", "What is this word?", "Quel est ce mot ?"],
+        ["to spell", "épeler", "Can you spell it, please?", "Pouvez-vous l'épeler, s'il vous plaît ?"],
+        ["how do you spell…?", "comment s'écrit… ?", "How do you spell your name?", "Comment s'écrit ton nom ?"],
+        ["first name", "prénom", "My first name is Claire.", "Mon prénom est Claire."],
+        ["surname", "nom de famille", "What's your surname?", "Quel est ton nom de famille ?", "UK ; US : last name"],
+        ["last name", "nom de famille", "My last name is Dubois.", "Mon nom de famille est Dubois.", "US surtout"],
+        ["capital letter", "majuscule", "Write your name in capital letters.", "Écris ton nom en majuscules."],
+        ["double", "double (deux fois la même lettre)", "Double L, double E.", "Deux L, deux E."],
+        ["again", "encore, à nouveau", "Again, please.", "Encore une fois, s'il vous plaît."],
+        ["sorry?", "pardon ? (je n'ai pas compris)", "Sorry? Can you repeat?", "Pardon ? Vous pouvez répéter ?"],
+        ["please", "s'il te plaît / s'il vous plaît", "Your name, please.", "Votre nom, s'il vous plaît."],
+        ["what", "quel, quoi", "What's your name?", "Quel est ton nom ?"],
+        ["it's", "c'est", "It's Tom: T, O, M.", "C'est Tom : T, O, M."]
+      ],
+      "lesson": [
+        { "h": "L'alphabet par familles de sons" },
+        { "p": "Les lettres anglaises se retiennent mieux par groupes qui riment. Touche chaque lettre pour l'entendre." },
+        { "table": [["/eɪ/ (comme « eille »)", "{{A}} {{H}} {{J}} {{K}}"], ["/iː/ (« i » long)", "{{B}} {{C}} {{D}} {{E}} {{G}} {{P}} {{T}} {{V}}"], ["/e/ (« è » bref)", "{{F}} {{L}} {{M}} {{N}} {{S}} {{X}} {{Z}} (UK)"], ["/aɪ/ (« aïe »)", "{{I}} {{Y}}"], ["/əʊ/ (« eu-ou »)", "{{O}}"], ["/uː/ (« ou » long)", "{{Q}} {{U}} {{W}}"], ["/ɑː/ (« a » profond)", "{{R}}"]], "head": ["Son", "Lettres"] },
+        { "trap": "Les grands pièges des francophones : **E** se dit « i » /iː/ et **I** se dit « aïe » /aɪ/ — c'est l'inverse de ce qu'on croit ! **G** se dit /dʒiː/ (« dji ») et **J** se dit /dʒeɪ/ (« djeille »). **A** se dit /eɪ/ (« eille ») et **R** se dit /ɑː/." },
+        { "ukus": "La lettre Z : {{zed}} au Royaume-Uni, {{zee}} aux États-Unis. Pour deux lettres identiques, les Britanniques disent souvent « double L », les Américains plutôt « L, L »." },
+        { "h": "Épeler" },
+        { "ex": [["How do you spell your name?", "Comment s'écrit ton nom ?"], ["It's D, U, B, O, I, S.", "C'est D, U, B, O, I, S."], ["Can you spell that, please?", "Vous pouvez épeler, s'il vous plaît ?"], ["Sorry? Again, please.", "Pardon ? Encore une fois, s'il vous plaît."]] },
+        { "tip": "Entraîne-toi avec ton propre nom, ta ville et ton adresse e-mail : ce sont les mots que tu devras le plus souvent épeler." }
+      ],
+      "dialogue": {
+        "title": "At the hotel",
+        "scene": "Claire, une Française, arrive dans un hôtel à Londres.",
+        "cast": { "R": { "name": "Receptionist", "accent": "uk" }, "C": { "name": "Claire", "accent": "us" } },
+        "lines": [
+          ["R", "Good evening. What's your name, please?", "Bonsoir. Quel est votre nom, s'il vous plaît ?"],
+          ["C", "Good evening. My name is Claire Dubois.", "Bonsoir. Je m'appelle Claire Dubois."],
+          ["R", "How do you spell your surname?", "Comment s'écrit votre nom de famille ?"],
+          ["C", "D, U, B, O, I, S.", "D, U, B, O, I, S."],
+          ["R", "Sorry? Can you spell it again, please?", "Pardon ? Pouvez-vous l'épeler encore, s'il vous plaît ?"],
+          ["C", "Yes. D, U, B, O, I, S. Dubois.", "Oui. D, U, B, O, I, S. Dubois."],
+          ["R", "Thank you. And your first name is Claire?", "Merci. Et votre prénom est Claire ?"],
+          ["C", "Yes. C, L, A, I, R, E.", "Oui. C, L, A, I, R, E."],
+          ["R", "Thank you, Ms Dubois. Welcome!", "Merci, madame Dubois. Bienvenue !"]
+        ]
+      },
+      "pron": {
+        "focus": "lettres",
+        "title": "Les lettres pièges",
+        "explain": "Écoute bien les paires qui trompent les francophones. Répète chaque lettre en exagérant : **E** /iː/ sourire large, **I** /aɪ/ bouche qui s'ouvre puis se ferme.",
+        "words": ["A", "E", "I", "G", "J", "R", "H", "W", "Y"],
+        "pairs": [["E", "I"], ["G", "J"], ["A", "R"], ["A", "E"], ["I", "Y"]],
+        "sentences": ["How do you spell that?", "It's G, E, O, R, G, E."],
+        "tip": "Astuce mnémotechnique : « Agent J » → A et J riment ; « G comme Jeep » → G se dit /dʒiː/."
+      },
+      "exercises": [
+        { "t": "mcq", "instr": "Écoute et choisis la lettre entendue.", "audio": "the letter E", "q": null, "o": ["E", "I", "A"], "a": 0, "why": "E se dit /iː/." },
+        { "t": "mcq", "instr": "Écoute et choisis la lettre entendue.", "audio": "the letter I", "q": null, "o": ["E", "I", "Y"], "a": 1, "why": "I se dit /aɪ/." },
+        { "t": "mcq", "instr": "Écoute et choisis la lettre entendue.", "audio": "the letter G", "q": null, "o": ["J", "G", "Z"], "a": 1 },
+        { "t": "mcq", "instr": "Écoute et choisis la lettre entendue.", "audio": "the letter J", "q": null, "o": ["J", "G", "H"], "a": 0 },
+        { "t": "mcq", "instr": "Quelle lettre rime avec A ?", "q": "A…", "o": ["K", "E", "R"], "a": 0, "why": "A, H, J, K se disent tous avec /eɪ/." },
+        { "t": "mcq", "instr": "Quelle lettre rime avec B ?", "q": "B…", "o": ["T", "F", "I"], "a": 0 },
+        { "t": "cloze", "q": "How do you ___ your name?", "a": ["spell"] },
+        { "t": "cloze", "q": "My first ___ is Claire.", "a": ["name"] },
+        { "t": "tr", "fr": "Comment s'écrit ton nom ?", "a": ["How do you spell your name?"] },
+        { "t": "tr", "fr": "Pardon ? Encore une fois, s'il vous plaît.", "a": ["Sorry? Again, please.", "Sorry? Again please."] },
+        { "t": "tr", "fr": "Quel est ton prénom ?", "a": ["What's your first name?", "What is your first name?"] },
+        { "t": "order", "a": "Can you spell it, please?", "fr": "Pouvez-vous l'épeler, s'il vous plaît ?" },
+        { "t": "mcq", "instr": "Au Royaume-Uni, la dernière lettre se dit :", "q": "Z", "o": ["zed", "zee", "zi"], "a": 0, "why": "UK : zed ; US : zee." }
+      ],
+      "task": {
+        "speak": "Épelle à voix haute ton prénom, ton nom de famille et le nom de ta ville. Enregistre-toi et compare avec la voix.",
+        "write": "Écris le petit dialogue de l'hôtel avec ton propre nom.",
+        "model": "Good evening. What's your name, please?\nMy name is Lucas Martin.\nHow do you spell your surname?\nM, A, R, T, I, N.",
+        "checklist": ["What's your name?", "How do you spell…?", "Ton nom épelé lettre par lettre"]
+      }
+    },
+    {
+      "id": "a0-03",
+      "goal": "Compter jusqu'à 100, dire ton âge et donner un numéro de téléphone.",
+      "vocab": [
+        ["zero", "zéro", "Zero, one, two.", "Zéro, un, deux."],
+        ["one", "un", "One coffee, please.", "Un café, s'il vous plaît."],
+        ["two", "deux", "Two tickets, please.", "Deux billets, s'il vous plaît."],
+        ["three", "trois", "I have three sisters.", "J'ai trois sœurs."],
+        ["eleven", "onze", "Room eleven.", "Chambre onze."],
+        ["twelve", "douze", "It's twelve o'clock.", "Il est midi (douze heures)."],
+        ["thirteen", "treize", "She's thirteen.", "Elle a treize ans."],
+        ["fifteen", "quinze", "Fifteen minutes.", "Quinze minutes."],
+        ["twenty", "vingt", "Twenty euros.", "Vingt euros."],
+        ["thirty", "trente", "I'm thirty.", "J'ai trente ans."],
+        ["forty", "quarante", "Forty people.", "Quarante personnes."],
+        ["fifty", "cinquante", "Fifty pounds.", "Cinquante livres."],
+        ["a hundred", "cent", "A hundred dollars.", "Cent dollars."],
+        ["number", "numéro, nombre", "What's your phone number?", "Quel est ton numéro de téléphone ?"],
+        ["phone number", "numéro de téléphone", "My phone number is 06 12 34 56 78.", "Mon numéro est le 06 12 34 56 78."],
+        ["how old are you?", "quel âge as-tu ?", "How old are you? I'm 25.", "Quel âge as-tu ? J'ai 25 ans."],
+        ["years old", "ans (âge)", "I'm 25 years old.", "J'ai 25 ans."],
+        ["age", "âge", "What's your age?", "Quel est ton âge ?"]
+      ],
+      "lesson": [
+        { "h": "De 0 à 20" },
+        { "table": [["0 zero", "1 one", "2 two", "3 three", "4 four"], ["5 five", "6 six", "7 seven", "8 eight", "9 nine"], ["10 ten", "11 eleven", "12 twelve", "13 thirteen", "14 fourteen"], ["15 fifteen", "16 sixteen", "17 seventeen", "18 eighteen", "19 nineteen"]] },
+        { "p": "De 13 à 19, on ajoute **-teen** : {{thirteen}}, {{fourteen}}… L'accent tombe sur **-teen** : thir**TEEN**." },
+        { "h": "Les dizaines" },
+        { "table": [["20 twenty", "30 thirty", "40 forty"], ["50 fifty", "60 sixty", "70 seventy"], ["80 eighty", "90 ninety", "100 a hundred"]] },
+        { "p": "Les dizaines finissent en **-ty**, avec l'accent au début : **THIR**ty. Pour 21 à 99, on relie par un tiret : {{twenty-one}}, {{forty-five}}, {{ninety-nine}}." },
+        { "trap": "Pas de « soixante-dix » ni de « quatre-vingts » : 70 = {{seventy}}, 80 = {{eighty}}, 90 = {{ninety}}. C'est plus simple qu'en français ! Attention à l'orthographe : **forty** (sans u), même si on écrit **four**." },
+        { "h": "L'âge" },
+        { "ex": [["How old are you?", "Quel âge as-tu ?"], ["I'm 25.", "J'ai 25 ans."], ["I'm 25 years old.", "J'ai 25 ans."]] },
+        { "trap": "En anglais, on **est** son âge : {{I am 25}}. Jamais « I have 25 years » !" },
+        { "h": "Les numéros de téléphone" },
+        { "p": "On dit les chiffres un par un, avec de petites pauses : 06 12 34 → « oh six, one two, three four »." },
+        { "ukus": "UK : 0 se dit souvent {{oh}} et deux chiffres identiques {{double}} (55 = « double five »). US : on dit plutôt {{zero}} et « five five »." }
+      ],
+      "dialogue": {
+        "title": "A new colleague",
+        "scene": "Premier jour au travail : Sam remplit une fiche avec Léa.",
+        "cast": { "S": { "name": "Sam", "accent": "us" }, "L": { "name": "Léa", "accent": "uk" } },
+        "lines": [
+          ["S", "Hi, Léa. What's your phone number?", "Salut, Léa. Quel est ton numéro de téléphone ?"],
+          ["L", "It's oh seven, nine eight, four five, double three, one two.", "C'est le 07 98 45 33 12."],
+          ["S", "Sorry, can you repeat, please?", "Pardon, tu peux répéter, s'il te plaît ?"],
+          ["L", "Yes. Oh seven, nine eight, four five, three three, one two.", "Oui. 07 98 45 33 12."],
+          ["S", "Thanks. And how old are you?", "Merci. Et quel âge as-tu ?"],
+          ["L", "I'm thirty. And you?", "J'ai trente ans. Et toi ?"],
+          ["S", "I'm thirteen… No! I'm thirty too!", "J'ai treize ans… Non ! J'ai trente ans aussi !"]
+        ]
+      },
+      "pron": {
+        "focus": "-teen / -ty",
+        "title": "-teen ou -ty ?",
+        "explain": "C'est le piège n°1 au téléphone. **-teen** est long et accentué : thir**TEEN**. **-ty** est court, l'accent est au début : **THIR**ty. En américain, le t de -ty ressemble souvent à un d rapide : « thirdy ».",
+        "words": ["thirteen", "thirty", "fourteen", "forty", "fifteen", "fifty", "eighteen", "eighty"],
+        "pairs": [["thirteen", "thirty"], ["fourteen", "forty"], ["fifteen", "fifty"], ["sixteen", "sixty"], ["seventeen", "seventy"], ["eighteen", "eighty"], ["nineteen", "ninety"]],
+        "sentences": ["I'm thirteen, not thirty.", "Room fifteen, not fifty."],
+        "tip": "En cas de doute, on peut demander : {{One three or three zero?}}"
+      },
+      "exercises": [
+        { "t": "mcq", "instr": "Écoute et choisis le nombre.", "audio": "thirteen", "q": null, "o": ["13", "30", "3"], "a": 0 },
+        { "t": "mcq", "instr": "Écoute et choisis le nombre.", "audio": "forty", "q": null, "o": ["14", "40", "4"], "a": 1 },
+        { "t": "mcq", "instr": "Écoute et choisis le nombre.", "audio": "fifty-five", "q": null, "o": ["15", "55", "65"], "a": 1 },
+        { "t": "mcq", "instr": "Écoute et choisis le nombre.", "audio": "eighteen", "q": null, "o": ["18", "80", "8"], "a": 0 },
+        { "t": "cloze", "instr": "Écris le nombre en lettres.", "q": "12 = ___", "a": ["twelve"] },
+        { "t": "cloze", "instr": "Écris le nombre en lettres.", "q": "40 = ___", "a": ["forty"], "why": "**forty** s'écrit sans u." },
+        { "t": "cloze", "instr": "Écris le nombre en lettres.", "q": "21 = ___", "a": ["twenty-one", "twenty one"] },
+        { "t": "cloze", "q": "How ___ are you?", "a": ["old"] },
+        { "t": "tr", "fr": "J'ai trente ans.", "a": ["I'm thirty.", "I'm thirty years old.", "I'm 30.", "I'm 30 years old."], "why": "On **est** son âge : I am thirty." },
+        { "t": "tr", "fr": "Quel est ton numéro de téléphone ?", "a": ["What's your phone number?", "What is your phone number?"] },
+        { "t": "mcq", "instr": "Quelle phrase est correcte ?", "q": "J'ai 25 ans.", "o": ["I'm 25.", "I have 25 years.", "I have 25."], "a": 0 },
+        { "t": "order", "a": "How old are you?", "fr": "Quel âge as-tu ?" }
+      ],
+      "task": {
+        "speak": "Dis à voix haute ton âge, puis ton numéro de téléphone (ou un numéro inventé) chiffre par chiffre, à l'anglaise.",
+        "write": "Écris en lettres : ton âge, ton année de naissance chiffre par chiffre, et trois nombres entre 13 et 99.",
+        "model": "I'm thirty-four years old.\nMy phone number is oh six, one two, three four, five six, seven eight.",
+        "checklist": ["I'm + âge", "Un numéro de téléphone", "Un nombre en -teen et un en -ty"]
+      }
+    },
+    {
+      "id": "a0-04",
+      "goal": "Utiliser le verbe « be » à la forme affirmative et dire d'où tu viens.",
+      "vocab": [
+        ["I", "je", "I am French.", "Je suis français."],
+        ["you", "tu, vous", "You are my friend.", "Tu es mon ami."],
+        ["he", "il (personne)", "He is from Spain.", "Il vient d'Espagne."],
+        ["she", "elle (personne)", "She is English.", "Elle est anglaise."],
+        ["it", "il, elle (chose, animal)", "It is a cat.", "C'est un chat."],
+        ["we", "nous", "We are friends.", "Nous sommes amis."],
+        ["they", "ils, elles", "They are American.", "Ils sont américains."],
+        ["from", "de (origine)", "I'm from Lyon.", "Je viens de Lyon."],
+        ["country", "pays", "France is a big country.", "La France est un grand pays."],
+        ["city", "ville", "London is a big city.", "Londres est une grande ville."],
+        ["France", "la France", "I'm from France.", "Je viens de France."],
+        ["French", "français", "She's French.", "Elle est française."],
+        ["England", "l'Angleterre", "Anna is from England.", "Anna vient d'Angleterre."],
+        ["English", "anglais", "Anna is English.", "Anna est anglaise."],
+        ["British", "britannique", "He's British.", "Il est britannique."],
+        ["the United States", "les États-Unis", "Tom is from the United States.", "Tom vient des États-Unis."],
+        ["American", "américain", "Tom is American.", "Tom est américain."],
+        ["Spanish", "espagnol", "Carlos is Spanish.", "Carlos est espagnol."],
+        ["German", "allemand", "My friend is German.", "Mon ami est allemand."],
+        ["Italian", "italien", "The food is Italian.", "La cuisine est italienne."]
+      ],
+      "lesson": [
+        { "h": "Le verbe « be » (être)" },
+        { "table": [["I am", "I'm", "je suis"], ["you are", "you're", "tu es / vous êtes"], ["he is", "he's", "il est"], ["she is", "she's", "elle est"], ["it is", "it's", "il/elle est (chose)"], ["we are", "we're", "nous sommes"], ["they are", "they're", "ils/elles sont"]], "head": ["Forme complète", "Forme courte", "Français"] },
+        { "rule": "Trois formes seulement : **am** (avec I), **is** (avec he, she, it), **are** (avec you, we, they)." },
+        { "p": "À l'oral et dans les messages, on utilise les **formes courtes** : {{I'm}}, {{you're}}, {{she's}}… Les formes complètes sont pour l'écrit formel ou l'insistance." },
+        { "h": "He, she ou it ?" },
+        { "p": "**He** = un homme, **she** = une femme, **it** = une chose, une idée, un animal (en général). Il n'y a pas de masculin/féminin pour les objets : une table = {{it}}." },
+        { "trap": "« C'est » se dit {{it's}} : {{It's a book.}} Ne traduis pas mot à mot « ce est »." },
+        { "h": "Dire d'où l'on vient" },
+        { "ex": [["I'm from France.", "Je viens de France."], ["I'm French.", "Je suis français(e)."], ["Where are you from?", "D'où viens-tu ?"], ["We're from Canada.", "Nous venons du Canada."]] },
+        { "trap": "Les nationalités et les langues prennent **toujours une majuscule** : {{French}}, {{English}}, {{American}}. Et l'adjectif ne s'accorde jamais : {{a French woman}}, {{French people}}." },
+        { "ukus": "{{England}} n'est qu'une partie du Royaume-Uni ({{the UK}}), avec l'Écosse, le pays de Galles et l'Irlande du Nord. Un Écossais est {{British}} et {{Scottish}}, mais pas {{English}} : attention, c'est sensible !" }
+      ],
+      "dialogue": {
+        "title": "International students",
+        "scene": "Premier jour dans une école de langues à Dublin.",
+        "cast": { "M": { "name": "Mia", "accent": "uk" }, "J": { "name": "Jake", "accent": "us" } },
+        "lines": [
+          ["M", "Hi, I'm Mia. I'm from England.", "Salut, je suis Mia. Je viens d'Angleterre."],
+          ["J", "Hello, Mia. I'm Jake. I'm American.", "Bonjour, Mia. Je suis Jake. Je suis américain."],
+          ["M", "Nice to meet you. And she is…?", "Enchantée. Et elle, c'est… ?"],
+          ["J", "She's Sofia. She's Italian. She's from Rome.", "C'est Sofia. Elle est italienne. Elle vient de Rome."],
+          ["M", "And they are from Spain?", "Et eux viennent d'Espagne ?"],
+          ["J", "Yes, they're Spanish. We're all new here!", "Oui, ils sont espagnols. On est tous nouveaux ici !"]
+        ]
+      },
+      "pron": {
+        "focus": "contractions",
+        "title": "Les formes courtes",
+        "explain": "Les formes courtes ne sont pas « paresseuses » : c'est la prononciation normale. {{I'm}} = une syllabe, {{you're}} ressemble à « yor », {{they're}} à « dère », {{we're}} à « wir ».",
+        "words": ["I'm", "you're", "he's", "she's", "it's", "we're", "they're"],
+        "pairs": [["he's", "his"], ["it's", "is"], ["we're", "were"]],
+        "sentences": ["I'm French and she's English.", "They're from New York."],
+        "tip": "{{they're}}, {{their}} et {{there}} se prononcent presque pareil : seul le contexte les distingue."
+      },
+      "exercises": [
+        { "t": "mcq", "q": "She ___ from Spain.", "o": ["is", "are", "am"], "a": 0 },
+        { "t": "mcq", "q": "We ___ friends.", "o": ["are", "is", "am"], "a": 0 },
+        { "t": "mcq", "q": "I ___ French.", "o": ["am", "is", "are"], "a": 0 },
+        { "t": "mcq", "instr": "Remplace « the book » par un pronom.", "q": "The book is new. → ___ is new.", "o": ["It", "He", "She"], "a": 0, "why": "Une chose = **it**." },
+        { "t": "cloze", "q": "They ___ American.", "a": ["are"] },
+        { "t": "cloze", "q": "He ___ from London.", "a": ["is"] },
+        { "t": "cloze", "instr": "Complète avec la forme courte.", "q": "you are = ___", "a": ["you're"] },
+        { "t": "tr", "fr": "Je viens de France.", "a": ["I'm from France."] },
+        { "t": "tr", "fr": "Elle est anglaise.", "a": ["She's English.", "She is English."] },
+        { "t": "tr", "fr": "Nous sommes amis.", "a": ["We're friends."] },
+        { "t": "tr", "fr": "C'est une grande ville.", "a": ["It's a big city."] },
+        { "t": "mcq", "instr": "Quelle phrase est correcte ?", "q": "Il est français.", "o": ["He's French.", "He's french.", "He's Frenchs."], "a": 0, "why": "Majuscule obligatoire, pas d'accord." },
+        { "t": "order", "a": "They are from the United States.", "fr": "Ils viennent des États-Unis." }
+      ],
+      "task": {
+        "speak": "Présente trois personnes que tu connais : prénom, nationalité, ville d'origine.",
+        "write": "Écris 5 phrases avec I, he, she, we, they et le verbe be.",
+        "model": "I'm Lucas. I'm French. I'm from Nantes.\nMy friend Ana is Spanish. She's from Madrid.\nWe're friends.",
+        "checklist": ["am, is, are", "from + ville ou pays", "Une nationalité avec majuscule"]
+      }
+    },
+    {
+      "id": "a0-05",
+      "goal": "Poser des questions avec « be », répondre oui / non et utiliser la négation.",
+      "vocab": [
+        ["where", "où", "Where are you from?", "D'où viens-tu ?"],
+        ["job", "travail, métier", "What's your job?", "Quel est ton métier ?"],
+        ["student", "étudiant(e)", "I'm a student.", "Je suis étudiant."],
+        ["teacher", "professeur", "She's a teacher.", "Elle est professeure."],
+        ["doctor", "médecin", "Is he a doctor?", "Est-il médecin ?"],
+        ["engineer", "ingénieur", "I'm an engineer.", "Je suis ingénieur."],
+        ["nurse", "infirmier, infirmière", "My sister is a nurse.", "Ma sœur est infirmière."],
+        ["tired", "fatigué", "Are you tired?", "Es-tu fatigué ?"],
+        ["hungry", "qui a faim", "I'm hungry.", "J'ai faim."],
+        ["thirsty", "qui a soif", "Are you thirsty?", "As-tu soif ?"],
+        ["cold", "qui a froid, froid", "I'm cold.", "J'ai froid."],
+        ["hot", "qui a chaud, chaud", "It's hot today.", "Il fait chaud aujourd'hui."],
+        ["happy", "heureux, content", "She's very happy.", "Elle est très contente."],
+        ["married", "marié", "Are you married?", "Es-tu marié ?"],
+        ["ready", "prêt", "Are you ready?", "Es-tu prêt ?"],
+        ["not", "ne… pas", "I'm not tired.", "Je ne suis pas fatigué."],
+        ["here", "ici", "Is Tom here?", "Tom est-il ici ?"]
+      ],
+      "lesson": [
+        { "h": "Poser une question : on inverse" },
+        { "p": "Pour poser une question avec **be**, on place le verbe **avant** le sujet :" },
+        { "ex": [["You are French. → Are you French?", "Tu es français. → Es-tu français ?"], ["She is a teacher. → Is she a teacher?", "Elle est prof. → Est-elle prof ?"], ["They are ready. → Are they ready?", "Ils sont prêts. → Sont-ils prêts ?"]] },
+        { "h": "Répondre court" },
+        { "table": [["Are you tired?", "Yes, I am.", "No, I'm not."], ["Is he a doctor?", "Yes, he is.", "No, he isn't."], ["Are they here?", "Yes, they are.", "No, they aren't."]], "head": ["Question", "Oui", "Non"] },
+        { "trap": "Dans une réponse courte affirmative, **pas de forme contractée** : {{Yes, I am.}} et jamais « Yes, I'm. »" },
+        { "h": "La négation : be + not" },
+        { "table": [["I am not", "I'm not"], ["he / she / it is not", "isn't (ou he's not)"], ["you / we / they are not", "aren't (ou you're not)"]], "head": ["Complet", "Court"] },
+        { "h": "Questions avec un mot interrogatif" },
+        { "ex": [["Where are you from?", "D'où viens-tu ?"], ["What's your job?", "Quel est ton métier ?"], ["How are you?", "Comment vas-tu ?"]] },
+        { "trap": "Pour un métier, on met **a / an** : {{I'm a teacher}}, {{She's an engineer}}. En français on dit « je suis prof » sans article, en anglais c'est obligatoire !" },
+        { "trap": "Avoir faim, soif, froid, chaud, 20 ans… se disent avec **be** : {{I'm hungry}}, {{I'm cold}}. Jamais « I have hungry »." }
+      ],
+      "dialogue": {
+        "title": "On the train",
+        "scene": "Dans le train pour Édimbourg, deux voyageurs discutent.",
+        "cast": { "E": { "name": "Emma", "accent": "uk" }, "D": { "name": "Daniel", "accent": "us" } },
+        "lines": [
+          ["E", "Excuse me, is this seat free?", "Excusez-moi, cette place est libre ?"],
+          ["D", "Yes, it is. Are you from Scotland?", "Oui. Vous êtes écossaise ?"],
+          ["E", "No, I'm not. I'm from London. And you? Are you American?", "Non. Je suis de Londres. Et vous ? Vous êtes américain ?"],
+          ["D", "Yes, I am. I'm from Boston.", "Oui. Je viens de Boston."],
+          ["E", "What's your job?", "Que faites-vous dans la vie ?"],
+          ["D", "I'm an engineer. And you? Are you a student?", "Je suis ingénieur. Et vous ? Vous êtes étudiante ?"],
+          ["E", "No, I'm a nurse. Oh, are you hungry? It's a long trip!", "Non, je suis infirmière. Oh, vous avez faim ? Le voyage est long !"],
+          ["D", "Yes, I am. Thank you!", "Oui. Merci !"]
+        ]
+      },
+      "pron": {
+        "focus": "intonation",
+        "title": "L'intonation des questions",
+        "explain": "Une question fermée (réponse oui / non) **monte** à la fin : {{Are you tired?}} ↗. Une question avec un mot interrogatif (where, what, how) **descend** à la fin : {{Where are you from?}} ↘. Imite la voix, en exagérant la mélodie.",
+        "words": ["Are you ready?", "Is she French?", "Where are you from?", "What's your job?"],
+        "pairs": [],
+        "sentences": ["Are you a student?", "Where is he from?", "Is it hot today?", "How are you?"],
+        "tip": "Une question qui descend en anglais peut sonner sec : pour les questions oui / non, pense à faire monter la voix."
+      },
+      "exercises": [
+        { "t": "tf", "instr": "Transforme en question.", "q": "You are tired.", "a": ["Are you tired?"] },
+        { "t": "tf", "instr": "Transforme en question.", "q": "She is a doctor.", "a": ["Is she a doctor?"] },
+        { "t": "tf", "instr": "Mets à la forme négative (forme courte).", "q": "He is married.", "a": ["He isn't married.", "He's not married."] },
+        { "t": "tf", "instr": "Mets à la forme négative (forme courte).", "q": "We are ready.", "a": ["We aren't ready.", "We're not ready."] },
+        { "t": "mcq", "q": "Are you French? — Yes, ___", "o": ["I am.", "I'm.", "I are."], "a": 0, "why": "Pas de contraction en fin de réponse courte." },
+        { "t": "mcq", "q": "Is she a nurse? — No, ___", "o": ["she isn't.", "she not.", "she aren't."], "a": 0 },
+        { "t": "mcq", "q": "I'm ___ engineer.", "o": ["an", "a", "—"], "a": 0, "why": "**an** devant un son de voyelle : an engineer." },
+        { "t": "cloze", "q": "___ are you from?", "a": ["Where"] },
+        { "t": "tr", "fr": "J'ai faim.", "a": ["I'm hungry."], "why": "Avoir faim = **be** hungry." },
+        { "t": "tr", "fr": "Elle est professeure.", "a": ["She's a teacher."], "why": "Article obligatoire devant un métier." },
+        { "t": "tr", "fr": "Es-tu prêt ?", "a": ["Are you ready?"] },
+        { "t": "tr", "fr": "Je ne suis pas fatigué.", "a": ["I'm not tired."] },
+        { "t": "order", "a": "What is your job?", "fr": "Quel est ton métier ?" }
+      ],
+      "task": {
+        "speak": "Pose à voix haute 5 questions avec be (Are you…? Is he…? Where…?) et réponds-y toi-même.",
+        "write": "Écris un mini-interview : 4 questions et leurs réponses courtes.",
+        "model": "Are you French? Yes, I am.\nAre you a student? No, I'm not. I'm a designer.\nWhere are you from? I'm from Lille.\nAre you tired? No, I'm not!",
+        "checklist": ["Inversion be + sujet", "Réponses courtes (Yes, I am / No, I'm not)", "a / an devant le métier"]
+      }
+    },
+    {
+      "id": "a0-06",
+      "goal": "Nommer des objets avec a / an, this / that, et former les pluriels.",
+      "vocab": [
+        ["book", "livre", "This is my book.", "C'est mon livre."],
+        ["pen", "stylo", "Can I have a pen?", "Je peux avoir un stylo ?"],
+        ["phone", "téléphone", "That's my phone.", "C'est mon téléphone."],
+        ["bag", "sac", "Is this your bag?", "C'est ton sac ?"],
+        ["key", "clé", "Where are my keys?", "Où sont mes clés ?"],
+        ["table", "table", "The keys are on the table.", "Les clés sont sur la table."],
+        ["chair", "chaise", "This chair is free.", "Cette chaise est libre."],
+        ["apple", "pomme", "An apple a day.", "Une pomme par jour."],
+        ["umbrella", "parapluie", "Take an umbrella!", "Prends un parapluie !"],
+        ["glass", "verre", "A glass of water, please.", "Un verre d'eau, s'il vous plaît."],
+        ["watch", "montre", "It's a nice watch.", "C'est une jolie montre."],
+        ["box", "boîte", "These boxes are heavy.", "Ces boîtes sont lourdes."],
+        ["bottle", "bouteille", "A bottle of water.", "Une bouteille d'eau."],
+        ["computer", "ordinateur", "That computer is new.", "Cet ordinateur est neuf."],
+        ["door", "porte", "Close the door, please.", "Ferme la porte, s'il te plaît."],
+        ["window", "fenêtre", "Open the window.", "Ouvre la fenêtre."],
+        ["man", "homme", "That man is my teacher.", "Cet homme est mon professeur.", "pluriel : men"],
+        ["woman", "femme", "This woman is a doctor.", "Cette femme est médecin.", "pluriel : women"],
+        ["child", "enfant", "One child, two children.", "Un enfant, deux enfants.", "pluriel : children"],
+        ["people", "gens, personnes", "These people are French.", "Ces gens sont français.", "pluriel de person"]
+      ],
+      "lesson": [
+        { "h": "A ou an ?" },
+        { "p": "**a** devant un **son** de consonne, **an** devant un **son** de voyelle. C'est le son qui compte, pas la lettre !" },
+        { "ex": [["a book, a pen, a computer", "un livre, un stylo, un ordinateur"], ["an apple, an umbrella, an engineer", "une pomme, un parapluie, un ingénieur"], ["an hour", "une heure (h muet)"], ["a university", "une université (son /j/)"]] },
+        { "trap": "Le pluriel n'a pas d'article indéfini : « des livres » = {{books}} (ou {{some books}}). Jamais « a books »." },
+        { "h": "This, that, these, those" },
+        { "table": [["this", "ce… -ci (proche)", "these", "ces… -ci (proches)"], ["that", "ce… -là (loin)", "those", "ces… -là (loin)"]], "head": ["Singulier", "", "Pluriel", ""] },
+        { "ex": [["This is my phone.", "Ceci est mon téléphone."], ["That's your bag.", "Ça, c'est ton sac."], ["These keys are new.", "Ces clés-ci sont neuves."], ["Those people are nice.", "Ces gens-là sont sympas."]] },
+        { "h": "Le pluriel" },
+        { "table": [["règle générale : + s", "book → books"], ["après s, x, ch, sh : + es", "box → boxes, watch → watches"], ["consonne + y : -ies", "city → cities"], ["irréguliers", "man → men, woman → women, child → children, person → people"]] },
+        { "trap": "{{people}} est déjà un pluriel : {{People are nice}} (jamais « peoples are »)." },
+        { "tip": "Les adjectifs ne prennent jamais de -s : {{big books}}, {{new keys}}." }
+      ],
+      "dialogue": {
+        "title": "Lost and found",
+        "scene": "Au bureau des objets trouvés d'une gare.",
+        "cast": { "C": { "name": "Clerk", "accent": "us" }, "P": { "name": "Paul", "accent": "uk" } },
+        "lines": [
+          ["P", "Hello. Is this the lost and found?", "Bonjour. C'est bien les objets trouvés ?"],
+          ["C", "Yes, it is. What is it? A phone? A bag?", "Oui. Qu'est-ce que c'est ? Un téléphone ? Un sac ?"],
+          ["P", "It's an umbrella. A black umbrella.", "C'est un parapluie. Un parapluie noir."],
+          ["C", "Is this your umbrella?", "C'est votre parapluie ?"],
+          ["P", "No, it isn't. That's my umbrella, there!", "Non. Mon parapluie, c'est celui-là, là-bas !"],
+          ["C", "Here you are. And are these your keys?", "Tenez. Et ce sont vos clés ?"],
+          ["P", "Yes, they are! Thank you very much!", "Oui ! Merci beaucoup !"]
+        ]
+      },
+      "pron": {
+        "focus": "/s/ /z/ /ɪz/",
+        "title": "Le pluriel : trois sons",
+        "explain": "Le -s du pluriel se prononce de trois façons. **/s/** après un son sourd (p, t, k, f) : {{books}}, {{cats}}. **/z/** après un son voisé ou une voyelle : {{pens}}, {{keys}}, {{bags}}. **/ɪz/** (une syllabe en plus) après s, z, ch, sh, x : {{boxes}}, {{watches}}, {{glasses}}.",
+        "words": ["books", "cats", "pens", "keys", "bags", "boxes", "watches", "glasses"],
+        "pairs": [["box", "boxes"], ["watch", "watches"], ["key", "keys"], ["book", "books"]],
+        "sentences": ["These books and those boxes.", "My keys and my glasses."],
+        "tip": "Ne prononce jamais le s comme un s muet français : en anglais, on l'entend toujours."
+      },
+      "exercises": [
+        { "t": "mcq", "q": "___ apple", "o": ["an", "a"], "a": 0 },
+        { "t": "mcq", "q": "___ hour", "o": ["an", "a"], "a": 0, "why": "Le h de hour est muet : on entend une voyelle." },
+        { "t": "mcq", "q": "___ university", "o": ["a", "an"], "a": 0, "why": "university commence par le son /j/ (« you »)." },
+        { "t": "mcq", "instr": "Les clés sont dans ta main.", "q": "___ are my keys.", "o": ["These", "Those", "This"], "a": 0 },
+        { "t": "mcq", "instr": "La voiture est loin, de l'autre côté de la rue.", "q": "___ is my car.", "o": ["That", "These", "This"], "a": 0 },
+        { "t": "cloze", "instr": "Écris le pluriel.", "q": "one box → two ___", "a": ["boxes"] },
+        { "t": "cloze", "instr": "Écris le pluriel.", "q": "one child → two ___", "a": ["children"] },
+        { "t": "cloze", "instr": "Écris le pluriel.", "q": "one woman → two ___", "a": ["women"] },
+        { "t": "cloze", "instr": "Écris le pluriel.", "q": "one city → two ___", "a": ["cities"] },
+        { "t": "tr", "fr": "C'est mon téléphone.", "a": ["This is my phone.", "That's my phone.", "It's my phone."] },
+        { "t": "tr", "fr": "Ces gens sont gentils.", "a": ["These people are nice.", "Those people are nice."] },
+        { "t": "tr", "fr": "C'est un parapluie.", "a": ["It's an umbrella.", "This is an umbrella.", "That's an umbrella."] },
+        { "t": "order", "a": "Are these your keys?", "fr": "Ce sont tes clés ?" }
+      ],
+      "task": {
+        "speak": "Regarde autour de toi et nomme 8 objets à voix haute avec this / that / these / those.",
+        "write": "Décris ton bureau ou ta chambre en 5 phrases (objets, a / an, pluriels).",
+        "model": "This is my desk. That's my computer.\nThese are my books and those are my keys.\nThere's an umbrella next to the door.",
+        "checklist": ["a / an", "this / that / these / those", "Au moins deux pluriels"]
+      }
+    },
+    {
+      "id": "a0-07",
+      "goal": "Décrire des choses avec des couleurs et des adjectifs simples.",
+      "vocab": [
+        ["colour", "couleur", "What colour is it?", "C'est de quelle couleur ?", "UK ; US : color"],
+        ["red", "rouge", "A red car.", "Une voiture rouge."],
+        ["blue", "bleu", "The sky is blue.", "Le ciel est bleu."],
+        ["green", "vert", "Green tea, please.", "Du thé vert, s'il vous plaît."],
+        ["yellow", "jaune", "A yellow taxi.", "Un taxi jaune."],
+        ["black", "noir", "Black coffee.", "Du café noir."],
+        ["white", "blanc", "White wine.", "Du vin blanc."],
+        ["grey", "gris", "A grey cat.", "Un chat gris.", "UK ; US : gray"],
+        ["brown", "marron, brun", "Brown eyes.", "Des yeux marron."],
+        ["pink", "rose", "A pink shirt.", "Une chemise rose."],
+        ["purple", "violet", "A purple flower.", "Une fleur violette."],
+        ["big", "grand, gros", "A big house.", "Une grande maison."],
+        ["small", "petit", "A small dog.", "Un petit chien."],
+        ["new", "nouveau, neuf", "My new phone.", "Mon nouveau téléphone."],
+        ["old", "vieux, ancien", "An old book.", "Un vieux livre."],
+        ["good", "bon, bien", "A good idea.", "Une bonne idée."],
+        ["bad", "mauvais", "Bad weather.", "Mauvais temps."],
+        ["beautiful", "beau, magnifique", "A beautiful city.", "Une ville magnifique."],
+        ["cheap", "bon marché", "This bag is cheap.", "Ce sac n'est pas cher."],
+        ["expensive", "cher", "London is expensive.", "Londres est chère."],
+        ["very", "très", "It's very cold.", "Il fait très froid."]
+      ],
+      "lesson": [
+        { "h": "L'adjectif se place avant le nom" },
+        { "p": "En français, on dit « une voiture rouge ». En anglais, l'adjectif vient **avant** : {{a red car}}." },
+        { "ex": [["a red car", "une voiture rouge"], ["a big house", "une grande maison"], ["a beautiful old city", "une belle ville ancienne"], ["very good coffee", "du très bon café"]] },
+        { "rule": "L'adjectif est **invariable** : pas de féminin, pas de pluriel. {{a green apple}}, {{green apples}}, {{a green door}}." },
+        { "trap": "Jamais de -s à un adjectif : {{two red cars}} (pas « reds cars »)." },
+        { "h": "Après be" },
+        { "ex": [["The car is red.", "La voiture est rouge."], ["My bag is very old.", "Mon sac est très vieux."], ["What colour is your phone? — It's black.", "De quelle couleur est ton téléphone ? — Il est noir."]] },
+        { "ukus": "UK {{colour}}, {{grey}} — US {{color}}, {{gray}}. Les deux sont corrects ; garde-en une seule dans un même texte." },
+        { "tip": "{{very}} se place devant l'adjectif : {{very big}}, {{very cheap}}. Pour « trop », on dira {{too}} (unité A2)." }
+      ],
+      "dialogue": {
+        "title": "In a shop",
+        "scene": "Dans une boutique de vêtements à New York.",
+        "cast": { "S": { "name": "Shop assistant", "accent": "us" }, "N": { "name": "Nina", "accent": "uk" } },
+        "lines": [
+          ["S", "Hi! Can I help you?", "Bonjour ! Je peux vous aider ?"],
+          ["N", "Yes, please. Is this bag new?", "Oui, s'il vous plaît. Ce sac est nouveau ?"],
+          ["S", "Yes, it is. It's very beautiful.", "Oui. Il est très beau."],
+          ["N", "Is it expensive?", "Il est cher ?"],
+          ["S", "No, it isn't. It's cheap: twenty dollars.", "Non. Il n'est pas cher : vingt dollars."],
+          ["N", "Is it black?", "Il est noir ?"],
+          ["S", "No, it's dark blue. And this small bag is red.", "Non, il est bleu foncé. Et ce petit sac est rouge."],
+          ["N", "I like the blue bag. Thank you!", "J'aime le sac bleu. Merci !"]
+        ]
+      },
+      "pron": {
+        "focus": "/ʌ/",
+        "title": "Le son /ʌ/ de « colour »",
+        "explain": "Le son **/ʌ/** est un « a » bref et détendu, la bouche à peine ouverte, comme un « eu » qui s'échappe. On l'entend dans {{colour}}, {{but}}, {{much}}. Ne le confonds pas avec **/æ/** (bouche très ouverte, sourire) de {{cat}}.",
+        "words": ["colour", "but", "much", "cup", "sun", "money", "mother", "love"],
+        "pairs": [["cup", "cap"], ["much", "match"], ["but", "bat"], ["fun", "fan"], ["run", "ran"]],
+        "sentences": ["My mother loves the colour of the sun.", "Much money, but no fun."],
+        "tip": "Les mots écrits avec o mais prononcés /ʌ/ sont fréquents : {{mother}}, {{money}}, {{love}}, {{come}}, {{some}}."
+      },
+      "exercises": [
+        { "t": "mcq", "instr": "Quelle phrase est correcte ?", "q": "Une voiture rouge.", "o": ["A red car.", "A car red.", "A reds car."], "a": 0 },
+        { "t": "mcq", "instr": "Quelle phrase est correcte ?", "q": "Deux grandes maisons.", "o": ["Two big houses.", "Two bigs houses.", "Two houses bigs."], "a": 0, "why": "Adjectif avant le nom et invariable." },
+        { "t": "cloze", "q": "What ___ is your car? — It's grey.", "a": ["colour", "color"] },
+        { "t": "cloze", "instr": "Contraire de « cheap ».", "q": "cheap ≠ ___", "a": ["expensive"] },
+        { "t": "cloze", "instr": "Contraire de « big ».", "q": "big ≠ ___", "a": ["small", "little"] },
+        { "t": "cloze", "instr": "Contraire de « new ».", "q": "new ≠ ___", "a": ["old"] },
+        { "t": "tr", "fr": "Un petit chien noir.", "a": ["A small black dog.", "A little black dog."] },
+        { "t": "tr", "fr": "Le ciel est bleu.", "a": ["The sky is blue."] },
+        { "t": "tr", "fr": "C'est très cher.", "a": ["It's very expensive."] },
+        { "t": "tr", "fr": "Ma nouvelle montre est blanche.", "a": ["My new watch is white."] },
+        { "t": "order", "a": "This is a very good idea.", "fr": "C'est une très bonne idée." },
+        { "t": "mcq", "instr": "Quel mot contient le son /ʌ/ ?", "q": "…", "o": ["money", "cat", "car"], "a": 0 }
+      ],
+      "task": {
+        "speak": "Décris à voix haute 5 objets autour de toi : couleur, taille, neuf ou vieux, cher ou pas.",
+        "write": "Décris ta tenue du jour ou ta ville préférée en 5 phrases avec des adjectifs.",
+        "model": "My jacket is dark blue. It's very old but I love it.\nMy shoes are white and new.\nMy bag is small and cheap.",
+        "checklist": ["Adjectif avant le nom", "Adjectif après be", "very"]
+      }
+    },
+    {
+      "id": "a0-08",
+      "goal": "Gérer une conversation quand tu ne comprends pas, et comprendre les consignes.",
+      "vocab": [
+        ["I don't understand", "je ne comprends pas", "Sorry, I don't understand.", "Désolé, je ne comprends pas."],
+        ["I don't know", "je ne sais pas", "I don't know the answer.", "Je ne connais pas la réponse."],
+        ["can you repeat, please?", "pouvez-vous répéter, s'il vous plaît ?", "Sorry, can you repeat, please?", "Pardon, pouvez-vous répéter ?"],
+        ["slowly", "lentement", "Can you speak more slowly, please?", "Pouvez-vous parler plus lentement ?"],
+        ["what does … mean?", "que veut dire… ?", "What does 'busy' mean?", "Que veut dire « busy » ?"],
+        ["how do you say … in English?", "comment dit-on… en anglais ?", "How do you say 'merci' in English?", "Comment dit-on « merci » en anglais ?"],
+        ["listen", "écouter", "Listen to the dialogue.", "Écoute le dialogue."],
+        ["read", "lire", "Read the text.", "Lis le texte."],
+        ["write", "écrire", "Write your name here.", "Écris ton nom ici."],
+        ["look", "regarder", "Look at the picture.", "Regarde l'image."],
+        ["open", "ouvrir", "Open your book.", "Ouvre ton livre."],
+        ["close", "fermer", "Close the door, please.", "Ferme la porte, s'il te plaît."],
+        ["repeat", "répéter", "Repeat after me.", "Répète après moi."],
+        ["question", "question", "I have a question.", "J'ai une question."],
+        ["answer", "réponse, répondre", "What's the answer?", "Quelle est la réponse ?"],
+        ["page", "page", "Go to page ten.", "Va à la page dix."],
+        ["exercise", "exercice", "Do exercise two.", "Fais l'exercice deux."],
+        ["let's", "allons, faisons (on va…)", "Let's start!", "Commençons !"],
+        ["don't", "ne… pas (à l'impératif)", "Don't worry!", "Ne t'inquiète pas !"]
+      ],
+      "lesson": [
+        { "h": "Les phrases de survie" },
+        { "p": "Avec ces phrases, tu peux toujours garder le contact, même quand tu ne comprends pas. Apprends-les par cœur : elles servent à tous les niveaux." },
+        { "ex": [["Sorry?", "Pardon ?"], ["Can you repeat, please?", "Vous pouvez répéter, s'il vous plaît ?"], ["Can you speak more slowly, please?", "Vous pouvez parler plus lentement ?"], ["I don't understand.", "Je ne comprends pas."], ["What does 'cheap' mean?", "Que veut dire « cheap » ?"], ["How do you say 'chaise' in English?", "Comment dit-on « chaise » en anglais ?"], ["How do you spell that?", "Comment ça s'écrit ?"]] },
+        { "h": "L'impératif" },
+        { "p": "Pour donner une consigne, on utilise le verbe **seul**, sans sujet : {{Listen!}}, {{Open the door.}} Pour l'interdire : **Don't** + verbe." },
+        { "table": [["Listen.", "Écoute. / Écoutez."], ["Don't listen.", "N'écoute pas."], ["Let's listen.", "Écoutons."]], "head": ["Anglais", "Français"] },
+        { "rule": "La même forme sert pour « tu » et « vous ». Ajoute {{please}} pour être poli : {{Close the window, please.}}" },
+        { "trap": "« Comment on dit » se traduit par {{How do you say…?}}, pas « How we say ». Et « qu'est-ce que ça veut dire ? » = {{What does it mean?}}" },
+        { "tip": "{{Sorry?}} avec une voix qui monte = « pardon, je n'ai pas entendu ». C'est la façon la plus naturelle de faire répéter en Angleterre. Aux États-Unis, on entend aussi {{Excuse me?}}" }
+      ],
+      "dialogue": {
+        "title": "First English class",
+        "scene": "Premier cours d'anglais. La professeure parle vite…",
+        "cast": { "T": { "name": "Teacher", "accent": "uk" }, "L": { "name": "Louis", "accent": "us" } },
+        "lines": [
+          ["T", "OK everyone, open your books at page twelve and do exercise three.", "Bon, tout le monde, ouvrez vos livres page douze et faites l'exercice trois."],
+          ["L", "Sorry? Can you speak more slowly, please?", "Pardon ? Vous pouvez parler plus lentement, s'il vous plaît ?"],
+          ["T", "Of course. Open your book. Page twelve. Exercise three.", "Bien sûr. Ouvre ton livre. Page douze. Exercice trois."],
+          ["L", "Thank you. Excuse me, what does 'exercise' mean?", "Merci. Excusez-moi, que veut dire « exercise » ?"],
+          ["T", "It's 'exercice' in French.", "C'est « exercice » en français."],
+          ["L", "And how do you say 'stylo' in English?", "Et comment dit-on « stylo » en anglais ?"],
+          ["T", "Pen. P, E, N. Don't worry, it's easy!", "Pen. P, E, N. Ne t'inquiète pas, c'est facile !"]
+        ]
+      },
+      "pron": {
+        "focus": "rythme",
+        "title": "Le rythme : les mots accentués",
+        "explain": "L'anglais a un rythme particulier : les **mots importants** (noms, verbes, adjectifs, mots interrogatifs) sont forts et clairs, les petits mots (a, the, to, can, you) sont **faibles** et rapides. Exemple : « Can you **SPEAK** more **SLOW**ly, **PLEASE**? » Tape dans tes mains sur les syllabes fortes.",
+        "words": ["Sorry?", "I don't understand.", "Can you repeat, please?"],
+        "pairs": [],
+        "sentences": ["Can you speak more slowly, please?", "What does it mean?", "How do you say it in English?", "Open your book at page ten."],
+        "tip": "Si tu accentues tous les mots de la même façon (comme en français), on te comprendra moins bien. Ose les contrastes fort / faible !"
+      },
+      "exercises": [
+        { "t": "mcq", "instr": "Tu n'as pas entendu. Tu dis :", "q": "…", "o": ["Sorry?", "Thank you.", "Goodbye."], "a": 0 },
+        { "t": "mcq", "instr": "Ton interlocuteur parle trop vite. Tu dis :", "q": "…", "o": ["Can you speak more slowly, please?", "Can you speak more fast?", "Speak!"], "a": 0 },
+        { "t": "cloze", "q": "What does 'cheap' ___?", "a": ["mean"] },
+        { "t": "cloze", "q": "How do you ___ 'chaise' in English?", "a": ["say"] },
+        { "t": "cloze", "q": "___ worry! It's easy.", "a": ["Don't"] },
+        { "t": "cloze", "q": "I don't ___. Can you repeat?", "a": ["understand"] },
+        { "t": "tr", "fr": "Je ne sais pas.", "a": ["I don't know."] },
+        { "t": "tr", "fr": "Ouvre la fenêtre, s'il te plaît.", "a": ["Open the window, please.", "Please open the window."] },
+        { "t": "tr", "fr": "Ne ferme pas la porte.", "a": ["Don't close the door."] },
+        { "t": "tr", "fr": "Commençons !", "a": ["Let's start!", "Let's begin!"] },
+        { "t": "tr", "fr": "J'ai une question.", "a": ["I have a question.", "I've got a question."] },
+        { "t": "order", "a": "Can you repeat, please?", "fr": "Pouvez-vous répéter, s'il vous plaît ?" },
+        { "t": "order", "a": "How do you spell that?", "fr": "Comment ça s'écrit ?" }
+      ],
+      "task": {
+        "speak": "Joue la scène : quelqu'un te parle très vite en anglais. Utilise 5 phrases de survie différentes à voix haute.",
+        "write": "Écris les 7 phrases de survie de mémoire, puis vérifie avec la leçon.",
+        "model": "Sorry? Can you repeat, please?\nCan you speak more slowly, please?\nI don't understand.\nWhat does 'busy' mean?\nHow do you say 'chaise' in English?\nHow do you spell that?\nI don't know.",
+        "checklist": ["Faire répéter", "Demander le sens d'un mot", "Demander comment on dit"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "version": 1,
+  "levels": [
+    {
+      "id": "a0", "cefr": "A0", "name": "L'Île des Premiers Mots", "tagline": "Grand débutant : poser le pied à terre",
+      "hours": 30,
+      "cando": [
+        "Je peux saluer, me présenter et dire au revoir.",
+        "Je peux épeler mon nom et donner un numéro de téléphone.",
+        "Je peux dire d'où je viens et poser des questions simples avec « be ».",
+        "Je peux nommer des objets courants et des couleurs.",
+        "Je peux demander de répéter ou de parler plus lentement."
+      ],
+      "units": [
+        { "id": "a0-01", "en": "Hello!", "fr": "Bonjour !", "g": "I am / my name is", "l": "salutations", "p": "Le /h/ soufflé" },
+        { "id": "a0-02", "en": "A, B, C", "fr": "L'alphabet et épeler", "g": "How do you spell…?", "l": "lettres, prénoms", "p": "Les lettres pièges (A, E, I, G, J)" },
+        { "id": "a0-03", "en": "Numbers", "fr": "Les nombres de 0 à 100", "g": "How old…? / What's your number?", "l": "nombres, âge", "p": "-teen ou -ty ?" },
+        { "id": "a0-04", "en": "I am, you are", "fr": "Le verbe être", "g": "be : affirmation, pronoms sujets", "l": "pays, nationalités", "p": "Les contractions I'm, you're" },
+        { "id": "a0-05", "en": "Are you French?", "fr": "Questions avec « be »", "g": "be : questions, réponses courtes, négation", "l": "métiers de base, adjectifs d'état", "p": "L'intonation des questions" },
+        { "id": "a0-06", "en": "This and that", "fr": "Les objets autour de moi", "g": "a/an, this/that/these/those, pluriel", "l": "objets du quotidien", "p": "Le pluriel : /s/, /z/, /ɪz/" },
+        { "id": "a0-07", "en": "Colours", "fr": "Couleurs et adjectifs", "g": "adjectif + nom, very", "l": "couleurs, adjectifs courants", "p": "Le son /ʌ/ de « colour »" },
+        { "id": "a0-08", "en": "Sorry, can you repeat?", "fr": "Survivre en classe", "g": "impératif, phrases de survie", "l": "langage de la classe", "p": "Le rythme : les mots accentués" }
+      ],
+      "resources": [
+        { "t": "BBC Learning English – Starter", "u": "https://www.bbc.co.uk/learningenglish/english/", "k": "écoute", "d": "Courtes vidéos pour grands débutants." },
+        { "t": "British Council LearnEnglish – A1", "u": "https://learnenglish.britishcouncil.org/", "k": "cours", "d": "Grammaire et compréhension classées par niveau." },
+        { "t": "Sounds of Speech (Université de l'Iowa)", "u": "https://soundsofspeech.uiowa.edu/", "k": "prononciation", "d": "Animations de la bouche pour chaque son anglais." },
+        { "t": "Forvo", "u": "https://forvo.com/languages/en/", "k": "prononciation", "d": "Mots prononcés par des natifs du monde entier." }
+      ]
+    },
+    {
+      "id": "a1", "cefr": "A1", "name": "La Baie des Bases", "tagline": "Découverte : se débrouiller dans le quotidien",
+      "hours": 100,
+      "cando": [
+        "Je peux parler de ma famille, de mon travail et de mes habitudes.",
+        "Je peux commander au café, demander un prix et mon chemin.",
+        "Je peux raconter simplement mon dernier week-end au passé.",
+        "Je peux parler de mes projets et comparer deux choses.",
+        "Je peux écrire un message ou un e-mail très simple."
+      ],
+      "units": [
+        { "id": "a1-01", "en": "My family", "fr": "Ma famille", "g": "have got, possessifs, 's", "l": "famille", "p": "Le son /æ/" },
+        { "id": "a1-02", "en": "Every day", "fr": "Ma journée", "g": "présent simple (I, you, we, they)", "l": "routine, l'heure", "p": "/ɪ/ ou /iː/ : ship / sheep" },
+        { "id": "a1-03", "en": "She works in an office", "fr": "Il travaille, elle regarde", "g": "présent simple : le -s de la 3e personne", "l": "métiers, lieux de travail", "p": "Le -s final : /s/, /z/, /ɪz/" },
+        { "id": "a1-04", "en": "Do you like it?", "fr": "Goûts et questions", "g": "do/does : questions et négation", "l": "loisirs, like + -ing", "p": "Les formes faibles : do you → /djə/" },
+        { "id": "a1-05", "en": "How often?", "fr": "Fréquence", "g": "adverbes de fréquence", "l": "jours, moments de la semaine", "p": "Le son /ɔː/ de « always »" },
+        { "id": "a1-06", "en": "Food and drink", "fr": "Manger et boire", "g": "dénombrable / indénombrable, some / any", "l": "nourriture, boissons", "p": "/ʊ/ ou /uː/ : good / food" },
+        { "id": "a1-07", "en": "At the café", "fr": "Au café", "g": "I'd like…, Can I have…?, How much…?", "l": "commander, prix, monnaie", "p": "L'intonation polie" },
+        { "id": "a1-08", "en": "My home", "fr": "Chez moi", "g": "there is / there are, prépositions de lieu", "l": "pièces, meubles", "p": "Le son /ð/ de « there »" },
+        { "id": "a1-09", "en": "Around town", "fr": "En ville", "g": "impératif, demander son chemin", "l": "lieux, directions", "p": "Le son /w/ de « where »" },
+        { "id": "a1-10", "en": "I can swim!", "fr": "Capacités", "g": "can / can't", "l": "sports, compétences", "p": "can /kən/ ou can't /kɑːnt/ ?" },
+        { "id": "a1-11", "en": "Right now", "fr": "En ce moment", "g": "présent continu vs présent simple", "l": "vêtements, météo", "p": "Le son /ŋ/ de -ing" },
+        { "id": "a1-12", "en": "It's mine!", "fr": "À qui est-ce ?", "g": "pronoms compléments, whose, mine / yours", "l": "affaires personnelles", "p": "Les formes faibles : him, her, them" },
+        { "id": "a1-13", "en": "Where were you?", "fr": "Hier", "g": "passé de be : was / were", "l": "dates, mois, ordinaux", "p": "Le son /ɜː/ de « first »" },
+        { "id": "a1-14", "en": "Last weekend", "fr": "Le week-end dernier", "g": "prétérit des verbes réguliers", "l": "activités du week-end", "p": "-ed : /t/, /d/, /ɪd/" },
+        { "id": "a1-15", "en": "What did you do?", "fr": "Raconter au passé", "g": "prétérit irrégulier, did / didn't", "l": "voyages, vacances", "p": "Les irréguliers en /ɔː/ : bought, saw" },
+        { "id": "a1-16", "en": "Plans", "fr": "Mes projets", "g": "be going to", "l": "projets, expressions de temps futur", "p": "gonna : reconnaître l'oral rapide" },
+        { "id": "a1-17", "en": "Bigger and better", "fr": "Comparer", "g": "comparatifs et superlatifs", "l": "adjectifs de description", "p": "Le schwa /ə/ : -er, than" },
+        { "id": "a1-18", "en": "Hello, this is…", "fr": "Premiers pas au travail", "g": "would like, could, présentations pro", "l": "bureau, téléphone, e-mail", "p": "Dicter un e-mail : at, dot, underscore", "pro": true }
+      ],
+      "resources": [
+        { "t": "News in Levels (niveau 1)", "u": "https://www.newsinlevels.com/", "k": "lecture", "d": "Actualités réécrites en anglais très simple, avec audio." },
+        { "t": "ELLLO", "u": "https://www.elllo.org/", "k": "écoute", "d": "Des milliers de conversations réelles, accents variés, avec transcription." },
+        { "t": "Perfect English Grammar", "u": "https://www.perfect-english-grammar.com/", "k": "grammaire", "d": "Explications claires et exercices gratuits." },
+        { "t": "BBC Learning English – English In A Minute", "u": "https://www.bbc.co.uk/learningenglish/english/features/english-in-a-minute", "k": "écoute", "d": "Une minute, un point de langue." },
+        { "t": "Tatoeba", "u": "https://tatoeba.org/", "k": "phrases", "d": "La base de phrases utilisée par l'appli : cherches-y n'importe quel mot." }
+      ]
+    },
+    {
+      "id": "a2", "cefr": "A2", "name": "L'Archipel du Quotidien", "tagline": "Survie : voyager, raconter, échanger",
+      "hours": 200,
+      "cando": [
+        "Je peux raconter une expérience passée et parler de ce que j'ai déjà fait.",
+        "Je peux exprimer une obligation, un conseil, une possibilité.",
+        "Je peux me débrouiller en voyage : réserver, acheter, régler un problème simple.",
+        "Je peux écrire un e-mail simple pour demander ou remercier.",
+        "Je peux comprendre l'essentiel d'annonces et de messages courts."
+      ],
+      "units": [
+        { "id": "a2-01", "en": "Have you ever…?", "fr": "Expériences", "g": "present perfect : ever / never", "l": "expériences de vie", "p": "Formes faibles : have /əv/" },
+        { "id": "a2-02", "en": "Just, already, yet", "fr": "Present perfect ou prétérit ?", "g": "present perfect vs prétérit", "l": "tâches, nouvelles", "p": "Le son /dʒ/ de « just »" },
+        { "id": "a2-03", "en": "I think it will rain", "fr": "Le futur", "g": "will vs going to", "l": "météo, prédictions", "p": "Les contractions I'll, it'll" },
+        { "id": "a2-04", "en": "I'm meeting Sam tomorrow", "fr": "Rendez-vous", "g": "présent continu à valeur de futur", "l": "agenda, invitations", "p": "L'accent de phrase" },
+        { "id": "a2-05", "en": "You should see a doctor", "fr": "Santé et conseils", "g": "should, must, have to", "l": "corps, santé", "p": "Les consonnes muettes : should, could" },
+        { "id": "a2-06", "en": "Too much, not enough", "fr": "Quantités", "g": "much / many, a few / a little, too / enough", "l": "courses, emballages", "p": "/f/ ou /v/ : few / view" },
+        { "id": "a2-07", "en": "While I was walking…", "fr": "Raconter une histoire", "g": "prétérit continu, when / while", "l": "événements, accidents", "p": "Le son /ʒ/ de « usually »" },
+        { "id": "a2-08", "en": "Bored or boring?", "fr": "Manières et émotions", "g": "adverbes de manière, adjectifs en -ed / -ing", "l": "émotions", "p": "L'accent tonique des adjectifs" },
+        { "id": "a2-09", "en": "If it rains…", "fr": "Conditions réelles", "g": "1er conditionnel", "l": "projets, environnement", "p": "Les liaisons : if it → /ɪfɪt/" },
+        { "id": "a2-10", "en": "The man who…", "fr": "Décrire précisément", "g": "relatives : who, which, that, where", "l": "personnes, objets, lieux", "p": "Le son /θ/ de « thing »" },
+        { "id": "a2-11", "en": "I enjoy cooking", "fr": "Verbe + -ing ou + to", "g": "gérondif vs infinitif", "l": "loisirs, ambitions", "p": "Le r anglais (UK muet / US prononcé)" },
+        { "id": "a2-12", "en": "Get up, look for", "fr": "Phrasal verbs (1)", "g": "phrasal verbs courants", "l": "vie quotidienne", "p": "L'accent sur la particule" },
+        { "id": "a2-13", "en": "I used to…", "fr": "Autrefois", "g": "used to", "l": "enfance, changements", "p": "used to /ˈjuːstə/" },
+        { "id": "a2-14", "en": "Could you tell me…?", "fr": "Voyager", "g": "questions indirectes polies", "l": "aéroport, hôtel, transport", "p": "La politesse dans la voix" },
+        { "id": "a2-15", "en": "As good as…", "fr": "Comparer (suite)", "g": "as…as, not as…as, too / enough + adjectif", "l": "villes, logements", "p": "Le son /eɪ/ ou /e/ ?" },
+        { "id": "a2-16", "en": "For ten years", "fr": "Depuis…", "g": "present perfect + for / since", "l": "parcours de vie, travail", "p": "for /fə/ en forme faible" },
+        { "id": "a2-17", "en": "It might snow", "fr": "Possibilités", "g": "may, might, could", "l": "nature, loisirs plein air", "p": "Diphtongues /aɪ/ et /eɪ/" },
+        { "id": "a2-18", "en": "It was built in…", "fr": "Le passif (introduction)", "g": "passif présent et passé", "l": "inventions, monuments", "p": "Les terminaisons -ed après t/d" },
+        { "id": "a2-19", "en": "I'm writing to…", "fr": "E-mails et réunions simples", "g": "demandes polies, formules d'e-mail", "l": "bureau, réunions", "p": "Lire une adresse et des chiffres", "pro": true },
+        { "id": "a2-20", "en": "First, then, finally", "fr": "Relier ses idées", "g": "connecteurs : because, so, but, although", "l": "récits, instructions", "p": "Les pauses et le découpage" }
+      ],
+      "resources": [
+        { "t": "Breaking News English", "u": "https://breakingnewsenglish.com/", "k": "lecture", "d": "Une même actualité à 7 niveaux, avec audio et exercices." },
+        { "t": "BBC Learning English – The English We Speak", "u": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak", "k": "écoute", "d": "Expressions du quotidien en 3 minutes." },
+        { "t": "ESL Lab (Randall's)", "u": "https://www.esl-lab.com/", "k": "écoute", "d": "Exercices d'écoute classés par difficulté." },
+        { "t": "Simple English Wikipedia", "u": "https://simple.wikipedia.org/", "k": "lecture", "d": "L'encyclopédie en anglais simplifié." },
+        { "t": "Conversation Exchange", "u": "https://www.conversationexchange.com/", "k": "oral", "d": "Trouver un partenaire d'échange linguistique gratuit." }
+      ]
+    },
+    {
+      "id": "b1", "cefr": "B1", "name": "Le Détroit de l'Indépendance", "tagline": "Seuil : se débrouiller seul, partout",
+      "hours": 400,
+      "cando": [
+        "Je peux raconter, rapporter et nuancer ce que les autres ont dit.",
+        "Je peux exprimer mon opinion, être d'accord ou non, argumenter simplement.",
+        "Je peux passer un entretien d'embauche simple et présenter mon travail.",
+        "Je peux suivre une conversation courante à vitesse normale.",
+        "Je peux écrire un texte structuré sur un sujet familier."
+      ],
+      "units": [
+        { "id": "b1-01", "en": "I've been waiting", "fr": "Une action qui dure", "g": "present perfect continu", "l": "activités longues, fatigue", "p": "been /bɪn/ (US) ou /biːn/ (UK)" },
+        { "id": "b1-02", "en": "Had already left", "fr": "Le plus-que-parfait", "g": "past perfect, temps du récit", "l": "anecdotes, malentendus", "p": "La contraction 'd" },
+        { "id": "b1-03", "en": "If I won…", "fr": "Imaginer", "g": "2e conditionnel", "l": "rêves, argent", "p": "would /wʊd/ et sa forme faible" },
+        { "id": "b1-04", "en": "She said that…", "fr": "Rapporter des paroles", "g": "discours indirect : affirmations", "l": "conversations, rumeurs", "p": "Le décalage d'intonation" },
+        { "id": "b1-05", "en": "He asked me if…", "fr": "Rapporter des questions", "g": "discours indirect : questions et ordres", "l": "entretiens, consignes", "p": "Le son /ʃ/ ou /tʃ/" },
+        { "id": "b1-06", "en": "It has been done", "fr": "Le passif complet", "g": "passif à tous les temps", "l": "processus, fabrication", "p": "been, being : la différence" },
+        { "id": "b1-07", "en": "It must be…", "fr": "Déduire", "g": "must / might / can't be", "l": "mystères, objets", "p": "must /məst/ forme faible" },
+        { "id": "b1-08", "en": "This time next week", "fr": "Les futurs", "g": "futur continu, révision des futurs", "l": "planning, carrière", "p": "Le rythme des phrases longues" },
+        { "id": "b1-09", "en": "Which, by the way, …", "fr": "Relatives avancées", "g": "relatives déterminatives / explicatives", "l": "biographies", "p": "Les pauses des relatives explicatives" },
+        { "id": "b1-10", "en": "…isn't it?", "fr": "Les question tags", "g": "question tags, questions en écho", "l": "small talk", "p": "Intonation montante ou descendante" },
+        { "id": "b1-11", "en": "Turn it down", "fr": "Phrasal verbs (2)", "g": "phrasal verbs séparables", "l": "maison, technologie", "p": "Liaison consonne-voyelle" },
+        { "id": "b1-12", "en": "I'm used to it", "fr": "Habitudes", "g": "used to / be used to / get used to", "l": "expatriation, adaptation", "p": "Le son /juː/" },
+        { "id": "b1-13", "en": "Although, however, despite", "fr": "Contraste et but", "g": "connecteurs de contraste et de but", "l": "débats, choix", "p": "L'accent dans les connecteurs" },
+        { "id": "b1-14", "en": "I had my hair cut", "fr": "Faire faire", "g": "have / get something done", "l": "services", "p": "Le son /h/ en phrase" },
+        { "id": "b1-15", "en": "I wish I knew", "fr": "Souhaits et regrets", "g": "wish / if only + prétérit", "l": "vie, frustrations", "p": "Le son /ɪʃ/" },
+        { "id": "b1-16", "en": "Tell me about yourself", "fr": "Entretien d'embauche", "g": "parler de son parcours, points forts", "l": "CV, compétences", "p": "Assurance et débit", "pro": true },
+        { "id": "b1-17", "en": "Let me walk you through…", "fr": "Présenter", "g": "annoncer un plan, transitions", "l": "présentations", "p": "Mettre en relief un mot clé", "pro": true },
+        { "id": "b1-18", "en": "Can you hear me?", "fr": "Téléphone et visio", "g": "clarifier, faire répéter, reformuler", "l": "appels, visioconférence", "p": "Épeler et vérifier", "pro": true },
+        { "id": "b1-19", "en": "I see your point, but…", "fr": "Donner son avis", "g": "opinion, accord, désaccord nuancé", "l": "sujets de société", "p": "L'intonation du désaccord poli" },
+        { "id": "b1-20", "en": "Make or do?", "fr": "Collocations", "g": "make / do, have / take, get", "l": "collocations fréquentes", "p": "Les groupes de mots liés" },
+        { "id": "b1-21", "en": "Un-, -ful, -ness", "fr": "Former des mots", "g": "préfixes et suffixes", "l": "familles de mots", "p": "Le déplacement de l'accent (PHOtograph / phoTOgraphy)" },
+        { "id": "b1-22", "en": "The build is broken", "fr": "Anglais de la tech", "g": "présent et passé dans les comptes rendus", "l": "logiciel, bugs, délais", "p": "Prononcer le jargon : cache, GUI, SQL", "pro": true }
+      ],
+      "resources": [
+        { "t": "BBC Learning English – 6 Minute English", "u": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english", "k": "écoute", "d": "Un sujet d'actualité, deux présentateurs, transcript complet." },
+        { "t": "YouGlish", "u": "https://youglish.com/", "k": "prononciation", "d": "N'importe quel mot prononcé dans des milliers de vidéos réelles." },
+        { "t": "Cambridge Write & Improve", "u": "https://writeandimprove.com/", "k": "écriture", "d": "Correction automatique gratuite de rédactions, par niveau." },
+        { "t": "Cambridge Dictionary", "u": "https://dictionary.cambridge.org/", "k": "dictionnaire", "d": "Définitions pour apprenants, audio UK et US." },
+        { "t": "LibriVox", "u": "https://librivox.org/", "k": "écoute", "d": "Livres audio gratuits du domaine public." }
+      ]
+    },
+    {
+      "id": "b2", "cefr": "B2", "name": "Les Hauts-Fonds de l'Aisance", "tagline": "Avancé : parler avec aisance et précision",
+      "hours": 600,
+      "cando": [
+        "Je peux exprimer des regrets, des hypothèses sur le passé, des nuances de certitude.",
+        "Je peux mener une réunion, négocier et rédiger un e-mail formel.",
+        "Je peux comprendre des films et podcasts natifs sans sous-titres sur des sujets familiers.",
+        "Je peux argumenter par écrit avec une structure claire.",
+        "Je peux utiliser les expressions idiomatiques et phrasal verbs les plus courants."
+      ],
+      "units": [
+        { "id": "b2-01", "en": "If I had known…", "fr": "Conditionnels passés et mixtes", "g": "3e conditionnel, conditionnels mixtes", "l": "décisions, conséquences", "p": "would have → /wʊdəv/" },
+        { "id": "b2-02", "en": "I wish I hadn't…", "fr": "Regrets", "g": "wish / if only + past perfect", "l": "erreurs, regrets", "p": "Les contractions négatives enchaînées" },
+        { "id": "b2-03", "en": "You should have told me", "fr": "Modaux au passé", "g": "should / could / must have + participe", "l": "reproches, déductions", "p": "shoulda, coulda : l'oral rapide" },
+        { "id": "b2-04", "en": "It is said that…", "fr": "Passif avancé", "g": "it is said that, be thought to", "l": "rumeurs, presse", "p": "L'accent dans les phrases passives" },
+        { "id": "b2-05", "en": "Make him wait", "fr": "Causatifs", "g": "make / let / get / have someone do", "l": "management, parentalité", "p": "Enchaîner les consonnes" },
+        { "id": "b2-06", "en": "By then, I'll have…", "fr": "Futurs avancés", "g": "futur antérieur, futur continu", "l": "objectifs, carrière", "p": "will have → /wɪləv/" },
+        { "id": "b2-07", "en": "Having finished…", "fr": "Propositions participiales", "g": "participes présent et passé en tête de phrase", "l": "récits, rapports", "p": "Fluidité des phrases longues" },
+        { "id": "b2-08", "en": "What I need is…", "fr": "Mettre en relief", "g": "phrases clivées (what…, it is…that)", "l": "priorités, plaintes", "p": "L'accent contrastif" },
+        { "id": "b2-09", "en": "Stop to / stop -ing", "fr": "Changement de sens", "g": "remember / stop / try / regret + to ou -ing", "l": "souvenirs, habitudes", "p": "Le t glottal (UK) et le t battu (US)" },
+        { "id": "b2-10", "en": "He denied doing it", "fr": "Verbes introducteurs", "g": "suggest, deny, admit, warn…", "l": "justice, conflits", "p": "Le son /ɪŋ/ en finale" },
+        { "id": "b2-11", "en": "Come up with", "fr": "Phrasal verbs (3)", "g": "phrasal verbs abstraits à 3 mots", "l": "idées, problèmes", "p": "L'accent dans les phrasal verbs à 3 mots" },
+        { "id": "b2-12", "en": "Piece of cake", "fr": "Expressions idiomatiques (1)", "g": "idiomes courants", "l": "idiomes du quotidien", "p": "Le rythme des idiomes" },
+        { "id": "b2-13", "en": "It seems that…", "fr": "Nuancer", "g": "hedging : tend to, it seems, arguably", "l": "opinions prudentes", "p": "L'intonation de l'hésitation" },
+        { "id": "b2-14", "en": "Meet me halfway", "fr": "Négocier", "g": "propositions, concessions, conditions", "l": "négociation", "p": "Le ton ferme et poli", "pro": true },
+        { "id": "b2-15", "en": "Please find attached", "fr": "Écrits professionnels", "g": "e-mails formels, rapports", "l": "correspondance pro", "p": "Lire à voix haute un e-mail", "pro": true },
+        { "id": "b2-16", "en": "Can I just jump in?", "fr": "Mener une réunion", "g": "animer, interrompre, clarifier", "l": "réunions", "p": "Interrompre poliment : le ton", "pro": true },
+        { "id": "b2-17", "en": "Actually, anyway…", "fr": "Marqueurs de discours", "g": "actually, anyway, mind you, I mean", "l": "conversation naturelle", "p": "Les marqueurs : volume et vitesse" },
+        { "id": "b2-18", "en": "The or nothing?", "fr": "Les articles en profondeur", "g": "the / a / article zéro", "l": "généralités, institutions", "p": "the /ðə/ ou /ðiː/ ?" },
+        { "id": "b2-19", "en": "Wanna, gonna, gotta", "fr": "L'anglais parlé enchaîné", "g": "élision, assimilation, liaison", "l": "conversations rapides", "p": "Écoute intensive de la parole naturelle" },
+        { "id": "b2-20", "en": "Sales rose sharply", "fr": "Chiffres et tendances", "g": "décrire des graphiques", "l": "données, évolutions", "p": "Lire les grands nombres et pourcentages" },
+        { "id": "b2-21", "en": "On the other hand…", "fr": "Argumenter par écrit", "g": "structure d'essai, cohésion", "l": "sujets de débat", "p": "Lire un texte argumenté avec conviction" },
+        { "id": "b2-22", "en": "LGTM, ship it", "fr": "Tech : revue de code et docs", "g": "commentaires de code, standups, documentation", "l": "développement logiciel", "p": "Le jargon tech et ses abréviations", "pro": true }
+      ],
+      "resources": [
+        { "t": "TED Talks", "u": "https://www.ted.com/talks", "k": "écoute", "d": "Conférences avec transcriptions et sous-titres anglais." },
+        { "t": "BBC Learning English – Learning English from the News", "u": "https://www.bbc.co.uk/learningenglish/english/features/lingohack", "k": "écoute", "d": "Le vocabulaire des titres de presse." },
+        { "t": "Rachel's English (YouTube)", "u": "https://www.youtube.com/@rachelsenglish", "k": "prononciation", "d": "Prononciation américaine détaillée, parole enchaînée." },
+        { "t": "English with Lucy (YouTube)", "u": "https://www.youtube.com/@EnglishwithLucy", "k": "prononciation", "d": "Prononciation et vocabulaire britanniques." },
+        { "t": "Project Gutenberg", "u": "https://www.gutenberg.org/", "k": "lecture", "d": "Classiques anglais gratuits (domaine public)." }
+      ]
+    },
+    {
+      "id": "c1", "cefr": "C1", "name": "La Mer des Nuances", "tagline": "Autonome : précision, style et registre",
+      "hours": 800,
+      "cando": [
+        "Je peux m'exprimer spontanément et couramment sans chercher mes mots.",
+        "Je peux adapter mon registre : formel, neutre, familier.",
+        "Je peux comprendre l'ironie, l'understatement et les références culturelles.",
+        "Je peux comprendre des accents variés (écossais, irlandais, australien, indien…).",
+        "Je peux rédiger des textes complexes, clairs et bien structurés."
+      ],
+      "units": [
+        { "id": "c1-01", "en": "Never have I…", "fr": "L'inversion", "g": "inversion après expressions négatives", "l": "emphase, discours", "p": "L'accent emphatique" },
+        { "id": "c1-02", "en": "Were it not for…", "fr": "Conditionnels avancés", "g": "were to, should you, but for, provided that", "l": "contrats, hypothèses", "p": "Rythme du registre soutenu" },
+        { "id": "c1-03", "en": "I suggest he be…", "fr": "Subjonctif et structures formelles", "g": "subjonctif, it is essential that", "l": "recommandations officielles", "p": "Lecture solennelle" },
+        { "id": "c1-04", "en": "The implementation of…", "fr": "La nominalisation", "g": "style nominal académique", "l": "langue académique", "p": "Les mots longs : accent et réduction" },
+        { "id": "c1-05", "en": "So do I, I'd love to", "fr": "Ellipse et substitution", "g": "ellipse, so / neither, do so, one(s)", "l": "conversation naturelle", "p": "Réponses courtes naturelles" },
+        { "id": "c1-06", "en": "Strange as it may seem", "fr": "Antéposition et emphase", "g": "fronting, as-clauses", "l": "écrits de style", "p": "Prosodie de l'emphase" },
+        { "id": "c1-07", "en": "You needn't have", "fr": "Modaux avancés", "g": "needn't have, would rather, had better, be to", "l": "conseils, protocole", "p": "Les modaux réduits" },
+        { "id": "c1-08", "en": "Deeply regret, bitterly disappointed", "fr": "Collocations avancées", "g": "adverbe + adjectif, verbe + nom", "l": "collocations soutenues", "p": "Groupes de souffle" },
+        { "id": "c1-09", "en": "Out of the blue", "fr": "Idiomes et métaphores", "g": "idiomes, métaphores conceptuelles", "l": "langue imagée", "p": "Rythme des expressions figées" },
+        { "id": "c1-10", "en": "Cheers vs Thank you kindly", "fr": "Changer de registre", "g": "formel / neutre / familier", "l": "registre", "p": "Le ton selon le registre" },
+        { "id": "c1-11", "en": "Moreover, consequently", "fr": "Cohésion de l'écrit", "g": "cohésion, référence, paragraphes", "l": "écriture académique", "p": "Lecture fluide d'un paragraphe" },
+        { "id": "c1-12", "en": "Here's some feedback", "fr": "Leadership et feedback", "g": "feedback constructif, délégation", "l": "management", "p": "Ton bienveillant et clair", "pro": true },
+        { "id": "c1-13", "en": "Picture this…", "fr": "Pitcher et raconter", "g": "storytelling, accroche", "l": "pitch, vente", "p": "Pauses dramatiques et emphase", "pro": true },
+        { "id": "c1-14", "en": "With all due respect", "fr": "Diplomatie et conflits", "g": "désaccord diplomatique, adoucisseurs", "l": "conflits, diplomatie", "p": "L'intonation diplomatique", "pro": true },
+        { "id": "c1-15", "en": "Put up with, put off", "fr": "Phrasal verbs (4)", "g": "phrasal verbs à sens multiples", "l": "nuances de sens", "p": "Distinguer à l'oral" },
+        { "id": "c1-16", "en": "Pavement or sidewalk?", "fr": "Anglais britannique et américain", "g": "différences UK / US : grammaire, vocabulaire, usages", "l": "UK vs US", "p": "Les deux systèmes de voyelles" },
+        { "id": "c1-17", "en": "Not bad at all", "fr": "Humour, ironie, understatement", "g": "litote, sarcasme, politesse britannique", "l": "humour", "p": "Le ton ironique" },
+        { "id": "c1-18", "en": "Accents of the world", "fr": "Les accents du monde", "g": "comprendre les variétés d'anglais", "l": "Écosse, Irlande, Australie, Inde, Sud des USA", "p": "Écoute comparative des accents" },
+        { "id": "c1-19", "en": "PM slams plan", "fr": "La langue des médias", "g": "titres de presse, style journalistique", "l": "médias", "p": "Le débit des journaux télévisés" },
+        { "id": "c1-20", "en": "Actually ≠ actuellement", "fr": "Faux amis et formation des mots", "g": "faux amis avancés, dérivation", "l": "pièges des francophones", "p": "Les mots à accent piège" },
+        { "id": "c1-21", "en": "I didn't say SHE stole it", "fr": "Prosodie et sens", "g": "accent de phrase et sens, intonation des attitudes", "l": "nuances orales", "p": "Déplacer l'accent pour changer le sens" },
+        { "id": "c1-22", "en": "In a nutshell", "fr": "Lire et résumer", "g": "résumé, paraphrase, lecture critique", "l": "articles d'opinion", "p": "Paraphraser à l'oral" }
+      ],
+      "resources": [
+        { "t": "Luke's English Podcast", "u": "https://teacherluke.co.uk/", "k": "écoute", "d": "Longs épisodes en anglais britannique naturel, plein d'humour." },
+        { "t": "IDEA – International Dialects of English Archive", "u": "https://www.dialectsarchive.com/", "k": "accents", "d": "Enregistrements d'accents du monde entier, avec transcription." },
+        { "t": "The Guardian", "u": "https://www.theguardian.com/international", "k": "lecture", "d": "Presse britannique de qualité, en accès libre." },
+        { "t": "NPR", "u": "https://www.npr.org/", "k": "écoute", "d": "Radio publique américaine, podcasts et transcriptions." },
+        { "t": "Hemingway Editor", "u": "https://hemingwayapp.com/", "k": "écriture", "d": "Repère les phrases lourdes et le style passif." }
+      ]
+    },
+    {
+      "id": "c2", "cefr": "C2", "name": "Le Cap de la Maîtrise", "tagline": "Maîtrise : penser en anglais",
+      "hours": 1100,
+      "cando": [
+        "Je peux comprendre sans effort pratiquement tout ce que je lis ou entends.",
+        "Je peux restituer finement des nuances de sens, même dans des situations complexes.",
+        "Je peux jouer avec la langue : humour, jeux de mots, références.",
+        "Je peux prendre la parole en public et négocier à haut niveau.",
+        "Je peux écrire avec style, concision et impact."
+      ],
+      "units": [
+        { "id": "c2-01", "en": "It would appear that…", "fr": "Modalité fine", "g": "degrés de certitude et de distance", "l": "nuance", "p": "Micro-variations d'intonation" },
+        { "id": "c2-02", "en": "Ask not what…", "fr": "Rhétorique", "g": "inversion stylistique, parallélisme, rythme ternaire", "l": "discours célèbres", "p": "Déclamer un discours" },
+        { "id": "c2-03", "en": "All the world's a stage", "fr": "Langue littéraire", "g": "figures de style, langue figurée", "l": "littérature", "p": "Lire de la poésie (mètre et accent)" },
+        { "id": "c2-04", "en": "Hereinafter", "fr": "Anglais juridique et soutenu", "g": "formules juridiques, archaïsmes", "l": "contrats, droit", "p": "Lire un texte juridique" },
+        { "id": "c2-05", "en": "Gutted, stoked, knackered", "fr": "Argot et familier", "g": "argot UK / US, registres familiers", "l": "argot", "p": "L'oral relâché" },
+        { "id": "c2-06", "en": "When in Rome…", "fr": "Proverbes et références culturelles", "g": "proverbes, allusions", "l": "culture anglophone", "p": "Proverbes : rythme et rime" },
+        { "id": "c2-07", "en": "Time flies like an arrow", "fr": "Jeux de mots", "g": "ambiguïté, homophones, puns", "l": "humour linguistique", "p": "Homophones et paires minimales avancées" },
+        { "id": "c2-08", "en": "Glance, glimpse, stare", "fr": "Vocabulaire précis", "g": "quasi-synonymes et connotations", "l": "verbes de perception, de mouvement", "p": "Les voyelles longues et brèves en contexte" },
+        { "id": "c2-09", "en": "By and large", "fr": "Expressions figées", "g": "binômes, expressions figées, collocations rares", "l": "langue idiomatique", "p": "Les binômes : ordre et rythme" },
+        { "id": "c2-10", "en": "Walk-away point", "fr": "Négociation à fort enjeu", "g": "stratégie, ancrage, reformulation", "l": "négociation avancée", "p": "La voix sous pression", "pro": true },
+        { "id": "c2-11", "en": "Ladies and gentlemen", "fr": "Prise de parole en public", "g": "structure, procédés oratoires", "l": "discours", "p": "Projection, pauses, rythme", "pro": true },
+        { "id": "c2-12", "en": "Omit needless words", "fr": "Écrire avec impact", "g": "concision, édition, voix active", "l": "rédaction professionnelle", "p": "Lire son texte pour le corriger", "pro": true },
+        { "id": "c2-13", "en": "Our findings suggest…", "fr": "Discours scientifique", "g": "langue académique, précaution, citation", "l": "recherche", "p": "Présenter des résultats" },
+        { "id": "c2-14", "en": "Whaddaya want?", "fr": "La parole très rapide", "g": "élision, assimilation, réduction extrême", "l": "dialogues de films", "p": "Dictée de parole rapide" },
+        { "id": "c2-15", "en": "Y'all, innit, wee", "fr": "Dialectes", "g": "traits grammaticaux régionaux", "l": "dialectes UK, US, Irlande, Écosse", "p": "Reconnaître les dialectes" },
+        { "id": "c2-16", "en": "Lost in translation", "fr": "Défis de traduction", "g": "calques, structures du français à éviter", "l": "traduction FR → EN", "p": "Les mots que les francophones prononcent mal" },
+        { "id": "c2-17", "en": "Code-switching", "fr": "Maîtrise du registre", "g": "passer d'un registre à l'autre", "l": "situations variées", "p": "Adapter sa voix" },
+        { "id": "c2-18", "en": "Thinking in English", "fr": "Projet de maîtrise", "g": "synthèse : projet libre", "l": "ton domaine d'expertise", "p": "Bilan de prononciation" }
+      ],
+      "resources": [
+        { "t": "The Economist (articles gratuits)", "u": "https://www.economist.com/", "k": "lecture", "d": "Style concis de référence." },
+        { "t": "BBC Radio 4", "u": "https://www.bbc.co.uk/sounds/brand/p00fzl8v", "k": "écoute", "d": "Débats, documentaires et fictions radio." },
+        { "t": "Coursera / edX (cours gratuits en audit)", "u": "https://www.edx.org/", "k": "cours", "d": "Suivre un cours universitaire entier en anglais." },
+        { "t": "Toastmasters International", "u": "https://www.toastmasters.org/", "k": "oral", "d": "Clubs de prise de parole en public (souvent des clubs anglophones en France)." }
+      ]
+    }
+  ]
+}

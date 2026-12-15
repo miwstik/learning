@@ -1,0 +1,7952 @@
+{
+ "level": "a1",
+ "units": [
+  {
+   "id": "a1-01",
+   "goal": "Présenter ta famille, dire ce que tu possèdes et à qui appartient quelque chose.",
+   "vocab": [
+    [
+     "family",
+     "famille",
+     "I have a big family.",
+     "J'ai une grande famille."
+    ],
+    [
+     "parents",
+     "parents (père et mère)",
+     "My parents live in Lille.",
+     "Mes parents habitent à Lille.",
+     "seulement le père et la mère ; « relatives » = les autres parents"
+    ],
+    [
+     "mother",
+     "mère",
+     "My mother is a nurse.",
+     "Ma mère est infirmière.",
+     "mum (UK), mom (US) à l'oral"
+    ],
+    [
+     "father",
+     "père",
+     "His father is tall.",
+     "Son père est grand.",
+     "dad à l'oral"
+    ],
+    [
+     "brother",
+     "frère",
+     "I've got two brothers.",
+     "J'ai deux frères."
+    ],
+    [
+     "sister",
+     "sœur",
+     "Her sister is twenty.",
+     "Sa sœur a vingt ans."
+    ],
+    [
+     "son",
+     "fils",
+     "Their son is a student.",
+     "Leur fils est étudiant."
+    ],
+    [
+     "daughter",
+     "fille (enfant de)",
+     "My daughter is five.",
+     "Ma fille a cinq ans."
+    ],
+    [
+     "husband",
+     "mari",
+     "Her husband is Irish.",
+     "Son mari est irlandais."
+    ],
+    [
+     "wife",
+     "femme, épouse",
+     "His wife is a doctor.",
+     "Sa femme est médecin.",
+     "pluriel : wives"
+    ],
+    [
+     "children",
+     "enfants",
+     "They have three children.",
+     "Ils ont trois enfants.",
+     "singulier : child ; familier : kids"
+    ],
+    [
+     "grandparents",
+     "grands-parents",
+     "My grandparents are very kind.",
+     "Mes grands-parents sont très gentils."
+    ],
+    [
+     "uncle",
+     "oncle",
+     "My uncle lives in Canada.",
+     "Mon oncle habite au Canada."
+    ],
+    [
+     "aunt",
+     "tante",
+     "Your aunt is funny.",
+     "Ta tante est drôle."
+    ],
+    [
+     "cousin",
+     "cousin, cousine",
+     "My cousin is my best friend.",
+     "Mon cousin est mon meilleur ami."
+    ],
+    [
+     "married",
+     "marié",
+     "Are you married?",
+     "Tu es marié(e) ?"
+    ],
+    [
+     "single",
+     "célibataire",
+     "I'm single.",
+     "Je suis célibataire."
+    ],
+    [
+     "old",
+     "âgé, vieux",
+     "How old is your brother?",
+     "Quel âge a ton frère ?"
+    ],
+    [
+     "only child",
+     "enfant unique",
+     "I'm an only child.",
+     "Je suis enfant unique."
+    ],
+    [
+     "pet",
+     "animal de compagnie",
+     "Have you got a pet?",
+     "Tu as un animal ?"
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "Les adjectifs possessifs"
+    },
+    {
+     "table": [
+      [
+       "I",
+       "my",
+       "mon, ma, mes"
+      ],
+      [
+       "you",
+       "your",
+       "ton, ta, tes / votre, vos"
+      ],
+      [
+       "he",
+       "his",
+       "son, sa, ses (à lui)"
+      ],
+      [
+       "she",
+       "her",
+       "son, sa, ses (à elle)"
+      ],
+      [
+       "it",
+       "its",
+       "son, sa, ses (chose, animal)"
+      ],
+      [
+       "we",
+       "our",
+       "notre, nos"
+      ],
+      [
+       "they",
+       "their",
+       "leur, leurs"
+      ]
+     ],
+     "head": [
+      "Pronom",
+      "Possessif",
+      "Français"
+     ]
+    },
+    {
+     "rule": "Le possessif dépend du **possesseur**, jamais de l'objet possédé. « Sa mère » se dit {{his mother}} si c'est la mère d'un homme, {{her mother}} si c'est celle d'une femme."
+    },
+    {
+     "trap": "Erreur n°1 des francophones : *Paul and her sister*. Paul est un homme, donc {{Paul and his sister}}. Pose-toi la question : à qui est-ce ?"
+    },
+    {
+     "p": "Le possessif est **invariable** : {{my brother}}, {{my sisters}}, {{my parents}}. Pas d'accord en genre ni en nombre."
+    },
+    {
+     "h": "Le 's du possesseur"
+    },
+    {
+     "p": "Pour dire « le frère de Tom », l'anglais met le possesseur **en premier** avec **'s** : {{Tom's brother}}. On ne dit pas *the brother of Tom*."
+    },
+    {
+     "ex": [
+      [
+       "Anna's husband",
+       "le mari d'Anna"
+      ],
+      [
+       "my parents' house",
+       "la maison de mes parents"
+      ],
+      [
+       "the children's room",
+       "la chambre des enfants"
+      ]
+     ]
+    },
+    {
+     "tip": "Pluriel en -s (parents, friends) : on ajoute seulement l'apostrophe → {{my parents' car}}. Pluriel irrégulier (children, people) : 's normal → {{the children's toys}}."
+    },
+    {
+     "h": "Have got et have : posséder"
+    },
+    {
+     "table": [
+      [
+       "I've got a sister.",
+       "I have a sister."
+      ],
+      [
+       "She's got a cat.",
+       "She has a cat."
+      ],
+      [
+       "Have you got children?",
+       "Do you have children?"
+      ],
+      [
+       "I haven't got a car.",
+       "I don't have a car."
+      ]
+     ],
+     "head": [
+      "have got (surtout UK, oral)",
+      "have (UK et US)"
+     ]
+    },
+    {
+     "ukus": "Les Britanniques adorent {{have got}} à l'oral. Les Américains disent presque toujours {{have}} (et {{Do you have…?}}). Les deux sont corrects partout. Attention : {{she's got}} = she **has** got, pas she is."
+    },
+    {
+     "h": "L'âge : avec be, pas avec have"
+    },
+    {
+     "trap": "« J'ai 30 ans » se dit {{I'm thirty}} ou {{I'm thirty years old}}. Jamais *I have thirty years*. Question : {{How old are you?}}"
+    }
+   ],
+   "dialogue": {
+    "title": "Family photos",
+    "scene": "Chloé montre des photos de famille sur son téléphone à son collègue britannique.",
+    "cast": {
+     "C": {
+      "name": "Chloé",
+      "accent": "us"
+     },
+     "O": {
+      "name": "Oliver",
+      "accent": "uk"
+     }
+    },
+    "lines": [
+     [
+      "O",
+      "Is that your family?",
+      "C'est ta famille ?"
+     ],
+     [
+      "C",
+      "Yes! That's my mother, and that's my father.",
+      "Oui ! Ça, c'est ma mère, et ça, mon père."
+     ],
+     [
+      "O",
+      "Have you got any brothers or sisters?",
+      "Tu as des frères et sœurs ?"
+     ],
+     [
+      "C",
+      "I've got one brother, Hugo. He's twenty-five.",
+      "J'ai un frère, Hugo. Il a vingt-cinq ans."
+     ],
+     [
+      "O",
+      "And who's the little girl?",
+      "Et qui est la petite fille ?"
+     ],
+     [
+      "C",
+      "That's Léa, my brother's daughter. She's four.",
+      "C'est Léa, la fille de mon frère. Elle a quatre ans."
+     ],
+     [
+      "O",
+      "She's lovely! Is your brother married?",
+      "Elle est adorable ! Ton frère est marié ?"
+     ],
+     [
+      "C",
+      "Yes, his wife is Spanish. And you? Have you got a big family?",
+      "Oui, sa femme est espagnole. Et toi ? Tu as une grande famille ?"
+     ],
+     [
+      "O",
+      "No, I'm an only child. But I've got a dog!",
+      "Non, je suis fils unique. Mais j'ai un chien !"
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "æ",
+    "title": "Le son /æ/ de « family »",
+    "explain": "Le /æ/ n'existe pas en français : c'est un son entre « a » et « è ». Ouvre grand la bouche comme pour « a », mais tire les lèvres comme pour « è ». On l'entend dans {{family}}, {{dad}}, {{have}}, {{cat}}. En anglais britannique, il est un peu plus ouvert ; en américain, plus tendu, presque « è-a ».",
+    "words": [
+     "family",
+     "dad",
+     "have",
+     "cat",
+     "aunt",
+     "black",
+     "back",
+     "Jack"
+    ],
+    "pairs": [
+     [
+      "cat",
+      "cut"
+     ],
+     [
+      "hat",
+      "hut"
+     ],
+     [
+      "bad",
+      "bed"
+     ],
+     [
+      "man",
+      "men"
+     ]
+    ],
+    "sentences": [
+     "My dad has a black cat.",
+     "Jack and Anna have got a family."
+    ],
+    "tip": "{{aunt}} : /ænt/ en américain (comme « ant », la fourmi), mais /ɑːnt/ en britannique, avec un « a » long et profond."
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "instr": "Choisis le bon possessif.",
+     "q": "Paul lives with ___ sister.",
+     "o": [
+      "his",
+      "her",
+      "its"
+     ],
+     "a": 0,
+     "why": "Paul est un homme : **his**, même si sa sœur est une femme."
+    },
+    {
+     "t": "mcq",
+     "q": "Marie loves ___ brother.",
+     "o": [
+      "her",
+      "his",
+      "their"
+     ],
+     "a": 0,
+     "why": "La possesseuse est Marie : **her**."
+    },
+    {
+     "t": "mcq",
+     "q": "We live with ___ grandparents.",
+     "o": [
+      "our",
+      "their",
+      "we"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "J'ai 25 ans.",
+     "o": [
+      "I'm 25.",
+      "I have 25 years.",
+      "I have 25."
+     ],
+     "a": 0,
+     "why": "L'âge se dit avec **be**."
+    },
+    {
+     "t": "cloze",
+     "q": "They love ___ children.",
+     "a": [
+      "their"
+     ]
+    },
+    {
+     "t": "cloze",
+     "instr": "Complète avec has ou have.",
+     "q": "She ___ two sisters.",
+     "a": [
+      "has"
+     ]
+    },
+    {
+     "t": "cloze",
+     "instr": "Complète avec la forme courte de have got.",
+     "q": "I ___ got a brother.",
+     "a": [
+      "'ve",
+      "have"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "le mari d'Anna",
+     "a": [
+      "Anna's husband"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "la voiture de mes parents",
+     "a": [
+      "my parents' car"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Tu as des enfants ?",
+     "a": [
+      "Have you got children?",
+      "Do you have children?",
+      "Have you got any children?",
+      "Do you have any children?"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Elle n'a pas d'animal.",
+     "a": [
+      "She hasn't got a pet.",
+      "She doesn't have a pet."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Quel âge a ta sœur ?",
+     "a": [
+      "How old is your sister?"
+     ]
+    },
+    {
+     "t": "order",
+     "a": "My uncle's wife is a doctor.",
+     "fr": "La femme de mon oncle est médecin."
+    },
+    {
+     "t": "order",
+     "a": "Have you got any brothers?",
+     "fr": "Tu as des frères ?"
+    }
+   ],
+   "task": {
+    "speak": "Décris ta famille à voix haute : qui, quel âge, où ils habitent, une chose sur chacun.",
+    "write": "Écris 6 phrases sur ta famille avec my, his, her, their, un 's et have got (ou have).",
+    "model": "I've got a small family. My mother's name is Sylvie. She's fifty-eight.\nMy father is retired. His hobby is fishing.\nI've got a sister, Julie. Her husband is Portuguese.\nTheir son is three.",
+    "checklist": [
+     "his / her bien choisis",
+     "Au moins un 's",
+     "have got ou have",
+     "L'âge avec be"
+    ]
+   }
+  },
+  {
+   "id": "a1-02",
+   "goal": "Raconter ta journée habituelle au présent simple et dire l'heure.",
+   "vocab": [
+    [
+     "get up",
+     "se lever",
+     "I get up at seven.",
+     "Je me lève à sept heures."
+    ],
+    [
+     "wake up",
+     "se réveiller",
+     "I wake up early.",
+     "Je me réveille tôt."
+    ],
+    [
+     "have a shower",
+     "prendre une douche",
+     "I have a shower every morning.",
+     "Je prends une douche chaque matin.",
+     "US : take a shower"
+    ],
+    [
+     "get dressed",
+     "s'habiller",
+     "I get dressed in five minutes.",
+     "Je m'habille en cinq minutes."
+    ],
+    [
+     "have breakfast",
+     "prendre le petit-déjeuner",
+     "We have breakfast together.",
+     "On prend le petit-déjeuner ensemble."
+    ],
+    [
+     "go to work",
+     "aller au travail",
+     "I go to work by bus.",
+     "Je vais au travail en bus."
+    ],
+    [
+     "start",
+     "commencer",
+     "I start work at nine.",
+     "Je commence le travail à neuf heures."
+    ],
+    [
+     "finish",
+     "finir",
+     "We finish at five.",
+     "On finit à cinq heures."
+    ],
+    [
+     "have lunch",
+     "déjeuner",
+     "I have lunch at one.",
+     "Je déjeune à une heure."
+    ],
+    [
+     "go home",
+     "rentrer à la maison",
+     "I go home at six.",
+     "Je rentre à six heures.",
+     "pas de « to » devant home"
+    ],
+    [
+     "cook dinner",
+     "préparer le dîner",
+     "They cook dinner at eight.",
+     "Ils préparent le dîner à huit heures."
+    ],
+    [
+     "watch TV",
+     "regarder la télé",
+     "We watch TV in the evening.",
+     "On regarde la télé le soir."
+    ],
+    [
+     "go to bed",
+     "aller se coucher",
+     "I go to bed at eleven.",
+     "Je me couche à onze heures."
+    ],
+    [
+     "o'clock",
+     "heure(s) pile",
+     "It's six o'clock.",
+     "Il est six heures."
+    ],
+    [
+     "half past",
+     "et demie",
+     "It's half past seven.",
+     "Il est sept heures et demie."
+    ],
+    [
+     "quarter past",
+     "et quart",
+     "It's quarter past nine.",
+     "Il est neuf heures et quart."
+    ],
+    [
+     "quarter to",
+     "moins le quart",
+     "It's quarter to ten.",
+     "Il est dix heures moins le quart."
+    ],
+    [
+     "in the morning",
+     "le matin",
+     "I work in the morning.",
+     "Je travaille le matin."
+    ],
+    [
+     "in the evening",
+     "le soir",
+     "I read in the evening.",
+     "Je lis le soir."
+    ],
+    [
+     "at night",
+     "la nuit",
+     "I sleep at night.",
+     "Je dors la nuit."
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "Le présent simple : les habitudes"
+    },
+    {
+     "p": "Le présent simple sert à parler de ce qu'on fait **habituellement** : routine, faits, goûts. Avec I, you, we, they, c'est la forme de base du verbe, sans rien ajouter."
+    },
+    {
+     "ex": [
+      [
+       "I get up at seven.",
+       "Je me lève à sept heures."
+      ],
+      [
+       "We work in Paris.",
+       "Nous travaillons à Paris."
+      ],
+      [
+       "They live near the sea.",
+       "Ils habitent près de la mer."
+      ],
+      [
+       "You speak English very well.",
+       "Tu parles très bien anglais."
+      ]
+     ]
+    },
+    {
+     "rule": "I / you / we / they + verbe de base. C'est tout ! (Le cas de he, she, it arrive à l'unité suivante.)"
+    },
+    {
+     "trap": "Le présent simple ne décrit pas ce qui se passe **maintenant**. « Je travaille » (en ce moment) se dira autrement. Ici : {{I work}} = je travaille (en général, d'habitude)."
+    },
+    {
+     "h": "Dire l'heure"
+    },
+    {
+     "table": [
+      [
+       "7:00",
+       "seven o'clock",
+       "seven"
+      ],
+      [
+       "7:15",
+       "quarter past seven",
+       "seven fifteen"
+      ],
+      [
+       "7:30",
+       "half past seven",
+       "seven thirty"
+      ],
+      [
+       "7:45",
+       "quarter to eight",
+       "seven forty-five"
+      ],
+      [
+       "7:10",
+       "ten past seven",
+       "seven ten"
+      ],
+      [
+       "7:50",
+       "ten to eight",
+       "seven fifty"
+      ]
+     ],
+     "head": [
+      "Heure",
+      "Classique (surtout UK)",
+      "Digitale (UK et US)"
+     ]
+    },
+    {
+     "tip": "La manière digitale ({{seven thirty}}) est la plus simple et comprise partout : utilise-la sans hésiter. Question : {{What time is it?}} Réponse : {{It's…}}."
+    },
+    {
+     "ukus": "Les Américains disent aussi {{a quarter after seven}} et {{a quarter of eight}}. Et ils utilisent **a.m.** (matin) et **p.m.** (après-midi) au lieu de 24 h : {{3 p.m.}} = 15 h."
+    },
+    {
+     "h": "Les petits mots de temps"
+    },
+    {
+     "p": "{{at}} + heure ({{at six}}), {{in}} + moment ({{in the morning}}, {{in the afternoon}}, {{in the evening}}), mais {{at night}}."
+    },
+    {
+     "trap": "« Aller à la maison » : {{go home}}, sans *to*. Et « prendre le petit-déjeuner » se dit {{have breakfast}}, pas *take*."
+    }
+   ],
+   "dialogue": {
+    "title": "A busy day",
+    "scene": "Deux voisins discutent dans l'ascenseur, un lundi matin.",
+    "cast": {
+     "S": {
+      "name": "Sam",
+      "accent": "us"
+     },
+     "R": {
+      "name": "Rachel",
+      "accent": "uk"
+     }
+    },
+    "lines": [
+     [
+      "S",
+      "Morning, Rachel! You're early today.",
+      "Bonjour, Rachel ! Tu es en avance aujourd'hui."
+     ],
+     [
+      "R",
+      "No, I always get up at six. I start work at half past seven.",
+      "Non, je me lève toujours à six heures. Je commence à sept heures et demie."
+     ],
+     [
+      "S",
+      "Wow, that's early! What time do you finish?",
+      "Waouh, c'est tôt ! Tu finis à quelle heure ?"
+     ],
+     [
+      "R",
+      "At four. Then I go to the gym and I go home at six.",
+      "À quatre heures. Ensuite je vais à la salle de sport et je rentre à six heures."
+     ],
+     [
+      "S",
+      "I work from home. I get up at nine and I have breakfast at my desk!",
+      "Je travaille de chez moi. Je me lève à neuf heures et je prends mon petit-déjeuner à mon bureau !"
+     ],
+     [
+      "R",
+      "Lucky you! What time is it now?",
+      "Veinard ! Il est quelle heure, là ?"
+     ],
+     [
+      "S",
+      "It's quarter past seven.",
+      "Il est sept heures et quart."
+     ],
+     [
+      "R",
+      "Oh no, I'm late! Bye!",
+      "Oh non, je suis en retard ! Salut !"
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "ɪ-iː",
+    "title": "/ɪ/ ou /iː/ : ship ou sheep",
+    "explain": "L'anglais a deux « i ». Le /iː/ est long et tendu, avec un sourire : {{sheep}}, {{eat}}, {{three}}. Le /ɪ/ est court et relâché, presque un « é » fermé : {{ship}}, {{sit}}, {{live}}. Le « i » français est entre les deux, donc il faut exagérer la différence.",
+    "words": [
+     "live",
+     "leave",
+     "sit",
+     "seat",
+     "it",
+     "eat",
+     "fill",
+     "feel"
+    ],
+    "pairs": [
+     [
+      "ship",
+      "sheep"
+     ],
+     [
+      "live",
+      "leave"
+     ],
+     [
+      "sit",
+      "seat"
+     ],
+     [
+      "fill",
+      "feel"
+     ],
+     [
+      "it",
+      "eat"
+     ]
+    ],
+    "sentences": [
+     "I live in the city.",
+     "We eat at six fifteen."
+    ],
+    "tip": "Attention à {{sheet}} et {{beach}} : un /ɪ/ trop court change le mot en un juron. Allonge bien le /iː/ !"
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "q": "I ___ up at seven.",
+     "o": [
+      "get",
+      "gets",
+      "getting"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "What time ___ it?",
+     "o": [
+      "is",
+      "are",
+      "it"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "instr": "Quelle heure est-il ? (8:30)",
+     "q": "It's…",
+     "o": [
+      "half past eight",
+      "half past nine",
+      "eight half"
+     ],
+     "a": 0,
+     "why": "**half past** + l'heure qui vient de passer."
+    },
+    {
+     "t": "mcq",
+     "instr": "Quelle heure est-il ? (5:45)",
+     "q": "It's…",
+     "o": [
+      "quarter to six",
+      "quarter past five",
+      "quarter to five"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "We go ___ at six.",
+     "o": [
+      "home",
+      "to home",
+      "at home"
+     ],
+     "a": 0
+    },
+    {
+     "t": "cloze",
+     "q": "I go to bed ___ eleven.",
+     "a": [
+      "at"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "They watch TV ___ the evening.",
+     "a": [
+      "in"
+     ]
+    },
+    {
+     "t": "cloze",
+     "instr": "Complète l'expression.",
+     "q": "I have ___ at 7:30. (le petit-déjeuner)",
+     "a": [
+      "breakfast"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je me lève à six heures.",
+     "a": [
+      "I get up at six.",
+      "I get up at six o'clock."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Nous déjeunons à une heure.",
+     "a": [
+      "We have lunch at one.",
+      "We have lunch at one o'clock."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il est dix heures et demie.",
+     "a": [
+      "It's half past ten.",
+      "It's ten thirty."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Ils rentrent à la maison le soir.",
+     "a": [
+      "They go home in the evening."
+     ]
+    },
+    {
+     "t": "order",
+     "a": "I have a shower in the morning.",
+     "fr": "Je prends une douche le matin."
+    },
+    {
+     "t": "order",
+     "a": "What time do you start work?",
+     "fr": "À quelle heure commences-tu le travail ?"
+    }
+   ],
+   "task": {
+    "speak": "Raconte ta journée type du réveil au coucher, avec au moins cinq heures précises.",
+    "write": "Écris ta routine du matin en 6 phrases avec des heures.",
+    "model": "I wake up at half past six. I get up at quarter to seven.\nI have a shower and I get dressed.\nI have breakfast at seven fifteen.\nI go to work by train. I start at nine.",
+    "checklist": [
+     "Verbes au présent simple",
+     "at + heure",
+     "in the morning / evening",
+     "have breakfast, go home"
+    ]
+   }
+  },
+  {
+   "id": "a1-03",
+   "goal": "Dire ce que fait quelqu'un dans la vie, avec le -s de la 3e personne.",
+   "vocab": [
+    [
+     "job",
+     "travail, métier",
+     "What's your job?",
+     "Quel est ton métier ?"
+    ],
+    [
+     "work",
+     "travailler",
+     "She works in a bank.",
+     "Elle travaille dans une banque."
+    ],
+    [
+     "teacher",
+     "professeur",
+     "My aunt is a teacher.",
+     "Ma tante est professeure."
+    ],
+    [
+     "doctor",
+     "médecin",
+     "He's a doctor.",
+     "Il est médecin."
+    ],
+    [
+     "nurse",
+     "infirmier, infirmière",
+     "She works as a nurse.",
+     "Elle travaille comme infirmière."
+    ],
+    [
+     "engineer",
+     "ingénieur",
+     "He's an engineer.",
+     "Il est ingénieur."
+    ],
+    [
+     "waiter",
+     "serveur",
+     "The waiter is very friendly.",
+     "Le serveur est très sympa.",
+     "serveuse : waitress (ou waiter)"
+    ],
+    [
+     "shop assistant",
+     "vendeur, vendeuse",
+     "She's a shop assistant.",
+     "Elle est vendeuse.",
+     "US : salesclerk"
+    ],
+    [
+     "manager",
+     "responsable, directeur",
+     "My manager is nice.",
+     "Ma responsable est sympa."
+    ],
+    [
+     "lawyer",
+     "avocat",
+     "Her brother is a lawyer.",
+     "Son frère est avocat."
+    ],
+    [
+     "cook",
+     "cuisinier",
+     "He works as a cook.",
+     "Il travaille comme cuisinier.",
+     "aussi : chef"
+    ],
+    [
+     "office",
+     "bureau (lieu)",
+     "She works in an office.",
+     "Elle travaille dans un bureau."
+    ],
+    [
+     "hospital",
+     "hôpital",
+     "He works in a hospital.",
+     "Il travaille dans un hôpital."
+    ],
+    [
+     "school",
+     "école",
+     "My mother works at a school.",
+     "Ma mère travaille dans une école."
+    ],
+    [
+     "shop",
+     "magasin",
+     "The shop opens at nine.",
+     "Le magasin ouvre à neuf heures.",
+     "US : store"
+    ],
+    [
+     "company",
+     "entreprise",
+     "He works for a big company.",
+     "Il travaille pour une grande entreprise."
+    ],
+    [
+     "earn",
+     "gagner (de l'argent)",
+     "She earns a lot.",
+     "Elle gagne beaucoup."
+    ],
+    [
+     "unemployed",
+     "au chômage",
+     "He's unemployed at the moment.",
+     "Il est au chômage en ce moment."
+    ],
+    [
+     "retired",
+     "retraité",
+     "My grandfather is retired.",
+     "Mon grand-père est à la retraite."
+    ],
+    [
+     "student",
+     "étudiant",
+     "Her son is a student.",
+     "Son fils est étudiant."
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "He, she, it : le -s obligatoire"
+    },
+    {
+     "p": "Au présent simple, avec **he, she, it** (ou un nom singulier : my mother, Tom, the shop), on ajoute **-s** au verbe. C'est la seule terminaison du présent anglais : ne l'oublie jamais !"
+    },
+    {
+     "table": [
+      [
+       "I work",
+       "he works"
+      ],
+      [
+       "you live",
+       "she lives"
+      ],
+      [
+       "we play",
+       "it plays"
+      ],
+      [
+       "they read",
+       "Tom reads"
+      ]
+     ],
+     "head": [
+      "I, you, we, they",
+      "he, she, it"
+     ]
+    },
+    {
+     "h": "Les règles d'orthographe"
+    },
+    {
+     "table": [
+      [
+       "la plupart",
+       "+ s",
+       "work → works"
+      ],
+      [
+       "-s, -sh, -ch, -x, -o",
+       "+ es",
+       "watch → watches, go → goes"
+      ],
+      [
+       "consonne + y",
+       "y → ies",
+       "study → studies"
+      ],
+      [
+       "voyelle + y",
+       "+ s",
+       "play → plays"
+      ],
+      [
+       "have",
+       "irrégulier",
+       "have → has"
+      ]
+     ],
+     "head": [
+      "Verbe finit par",
+      "Règle",
+      "Exemple"
+     ]
+    },
+    {
+     "trap": "{{do}} → {{does}}, {{go}} → {{goes}}, {{have}} → {{has}}. Et le -s ne va qu'une fois : *she can swims* est faux (on le verra plus tard)."
+    },
+    {
+     "h": "Dire son métier : avec a / an"
+    },
+    {
+     "p": "En français : « Elle est médecin ». En anglais, l'article est **obligatoire** : {{She's a doctor.}} {{He's an engineer.}}"
+    },
+    {
+     "trap": "*She is doctor* est une faute très fréquente chez les francophones. Pense « elle est **une** médecin »."
+    },
+    {
+     "ex": [
+      [
+       "What do you do?",
+       "Qu'est-ce que tu fais dans la vie ?"
+      ],
+      [
+       "I'm a nurse.",
+       "Je suis infirmier."
+      ],
+      [
+       "I work in a hospital.",
+       "Je travaille dans un hôpital."
+      ],
+      [
+       "I work for a big company.",
+       "Je travaille pour une grande entreprise."
+      ],
+      [
+       "I work as a waiter.",
+       "Je travaille comme serveur."
+      ]
+     ]
+    },
+    {
+     "tip": "{{What do you do?}} est la question naturelle pour le métier. {{What's your job?}} est correct mais plus direct."
+    },
+    {
+     "ukus": "Magasin : {{shop}} (UK) / {{store}} (US). Vendeur : {{shop assistant}} (UK) / {{salesclerk}} ou {{sales associate}} (US)."
+    }
+   ],
+   "dialogue": {
+    "title": "What does she do?",
+    "scene": "À une fête, deux invités parlent de leurs amis.",
+    "cast": {
+     "D": {
+      "name": "Daniel",
+      "accent": "uk"
+     },
+     "K": {
+      "name": "Kate",
+      "accent": "us"
+     }
+    },
+    "lines": [
+     [
+      "K",
+      "Who's the woman in the red dress?",
+      "Qui est la femme en robe rouge ?"
+     ],
+     [
+      "D",
+      "That's Emma, my flatmate. She's a nurse.",
+      "C'est Emma, ma colocataire. Elle est infirmière."
+     ],
+     [
+      "K",
+      "Oh, where does she work?",
+      "Ah, elle travaille où ?"
+     ],
+     [
+      "D",
+      "She works at St Mary's Hospital. She works at night.",
+      "Elle travaille à l'hôpital St Mary. Elle travaille de nuit."
+     ],
+     [
+      "K",
+      "That's hard. And what do you do, Daniel?",
+      "C'est dur. Et toi, Daniel, tu fais quoi ?"
+     ],
+     [
+      "D",
+      "I'm an engineer. I work for a car company.",
+      "Je suis ingénieur. Je travaille pour un constructeur automobile."
+     ],
+     [
+      "K",
+      "Cool! My brother does that too. He loves it.",
+      "Cool ! Mon frère fait ça aussi. Il adore."
+     ],
+     [
+      "D",
+      "And you?",
+      "Et toi ?"
+     ],
+     [
+      "K",
+      "I teach English. I'm a teacher in a high school.",
+      "J'enseigne l'anglais. Je suis prof dans un lycée."
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "final-s",
+    "title": "Le -s final : /s/, /z/ ou /ɪz/",
+    "explain": "Le -s se prononce de trois façons. Après un son sourd (p, t, k, f) : /s/ comme dans {{works}}, {{eats}}. Après un son sonore (voyelle, b, d, g, l, m, n, v) : /z/ comme dans {{lives}}, {{plays}}. Après un son sifflant (s, z, sh, ch, j) : une syllabe en plus /ɪz/ comme dans {{watches}}, {{finishes}}.",
+    "words": [
+     "works",
+     "eats",
+     "lives",
+     "plays",
+     "goes",
+     "watches",
+     "finishes",
+     "teaches"
+    ],
+    "pairs": [
+     [
+      "work",
+      "works"
+     ],
+     [
+      "play",
+      "plays"
+     ],
+     [
+      "watch",
+      "watches"
+     ]
+    ],
+    "sentences": [
+     "She works and he plays.",
+     "My dad watches TV and goes to bed."
+    ],
+    "tip": "Ne laisse jamais tomber le -s final : pour un anglophone, {{she work}} sonne aussi faux que « ils mange » pour toi."
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "q": "My sister ___ in a bank.",
+     "o": [
+      "works",
+      "work",
+      "working"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "They ___ in London.",
+     "o": [
+      "live",
+      "lives",
+      "living"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "instr": "Quelle phrase est correcte ?",
+     "q": "Il est ingénieur.",
+     "o": [
+      "He's an engineer.",
+      "He's engineer.",
+      "He's a engineer."
+     ],
+     "a": 0,
+     "why": "Article obligatoire, et **an** devant un son voyelle."
+    },
+    {
+     "t": "mcq",
+     "q": "He ___ TV every evening.",
+     "o": [
+      "watches",
+      "watchs",
+      "watch"
+     ],
+     "a": 0
+    },
+    {
+     "t": "cloze",
+     "instr": "Mets le verbe à la bonne forme.",
+     "q": "She ___ English at university. (study)",
+     "a": [
+      "studies"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "My dad ___ to work by bike. (go)",
+     "a": [
+      "goes"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "Tom ___ two children. (have)",
+     "a": [
+      "has"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "The shop ___ at nine. (open)",
+     "a": [
+      "opens"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Elle est médecin.",
+     "a": [
+      "She's a doctor.",
+      "She is a doctor."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Mon père travaille dans un bureau.",
+     "a": [
+      "My father works in an office.",
+      "My dad works in an office."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Qu'est-ce que tu fais dans la vie ?",
+     "a": [
+      "What do you do?"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il travaille pour une grande entreprise.",
+     "a": [
+      "He works for a big company."
+     ]
+    },
+    {
+     "t": "order",
+     "a": "My brother works as a waiter.",
+     "fr": "Mon frère travaille comme serveur."
+    },
+    {
+     "t": "order",
+     "a": "She teaches French in a school.",
+     "fr": "Elle enseigne le français dans une école."
+    }
+   ],
+   "task": {
+    "speak": "Présente le métier de trois personnes de ton entourage : ce qu'elles font, où, et un détail de leur journée.",
+    "write": "Écris un petit paragraphe sur la journée de travail d'une personne que tu connais (6 phrases, à la 3e personne).",
+    "model": "My friend Inès is a nurse. She works in a hospital in Lyon.\nShe starts at seven in the morning.\nShe has lunch at the hospital.\nShe finishes at three. Then she goes home and watches TV.",
+    "checklist": [
+     "-s à chaque verbe (she works)",
+     "a / an devant le métier",
+     "in / at / for + lieu de travail",
+     "goes, has, watches bien écrits"
+    ]
+   }
+  },
+  {
+   "id": "a1-04",
+   "goal": "Poser des questions et répondre à la négative au présent simple, parler de tes goûts.",
+   "vocab": [
+    [
+     "like",
+     "aimer (bien)",
+     "I like music.",
+     "J'aime la musique."
+    ],
+    [
+     "love",
+     "adorer",
+     "She loves dancing.",
+     "Elle adore danser."
+    ],
+    [
+     "hate",
+     "détester",
+     "I hate getting up early.",
+     "Je déteste me lever tôt."
+    ],
+    [
+     "don't mind",
+     "ça ne me dérange pas",
+     "I don't mind cooking.",
+     "Cuisiner ne me dérange pas."
+    ],
+    [
+     "enjoy",
+     "apprécier, aimer",
+     "We enjoy walking.",
+     "On aime marcher."
+    ],
+    [
+     "hobby",
+     "loisir, passe-temps",
+     "My hobby is photography.",
+     "Mon passe-temps, c'est la photo."
+    ],
+    [
+     "free time",
+     "temps libre",
+     "What do you do in your free time?",
+     "Que fais-tu pendant ton temps libre ?"
+    ],
+    [
+     "read",
+     "lire",
+     "I read every night.",
+     "Je lis tous les soirs."
+    ],
+    [
+     "play the guitar",
+     "jouer de la guitare",
+     "He plays the guitar.",
+     "Il joue de la guitare."
+    ],
+    [
+     "play football",
+     "jouer au foot",
+     "They play football on Sundays.",
+     "Ils jouent au foot le dimanche.",
+     "US : soccer"
+    ],
+    [
+     "go swimming",
+     "aller nager",
+     "I go swimming on Fridays.",
+     "Je vais nager le vendredi."
+    ],
+    [
+     "go shopping",
+     "faire les magasins",
+     "She goes shopping with her friends.",
+     "Elle fait les magasins avec ses amies."
+    ],
+    [
+     "listen to music",
+     "écouter de la musique",
+     "I listen to music on the train.",
+     "J'écoute de la musique dans le train."
+    ],
+    [
+     "video games",
+     "jeux vidéo",
+     "My son plays video games.",
+     "Mon fils joue aux jeux vidéo."
+    ],
+    [
+     "films",
+     "films",
+     "Do you like films?",
+     "Tu aimes les films ?",
+     "US : movies"
+    ],
+    [
+     "travel",
+     "voyager",
+     "We love travelling.",
+     "On adore voyager.",
+     "US : traveling (un seul l)"
+    ],
+    [
+     "dance",
+     "danser",
+     "Can you dance?",
+     "Tu sais danser ?"
+    ],
+    [
+     "paint",
+     "peindre",
+     "My aunt paints.",
+     "Ma tante peint."
+    ],
+    [
+     "really",
+     "vraiment",
+     "I really like it.",
+     "J'aime vraiment ça."
+    ],
+    [
+     "at all",
+     "pas du tout",
+     "I don't like it at all.",
+     "Je n'aime pas ça du tout."
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "Questions : do et does"
+    },
+    {
+     "p": "Pour poser une question au présent simple, on ajoute **do** (ou **does** avec he, she, it) **avant** le sujet. Le verbe principal reste à la forme de base."
+    },
+    {
+     "table": [
+      [
+       "Do",
+       "you",
+       "like tea?"
+      ],
+      [
+       "Do",
+       "they",
+       "live here?"
+      ],
+      [
+       "Does",
+       "she",
+       "work today?"
+      ],
+      [
+       "Does",
+       "your brother",
+       "play football?"
+      ]
+     ],
+     "head": [
+      "Auxiliaire",
+      "Sujet",
+      "Verbe de base…"
+     ]
+    },
+    {
+     "trap": "Avec **does**, le -s est déjà pris : {{Does she work?}} et jamais *Does she works?*. Le -s ne se met qu'une seule fois."
+    },
+    {
+     "h": "Réponses courtes"
+    },
+    {
+     "ex": [
+      [
+       "Do you like coffee? – Yes, I do.",
+       "Tu aimes le café ? – Oui."
+      ],
+      [
+       "Does he speak English? – No, he doesn't.",
+       "Il parle anglais ? – Non."
+      ]
+     ]
+    },
+    {
+     "tip": "Répondre juste {{Yes.}} est un peu sec. {{Yes, I do.}} / {{No, I don't.}} est naturel et poli."
+    },
+    {
+     "h": "La négation : don't et doesn't"
+    },
+    {
+     "table": [
+      [
+       "I don't like fish.",
+       "I do not like fish."
+      ],
+      [
+       "She doesn't work on Mondays.",
+       "She does not work on Mondays."
+      ]
+     ],
+     "head": [
+      "Courante",
+      "Complète (écrit formel)"
+     ]
+    },
+    {
+     "h": "Questions avec un mot interrogatif"
+    },
+    {
+     "p": "Mot interrogatif + do/does + sujet + verbe : {{Where do you live?}} {{What does she do?}} {{When do they start?}}"
+    },
+    {
+     "h": "Like + -ing"
+    },
+    {
+     "p": "Après {{like}}, {{love}}, {{hate}}, {{enjoy}}, {{don't mind}}, on met souvent le verbe en **-ing** : {{I love reading.}} {{She hates cooking.}}"
+    },
+    {
+     "trap": "Après {{enjoy}} et {{don't mind}}, le -ing est **obligatoire** : {{I enjoy swimming}} (jamais *enjoy to swim*)."
+    },
+    {
+     "ukus": "Avec like, love et hate, l'américain dit souvent {{I like to swim}}, le britannique plutôt {{I like swimming}}. Les deux sont corrects."
+    }
+   ],
+   "dialogue": {
+    "title": "Free time",
+    "scene": "Deux personnes discutent sur une appli de rencontres amicales, puis se rencontrent dans un café.",
+    "cast": {
+     "L": {
+      "name": "Lucy",
+      "accent": "uk"
+     },
+     "M": {
+      "name": "Marcus",
+      "accent": "us"
+     }
+    },
+    "lines": [
+     [
+      "M",
+      "So, what do you do in your free time, Lucy?",
+      "Alors, que fais-tu pendant ton temps libre, Lucy ?"
+     ],
+     [
+      "L",
+      "I love reading, and I go swimming twice a week. Do you like sports?",
+      "J'adore lire, et je vais nager deux fois par semaine. Tu aimes le sport ?"
+     ],
+     [
+      "M",
+      "Not really. I don't like running at all! But I play the guitar.",
+      "Pas vraiment. Je n'aime pas du tout courir ! Mais je joue de la guitare."
+     ],
+     [
+      "L",
+      "Really? Do you play in a band?",
+      "C'est vrai ? Tu joues dans un groupe ?"
+     ],
+     [
+      "M",
+      "Yes, I do. We play every Friday in a bar.",
+      "Oui. On joue tous les vendredis dans un bar."
+     ],
+     [
+      "L",
+      "Cool! My sister loves live music. Does your band have a name?",
+      "Génial ! Ma sœur adore la musique live. Ton groupe a un nom ?"
+     ],
+     [
+      "M",
+      "It does: The Late Trains.",
+      "Oui : The Late Trains."
+     ],
+     [
+      "L",
+      "Ha! Because you're always late?",
+      "Ha ! Parce que vous êtes toujours en retard ?"
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "weak-forms",
+    "title": "Les formes faibles : do you → /djə/",
+    "explain": "Dans une question, {{do}} et {{does}} ne sont presque jamais accentués. {{Do you}} se fond en /djə/ (« djeu »), {{does he}} en /dəzi/. Les mots importants (le verbe, l'objet) portent l'accent : Do you LIKE TEA?",
+    "words": [
+     "do you",
+     "does she",
+     "don't",
+     "doesn't",
+     "what do you"
+    ],
+    "pairs": [
+     [
+      "do",
+      "don't"
+     ],
+     [
+      "does",
+      "doesn't"
+     ]
+    ],
+    "sentences": [
+     "Do you like coffee?",
+     "What do you do?",
+     "Where does she live?"
+    ],
+    "tip": "{{What do you do?}} se dit très vite : « wotcheudou ». Écoute-le plusieurs fois et imite le rythme."
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "q": "___ you like tea?",
+     "o": [
+      "Do",
+      "Does",
+      "Are"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "___ your sister play tennis?",
+     "o": [
+      "Does",
+      "Do",
+      "Is"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "He doesn't ___ fish.",
+     "o": [
+      "like",
+      "likes",
+      "liking"
+     ],
+     "a": 0,
+     "why": "Après **doesn't**, verbe de base."
+    },
+    {
+     "t": "mcq",
+     "instr": "Choisis la réponse courte.",
+     "q": "Do they live in Paris? – Yes, ___",
+     "o": [
+      "they do.",
+      "they live.",
+      "they are."
+     ],
+     "a": 0
+    },
+    {
+     "t": "cloze",
+     "q": "I ___ like running. (négation)",
+     "a": [
+      "don't",
+      "do not"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "She ___ work on Sundays. (négation)",
+     "a": [
+      "doesn't",
+      "does not"
+     ]
+    },
+    {
+     "t": "cloze",
+     "instr": "Complète avec la forme -ing.",
+     "q": "I enjoy ___ to music. (listen)",
+     "a": [
+      "listening"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "Where ___ your parents live?",
+     "a": [
+      "do"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Tu aimes les jeux vidéo ?",
+     "a": [
+      "Do you like video games?"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il ne parle pas anglais.",
+     "a": [
+      "He doesn't speak English."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "J'adore voyager.",
+     "a": [
+      "I love travelling.",
+      "I love traveling.",
+      "I love to travel."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Qu'est-ce qu'elle fait le week-end ?",
+     "a": [
+      "What does she do at the weekend?",
+      "What does she do on the weekend?",
+      "What does she do on weekends?",
+      "What does she do at weekends?"
+     ]
+    },
+    {
+     "t": "order",
+     "a": "Does your brother play the guitar?",
+     "fr": "Ton frère joue de la guitare ?"
+    },
+    {
+     "t": "order",
+     "a": "I don't like cooking at all.",
+     "fr": "Je n'aime pas du tout cuisiner."
+    }
+   ],
+   "task": {
+    "speak": "Présente tes trois loisirs préférés et une chose que tu détestes faire. Puis pose trois questions à un ami imaginaire.",
+    "write": "Écris 5 questions pour mieux connaître quelqu'un (Do you…? Does your…? What do you…?) et tes propres réponses.",
+    "model": "Do you like sports? – Yes, I do. I love swimming.\nWhat do you do at the weekend? – I go shopping or I read.\nDoes your partner cook? – No, he doesn't. I cook!",
+    "checklist": [
+     "Do / Does devant le sujet",
+     "Verbe de base après does / doesn't",
+     "Réponses courtes",
+     "like / love / hate + -ing"
+    ]
+   }
+  },
+  {
+   "id": "a1-05",
+   "goal": "Dire à quelle fréquence tu fais les choses et parler de ta semaine.",
+   "vocab": [
+    [
+     "always",
+     "toujours",
+     "I always have coffee in the morning.",
+     "Je prends toujours un café le matin."
+    ],
+    [
+     "usually",
+     "d'habitude",
+     "We usually eat at seven.",
+     "D'habitude, on mange à sept heures."
+    ],
+    [
+     "often",
+     "souvent",
+     "She often works late.",
+     "Elle travaille souvent tard."
+    ],
+    [
+     "sometimes",
+     "parfois",
+     "I sometimes go to the cinema.",
+     "Je vais parfois au cinéma."
+    ],
+    [
+     "rarely",
+     "rarement",
+     "He rarely watches TV.",
+     "Il regarde rarement la télé."
+    ],
+    [
+     "never",
+     "jamais",
+     "I never drink coffee at night.",
+     "Je ne bois jamais de café le soir."
+    ],
+    [
+     "every day",
+     "tous les jours",
+     "I study English every day.",
+     "J'étudie l'anglais tous les jours."
+    ],
+    [
+     "once a week",
+     "une fois par semaine",
+     "I go swimming once a week.",
+     "Je vais nager une fois par semaine."
+    ],
+    [
+     "twice a month",
+     "deux fois par mois",
+     "We eat out twice a month.",
+     "On mange au resto deux fois par mois."
+    ],
+    [
+     "Monday",
+     "lundi",
+     "I work from Monday to Friday.",
+     "Je travaille du lundi au vendredi.",
+     "majuscule obligatoire"
+    ],
+    [
+     "Tuesday",
+     "mardi",
+     "See you on Tuesday!",
+     "À mardi !"
+    ],
+    [
+     "Wednesday",
+     "mercredi",
+     "On Wednesday I go to the gym.",
+     "Le mercredi, je vais à la salle.",
+     "se prononce « wenzdeï »"
+    ],
+    [
+     "Thursday",
+     "jeudi",
+     "The meeting is on Thursday.",
+     "La réunion est jeudi."
+    ],
+    [
+     "Friday",
+     "vendredi",
+     "We go out on Friday night.",
+     "On sort le vendredi soir."
+    ],
+    [
+     "Saturday",
+     "samedi",
+     "I sleep late on Saturday.",
+     "Je fais la grasse mat' le samedi."
+    ],
+    [
+     "Sunday",
+     "dimanche",
+     "We visit my parents on Sundays.",
+     "On rend visite à mes parents le dimanche."
+    ],
+    [
+     "weekend",
+     "week-end",
+     "What do you do at the weekend?",
+     "Que fais-tu le week-end ?"
+    ],
+    [
+     "week",
+     "semaine",
+     "I work forty hours a week.",
+     "Je travaille quarante heures par semaine."
+    ],
+    [
+     "How often",
+     "à quelle fréquence",
+     "How often do you go out?",
+     "Tu sors souvent ?"
+    ],
+    [
+     "late",
+     "tard, en retard",
+     "He's always late.",
+     "Il est toujours en retard."
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "Les adverbes de fréquence"
+    },
+    {
+     "table": [
+      [
+       "always",
+       "100 %",
+       "toujours"
+      ],
+      [
+       "usually",
+       "≈ 80 %",
+       "d'habitude"
+      ],
+      [
+       "often",
+       "≈ 60 %",
+       "souvent"
+      ],
+      [
+       "sometimes",
+       "≈ 40 %",
+       "parfois"
+      ],
+      [
+       "rarely",
+       "≈ 10 %",
+       "rarement"
+      ],
+      [
+       "never",
+       "0 %",
+       "jamais"
+      ]
+     ],
+     "head": [
+      "Adverbe",
+      "Fréquence",
+      "Français"
+     ]
+    },
+    {
+     "h": "Leur place dans la phrase"
+    },
+    {
+     "rule": "L'adverbe se place **avant** le verbe principal, mais **après** le verbe be."
+    },
+    {
+     "ex": [
+      [
+       "I often go to the cinema.",
+       "Je vais souvent au cinéma."
+      ],
+      [
+       "She never eats meat.",
+       "Elle ne mange jamais de viande."
+      ],
+      [
+       "He is always late.",
+       "Il est toujours en retard."
+      ],
+      [
+       "We are usually tired on Friday.",
+       "On est d'habitude fatigués le vendredi."
+      ]
+     ]
+    },
+    {
+     "trap": "En français, on dit « je vais **souvent** ». En anglais, l'adverbe passe **avant** : {{I often go}}. Jamais *I go often to the cinema*."
+    },
+    {
+     "trap": "{{never}} est déjà négatif : {{I never smoke}}, et non *I don't never smoke*."
+    },
+    {
+     "h": "Les expressions de fréquence"
+    },
+    {
+     "p": "Elles se placent **en fin de phrase** : {{every day}}, {{once a week}} (une fois), {{twice a week}} (deux fois), {{three times a month}}…"
+    },
+    {
+     "ex": [
+      [
+       "How often do you exercise? – Twice a week.",
+       "Tu fais du sport tous les combien ? – Deux fois par semaine."
+      ]
+     ]
+    },
+    {
+     "h": "Les jours"
+    },
+    {
+     "p": "Jours avec **majuscule** et préposition **on** : {{on Monday}}. Avec un -s, c'est une habitude : {{on Mondays}} = tous les lundis."
+    },
+    {
+     "ukus": "Week-end : {{at the weekend}} (UK) / {{on the weekend}} (US). Et les Américains peuvent dire {{I work Mondays}} sans « on »."
+    }
+   ],
+   "dialogue": {
+    "title": "A healthy week?",
+    "scene": "Une coach sportive interroge un nouveau client sur ses habitudes.",
+    "cast": {
+     "N": {
+      "name": "Nadia",
+      "accent": "uk"
+     },
+     "B": {
+      "name": "Ben",
+      "accent": "us"
+     }
+    },
+    "lines": [
+     [
+      "N",
+      "So, Ben, how often do you exercise?",
+      "Alors, Ben, tu fais du sport tous les combien ?"
+     ],
+     [
+      "B",
+      "Hmm… I sometimes go running on Sundays.",
+      "Hmm… Je vais parfois courir le dimanche."
+     ],
+     [
+      "N",
+      "OK. And do you usually have breakfast?",
+      "D'accord. Et tu prends d'habitude un petit-déjeuner ?"
+     ],
+     [
+      "B",
+      "No, I never have breakfast. I'm always in a hurry.",
+      "Non, je ne prends jamais de petit-déjeuner. Je suis toujours pressé."
+     ],
+     [
+      "N",
+      "How many hours do you sleep?",
+      "Tu dors combien d'heures ?"
+     ],
+     [
+      "B",
+      "About six. I often watch series until one o'clock.",
+      "Environ six. Je regarde souvent des séries jusqu'à une heure du matin."
+     ],
+     [
+      "N",
+      "Right. Here's the plan: breakfast every day, and the gym three times a week.",
+      "Bon. Voici le plan : petit-déjeuner tous les jours, et salle de sport trois fois par semaine."
+     ],
+     [
+      "B",
+      "Three times a week? That's a lot!",
+      "Trois fois par semaine ? C'est beaucoup !"
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "ɔː",
+    "title": "Le son /ɔː/ de « always »",
+    "explain": "Le /ɔː/ britannique est un « o » long et arrondi, lèvres en avant, comme « aux » mais tenu plus longtemps : {{always}}, {{walk}}, {{talk}}, {{four}}. En américain, il s'ouvre souvent vers « â » : {{talk}} ≈ « tâk », et le r de {{four}} se prononce.",
+    "words": [
+     "always",
+     "walk",
+     "talk",
+     "four",
+     "morning",
+     "sport",
+     "small",
+     "daughter"
+    ],
+    "pairs": [
+     [
+      "walk",
+      "work"
+     ],
+     [
+      "short",
+      "shot"
+     ],
+     [
+      "port",
+      "pot"
+     ]
+    ],
+    "sentences": [
+     "I always walk in the morning.",
+     "My daughter often talks about sport."
+    ],
+    "tip": "{{walk}} et {{talk}} : le L ne se prononce pas ! « wôk », « tôk ». Et {{work}} a un son totalement différent, /ɜː/, qu'on verra plus tard."
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "instr": "Où va l'adverbe ?",
+     "q": "Je vais souvent au cinéma.",
+     "o": [
+      "I often go to the cinema.",
+      "I go often to the cinema.",
+      "Often I go to cinema."
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "Il est toujours fatigué.",
+     "o": [
+      "He is always tired.",
+      "He always is tired.",
+      "Always he is tired."
+     ],
+     "a": 0,
+     "why": "Avec **be**, l'adverbe vient **après**."
+    },
+    {
+     "t": "mcq",
+     "q": "I go to the gym ___ Mondays.",
+     "o": [
+      "on",
+      "in",
+      "at"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "Je ne bois jamais de lait.",
+     "o": [
+      "I never drink milk.",
+      "I don't never drink milk.",
+      "I drink never milk."
+     ],
+     "a": 0
+    },
+    {
+     "t": "cloze",
+     "q": "___ often do you go swimming?",
+     "a": [
+      "How"
+     ]
+    },
+    {
+     "t": "cloze",
+     "instr": "Complète : deux fois par semaine.",
+     "q": "I play tennis ___ a week.",
+     "a": [
+      "twice",
+      "two times"
+     ]
+    },
+    {
+     "t": "cloze",
+     "instr": "Écris le jour (vendredi).",
+     "q": "See you on ___!",
+     "a": [
+      "Friday"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "D'habitude, je me lève à sept heures.",
+     "a": [
+      "I usually get up at seven.",
+      "I usually get up at seven o'clock.",
+      "Usually I get up at seven."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Elle est rarement en retard.",
+     "a": [
+      "She's rarely late.",
+      "She is rarely late."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "On mange au resto une fois par mois.",
+     "a": [
+      "We eat out once a month."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Tu travailles le samedi ?",
+     "a": [
+      "Do you work on Saturdays?",
+      "Do you work on Saturday?",
+      "Do you work Saturdays?"
+     ]
+    },
+    {
+     "t": "order",
+     "a": "We sometimes visit our grandparents on Sundays.",
+     "fr": "On rend parfois visite à nos grands-parents le dimanche."
+    },
+    {
+     "t": "order",
+     "a": "My boss is never in the office on Fridays.",
+     "fr": "Mon patron n'est jamais au bureau le vendredi."
+    }
+   ],
+   "task": {
+    "speak": "Décris ta semaine type, jour par jour, avec au moins quatre adverbes de fréquence différents.",
+    "write": "Écris 6 phrases vraies sur tes habitudes : always, usually, often, sometimes, rarely, never.",
+    "model": "I always have tea in the morning.\nI usually work from Monday to Friday.\nI often call my mother on Sundays.\nI sometimes go to the cinema.\nI rarely cook.\nI'm never late for work!",
+    "checklist": [
+     "Adverbe avant le verbe",
+     "Adverbe après be",
+     "on + jour",
+     "Une expression comme once a week"
+    ]
+   }
+  },
+  {
+   "id": "a1-06",
+   "goal": "Parler de nourriture, distinguer dénombrable et indénombrable, utiliser some et any.",
+   "vocab": [
+    [
+     "bread",
+     "pain",
+     "We need some bread.",
+     "On a besoin de pain.",
+     "indénombrable : a loaf of bread = un pain"
+    ],
+    [
+     "water",
+     "eau",
+     "Can I have some water?",
+     "Je peux avoir de l'eau ?"
+    ],
+    [
+     "milk",
+     "lait",
+     "There's no milk.",
+     "Il n'y a pas de lait."
+    ],
+    [
+     "cheese",
+     "fromage",
+     "French cheese is famous.",
+     "Le fromage français est célèbre."
+    ],
+    [
+     "meat",
+     "viande",
+     "I don't eat meat.",
+     "Je ne mange pas de viande."
+    ],
+    [
+     "chicken",
+     "poulet",
+     "I'd like chicken and rice.",
+     "Je voudrais du poulet avec du riz."
+    ],
+    [
+     "fish",
+     "poisson",
+     "Do you like fish?",
+     "Tu aimes le poisson ?"
+    ],
+    [
+     "rice",
+     "riz",
+     "Rice is cheap.",
+     "Le riz n'est pas cher."
+    ],
+    [
+     "pasta",
+     "pâtes",
+     "Pasta is easy to cook.",
+     "Les pâtes sont faciles à cuisiner.",
+     "indénombrable : is"
+    ],
+    [
+     "egg",
+     "œuf",
+     "I have two eggs for breakfast.",
+     "Je mange deux œufs au petit-déj."
+    ],
+    [
+     "apple",
+     "pomme",
+     "An apple a day…",
+     "Une pomme par jour…"
+    ],
+    [
+     "banana",
+     "banane",
+     "Are there any bananas?",
+     "Il y a des bananes ?"
+    ],
+    [
+     "vegetables",
+     "légumes",
+     "Eat your vegetables!",
+     "Mange tes légumes !"
+    ],
+    [
+     "fruit",
+     "fruit(s)",
+     "I eat a lot of fruit.",
+     "Je mange beaucoup de fruits.",
+     "souvent indénombrable"
+    ],
+    [
+     "sugar",
+     "sucre",
+     "No sugar, thanks.",
+     "Pas de sucre, merci."
+    ],
+    [
+     "juice",
+     "jus",
+     "Orange juice, please.",
+     "Un jus d'orange, s'il vous plaît."
+    ],
+    [
+     "tea",
+     "thé",
+     "Tea with milk?",
+     "Un thé au lait ?"
+    ],
+    [
+     "hungry",
+     "qui a faim",
+     "I'm hungry!",
+     "J'ai faim !",
+     "avec be"
+    ],
+    [
+     "thirsty",
+     "qui a soif",
+     "Are you thirsty?",
+     "Tu as soif ?",
+     "avec be"
+    ],
+    [
+     "need",
+     "avoir besoin de",
+     "We need some eggs.",
+     "On a besoin d'œufs."
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "Dénombrable ou indénombrable ?"
+    },
+    {
+     "p": "**Dénombrable** : on peut compter (one apple, two apples). **Indénombrable** : on ne peut pas compter directement, c'est une masse (water, bread, rice). Un indénombrable n'a **pas de pluriel** et pas de **a / an**."
+    },
+    {
+     "table": [
+      [
+       "an apple, two apples",
+       "bread (pas *a bread*)"
+      ],
+      [
+       "an egg, three eggs",
+       "water, milk, juice"
+      ],
+      [
+       "a banana, bananas",
+       "rice, pasta, cheese, meat"
+      ],
+      [
+       "a vegetable, vegetables",
+       "money, information, advice"
+      ]
+     ],
+     "head": [
+      "Dénombrables",
+      "Indénombrables"
+     ]
+    },
+    {
+     "trap": "Pièges pour francophones : {{information}}, {{advice}} (conseils), {{news}} (nouvelles), {{furniture}} (meubles) et {{bread}} sont indénombrables. *Some informations* est faux."
+    },
+    {
+     "h": "L'article partitif « du, de la, des »"
+    },
+    {
+     "p": "Le français a « du pain, de l'eau, des œufs ». L'anglais utilise **some** (phrase affirmative) ou **rien du tout** pour une généralité."
+    },
+    {
+     "ex": [
+      [
+       "I'd like some bread.",
+       "Je voudrais du pain."
+      ],
+      [
+       "We need some eggs.",
+       "On a besoin d'œufs."
+      ],
+      [
+       "I love cheese.",
+       "J'adore le fromage (en général)."
+      ]
+     ]
+    },
+    {
+     "rule": "**some** à l'affirmative, **any** dans les questions et les négations. **no** = not any."
+    },
+    {
+     "table": [
+      [
+       "There's some milk.",
+       "Is there any milk?",
+       "There isn't any milk. / There's no milk."
+      ],
+      [
+       "There are some eggs.",
+       "Are there any eggs?",
+       "There aren't any eggs. / There are no eggs."
+      ]
+     ],
+     "head": [
+      "Affirmatif",
+      "Question",
+      "Négatif"
+     ]
+    },
+    {
+     "tip": "Pour proposer ou demander poliment, on garde **some** même dans une question : {{Would you like some tea?}} {{Can I have some water?}}"
+    },
+    {
+     "h": "Quantité : much, many, a lot of"
+    },
+    {
+     "p": "{{How many eggs?}} (dénombrable) / {{How much milk?}} (indénombrable). À l'affirmative, {{a lot of}} marche avec les deux : {{a lot of apples}}, {{a lot of water}}."
+    },
+    {
+     "trap": "« J'ai faim » = {{I'm hungry}}, « j'ai soif » = {{I'm thirsty}}. Avec **be**, jamais *I have hunger*."
+    }
+   ],
+   "dialogue": {
+    "title": "The shopping list",
+    "scene": "Un couple prépare la liste de courses dans la cuisine.",
+    "cast": {
+     "A": {
+      "name": "Alex",
+      "accent": "uk"
+     },
+     "J": {
+      "name": "Jo",
+      "accent": "us"
+     }
+    },
+    "lines": [
+     [
+      "A",
+      "OK, shopping list. Do we need any milk?",
+      "Bon, liste de courses. On a besoin de lait ?"
+     ],
+     [
+      "J",
+      "Yes, there isn't any milk. And we need some bread.",
+      "Oui, il n'y a plus de lait. Et il faut du pain."
+     ],
+     [
+      "A",
+      "Are there any eggs?",
+      "Il y a des œufs ?"
+     ],
+     [
+      "J",
+      "There are two. Let's get a dozen.",
+      "Il en reste deux. Prenons-en une douzaine."
+     ],
+     [
+      "A",
+      "What about dinner tonight? Fish?",
+      "Et pour le dîner de ce soir ? Du poisson ?"
+     ],
+     [
+      "J",
+      "Hmm, I'm not a big fan of fish. How about pasta with some vegetables?",
+      "Bof, je ne suis pas fan de poisson. Et si on faisait des pâtes avec des légumes ?"
+     ],
+     [
+      "A",
+      "Good idea. Have we got any cheese?",
+      "Bonne idée. On a du fromage ?"
+     ],
+     [
+      "J",
+      "There's a little, but not much. Put it on the list.",
+      "Il y en a un peu, mais pas beaucoup. Mets-le sur la liste."
+     ],
+     [
+      "A",
+      "Done. I'm hungry now!",
+      "C'est fait. Maintenant, j'ai faim !"
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "ʊ-uː",
+    "title": "/ʊ/ ou /uː/ : good ou food",
+    "explain": "Deux « ou » en anglais. Le /uː/ est long, lèvres très arrondies : {{food}}, {{juice}}, {{two}}. Le /ʊ/ est court et relâché, lèvres à peine arrondies : {{good}}, {{book}}, {{cook}}, {{sugar}}. Le « ou » français est entre les deux.",
+    "words": [
+     "food",
+     "juice",
+     "soup",
+     "good",
+     "cook",
+     "book",
+     "sugar",
+     "fruit"
+    ],
+    "pairs": [
+     [
+      "pull",
+      "pool"
+     ],
+     [
+      "full",
+      "fool"
+     ],
+     [
+      "look",
+      "Luke"
+     ]
+    ],
+    "sentences": [
+     "This food is good.",
+     "I cook soup with fruit juice."
+    ],
+    "tip": "Le « oo » écrit se prononce long dans {{food}} et {{school}}, mais court dans {{good}}, {{book}}, {{cook}}, {{look}}. Pas de règle sûre : apprends l'audio de chaque mot."
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "q": "Is there ___ milk?",
+     "o": [
+      "any",
+      "some",
+      "a"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "I'd like ___ water, please.",
+     "o": [
+      "some",
+      "any",
+      "a"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "How ___ eggs do we need?",
+     "o": [
+      "many",
+      "much",
+      "lot"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "How ___ sugar do you want?",
+     "o": [
+      "much",
+      "many",
+      "lot"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "instr": "Quelle phrase est correcte ?",
+     "q": "J'ai besoin d'informations.",
+     "o": [
+      "I need some information.",
+      "I need some informations.",
+      "I need an information."
+     ],
+     "a": 0,
+     "why": "**information** est indénombrable."
+    },
+    {
+     "t": "cloze",
+     "q": "There aren't ___ bananas.",
+     "a": [
+      "any"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "We've got ___ cheese, but not much.",
+     "a": [
+      "some",
+      "a little"
+     ]
+    },
+    {
+     "t": "cloze",
+     "instr": "Complète : il n'y a pas de pain.",
+     "q": "There's ___ bread.",
+     "a": [
+      "no"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "J'ai faim.",
+     "a": [
+      "I'm hungry.",
+      "I am hungry."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je voudrais du pain, s'il vous plaît.",
+     "a": [
+      "I'd like some bread, please.",
+      "I would like some bread, please."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il y a des œufs ?",
+     "a": [
+      "Are there any eggs?"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je ne mange pas de viande.",
+     "a": [
+      "I don't eat meat.",
+      "I don't eat any meat."
+     ]
+    },
+    {
+     "t": "order",
+     "a": "Would you like some tea?",
+     "fr": "Tu veux du thé ?"
+    },
+    {
+     "t": "order",
+     "a": "We need a lot of vegetables.",
+     "fr": "On a besoin de beaucoup de légumes."
+    }
+   ],
+   "task": {
+    "speak": "Décris ce que tu manges un jour normal : petit-déjeuner, déjeuner, dîner. Dis aussi ce que tu n'aimes pas.",
+    "write": "Écris ta liste de courses de la semaine sous forme de petit dialogue (Do we need any…? We need some…).",
+    "model": "– Do we need any milk?\n– Yes, we need some milk and some bread.\n– Are there any apples?\n– No, there aren't any apples.\n– OK, and we need a lot of vegetables.",
+    "checklist": [
+     "some à l'affirmative",
+     "any en question et négation",
+     "Pas de pluriel aux indénombrables",
+     "much / many bien choisis"
+    ]
+   }
+  },
+  {
+   "id": "a1-07",
+   "goal": "Commander poliment au café ou au restaurant, demander un prix et payer.",
+   "vocab": [
+    [
+     "I'd like",
+     "je voudrais",
+     "I'd like a coffee, please.",
+     "Je voudrais un café, s'il vous plaît."
+    ],
+    [
+     "Can I have…?",
+     "Je peux avoir… ?",
+     "Can I have the menu, please?",
+     "Je peux avoir la carte, s'il vous plaît ?"
+    ],
+    [
+     "menu",
+     "carte, menu",
+     "Here's the menu.",
+     "Voici la carte."
+    ],
+    [
+     "order",
+     "commander / commande",
+     "Are you ready to order?",
+     "Vous êtes prêts à commander ?"
+    ],
+    [
+     "bill",
+     "addition",
+     "Can we have the bill, please?",
+     "L'addition, s'il vous plaît.",
+     "US : check"
+    ],
+    [
+     "How much is it?",
+     "Combien ça coûte ?",
+     "How much is the cake?",
+     "Combien coûte le gâteau ?"
+    ],
+    [
+     "price",
+     "prix",
+     "The prices are high here.",
+     "Les prix sont élevés ici."
+    ],
+    [
+     "cheap",
+     "bon marché",
+     "This café is cheap.",
+     "Ce café n'est pas cher."
+    ],
+    [
+     "expensive",
+     "cher",
+     "London is expensive.",
+     "Londres est cher."
+    ],
+    [
+     "pay",
+     "payer",
+     "Can I pay by card?",
+     "Je peux payer par carte ?"
+    ],
+    [
+     "cash",
+     "espèces, liquide",
+     "Do you take cash?",
+     "Vous acceptez les espèces ?"
+    ],
+    [
+     "change",
+     "monnaie (rendue)",
+     "Here's your change.",
+     "Voici votre monnaie."
+    ],
+    [
+     "tip",
+     "pourboire",
+     "We leave a tip.",
+     "On laisse un pourboire."
+    ],
+    [
+     "to take away",
+     "à emporter",
+     "Is it to take away?",
+     "C'est à emporter ?",
+     "US : to go"
+    ],
+    [
+     "to eat in",
+     "sur place",
+     "To eat in, please.",
+     "Sur place, s'il vous plaît.",
+     "US : for here"
+    ],
+    [
+     "small",
+     "petit",
+     "A small tea, please.",
+     "Un petit thé, s'il vous plaît."
+    ],
+    [
+     "large",
+     "grand (taille)",
+     "A large latte.",
+     "Un grand latte."
+    ],
+    [
+     "sandwich",
+     "sandwich",
+     "A cheese sandwich, please.",
+     "Un sandwich au fromage, s'il vous plaît."
+    ],
+    [
+     "cake",
+     "gâteau",
+     "This cake is delicious.",
+     "Ce gâteau est délicieux."
+    ],
+    [
+     "anything else?",
+     "autre chose ?",
+     "Anything else? – No, that's all.",
+     "Autre chose ? – Non, ce sera tout."
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "Commander poliment"
+    },
+    {
+     "p": "En anglais, la politesse passe par des formules toutes faites. *I want a coffee* sonne très brusque, presque impoli."
+    },
+    {
+     "table": [
+      [
+       "I'd like a tea, please.",
+       "neutre, parfait partout"
+      ],
+      [
+       "Can I have a tea, please?",
+       "courant, détendu"
+      ],
+      [
+       "Could I have a tea, please?",
+       "plus poli"
+      ],
+      [
+       "A tea, please.",
+       "rapide, au comptoir"
+      ]
+     ],
+     "head": [
+      "Formule",
+      "Registre"
+     ]
+    },
+    {
+     "rule": "{{I'd like}} = {{I would like}} (je voudrais). Après, un nom ({{I'd like a sandwich}}) ou to + verbe ({{I'd like to order}})."
+    },
+    {
+     "trap": "Ne confonds pas {{I like}} (j'aime, en général) et {{I'd like}} (je voudrais, maintenant). Le petit 'd change tout !"
+    },
+    {
+     "h": "Ce que dit le serveur"
+    },
+    {
+     "ex": [
+      [
+       "Are you ready to order?",
+       "Vous avez choisi ?"
+      ],
+      [
+       "What can I get you?",
+       "Qu'est-ce que je vous sers ?"
+      ],
+      [
+       "Anything else?",
+       "Autre chose ?"
+      ],
+      [
+       "Eat in or take away?",
+       "Sur place ou à emporter ?"
+      ],
+      [
+       "Would you like anything to drink?",
+       "Vous voulez quelque chose à boire ?"
+      ]
+     ]
+    },
+    {
+     "h": "Les prix"
+    },
+    {
+     "p": "{{How much is it?}} (singulier) / {{How much are they?}} (pluriel). Le prix se lit sans « and » : £3.50 = {{three pounds fifty}}, $12.99 = {{twelve ninety-nine}}."
+    },
+    {
+     "tip": "Pour payer : {{Can I pay by card?}} ou {{Can I pay in cash?}}. Au Royaume-Uni, on dit souvent {{contactless}} pour le sans contact."
+    },
+    {
+     "ukus": "Addition : {{the bill}} (UK) / {{the check}} (US). À emporter : {{to take away}} (UK) / {{to go}} (US). Aux États-Unis, le pourboire (15-20 %) est quasi obligatoire ; au Royaume-Uni, environ 10-12 %, souvent déjà inclus ({{service charge}})."
+    }
+   ],
+   "dialogue": {
+    "title": "At the coffee shop",
+    "scene": "Dans un coffee shop de New York, à l'heure de pointe.",
+    "cast": {
+     "B": {
+      "name": "Barista",
+      "accent": "us"
+     },
+     "E": {
+      "name": "Ella",
+      "accent": "uk"
+     }
+    },
+    "lines": [
+     [
+      "B",
+      "Hi there! What can I get you?",
+      "Bonjour ! Qu'est-ce que je vous sers ?"
+     ],
+     [
+      "E",
+      "Hi. Can I have a large latte, please?",
+      "Bonjour. Je peux avoir un grand latte, s'il vous plaît ?"
+     ],
+     [
+      "B",
+      "Sure. Anything else?",
+      "Bien sûr. Autre chose ?"
+     ],
+     [
+      "E",
+      "Yes, I'd like a piece of carrot cake. How much is it?",
+      "Oui, je voudrais une part de gâteau aux carottes. C'est combien ?"
+     ],
+     [
+      "B",
+      "It's four fifty. For here or to go?",
+      "C'est quatre cinquante. Sur place ou à emporter ?"
+     ],
+     [
+      "E",
+      "To go, please. Can I pay by card?",
+      "À emporter, s'il vous plaît. Je peux payer par carte ?"
+     ],
+     [
+      "B",
+      "Of course. That's nine twenty-five altogether.",
+      "Bien sûr. Ça fait neuf vingt-cinq en tout."
+     ],
+     [
+      "E",
+      "Here you are.",
+      "Voilà."
+     ],
+     [
+      "B",
+      "Thanks! Have a nice day!",
+      "Merci ! Bonne journée !"
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "intonation",
+    "title": "L'intonation polie",
+    "explain": "En anglais, la politesse s'entend autant qu'elle se dit. Une voix plate et descendante paraît froide, voire agacée. Pour être poli, la voix **monte et descend avec amplitude** : can I HAVE a COFfee, PLEASE? Le {{please}} final remonte légèrement.",
+    "words": [
+     "please",
+     "thank you",
+     "thanks",
+     "excuse me",
+     "sorry"
+    ],
+    "pairs": [
+     [
+      "I like",
+      "I'd like"
+     ],
+     [
+      "can I",
+      "could I"
+     ]
+    ],
+    "sentences": [
+     "Could I have the bill, please?",
+     "Excuse me, how much is this?",
+     "Thank you very much!"
+    ],
+    "tip": "Le « thank you » à la française (sur une seule note) sonne mécanique. Mets l'accent fort sur THANK et laisse descendre : THANK you."
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "instr": "Quelle formule est la plus polie ?",
+     "q": "Au restaurant :",
+     "o": [
+      "I'd like the fish, please.",
+      "I want the fish.",
+      "Give me the fish."
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "How much ___ these sandwiches?",
+     "o": [
+      "are",
+      "is",
+      "do"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "instr": "Comment dit-on « l'addition » en anglais américain ?",
+     "q": "Can we have the ___, please?",
+     "o": [
+      "check",
+      "bill",
+      "note"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "J'aime le thé. / Je voudrais un thé.",
+     "o": [
+      "I like tea. / I'd like a tea.",
+      "I'd like tea. / I like a tea.",
+      "I like tea. / I like a tea."
+     ],
+     "a": 0
+    },
+    {
+     "t": "cloze",
+     "q": "Can I pay ___ card?",
+     "a": [
+      "by"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "Can I pay ___ cash?",
+     "a": [
+      "in"
+     ]
+    },
+    {
+     "t": "cloze",
+     "instr": "Complète la question du serveur.",
+     "q": "Are you ready to ___?",
+     "a": [
+      "order"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je voudrais un petit café, s'il vous plaît.",
+     "a": [
+      "I'd like a small coffee, please.",
+      "I would like a small coffee, please."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Combien ça coûte ?",
+     "a": [
+      "How much is it?",
+      "How much is this?",
+      "How much does it cost?"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "L'addition, s'il vous plaît.",
+     "a": [
+      "The bill, please.",
+      "Can I have the bill, please?",
+      "Can we have the bill, please?",
+      "The check, please."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "C'est trop cher.",
+     "a": [
+      "It's too expensive."
+     ]
+    },
+    {
+     "t": "order",
+     "a": "Could I have a glass of water, please?",
+     "fr": "Je pourrais avoir un verre d'eau, s'il vous plaît ?"
+    },
+    {
+     "t": "order",
+     "a": "Would you like anything to drink?",
+     "fr": "Voulez-vous quelque chose à boire ?"
+    }
+   ],
+   "task": {
+    "speak": "Joue les deux rôles : tu entres dans un café, tu commandes une boisson et quelque chose à manger, tu demandes le prix et tu payes.",
+    "write": "Écris le dialogue complet de ta commande au restaurant (entrée, plat, boisson, addition), 8 répliques minimum.",
+    "model": "– Good evening. Are you ready to order?\n– Yes. I'd like the chicken salad, please.\n– Anything to drink?\n– Could I have a glass of red wine?\n– Of course.\n…\n– Can we have the bill, please?",
+    "checklist": [
+     "I'd like / Can I have / Could I have",
+     "please et thank you",
+     "How much…?",
+     "Payer : by card / in cash"
+    ]
+   }
+  },
+  {
+   "id": "a1-08",
+   "goal": "Décrire ton logement avec there is / there are et situer les objets.",
+   "vocab": [
+    [
+     "house",
+     "maison",
+     "They live in a big house.",
+     "Ils habitent dans une grande maison."
+    ],
+    [
+     "flat",
+     "appartement",
+     "I live in a small flat.",
+     "J'habite dans un petit appartement.",
+     "US : apartment"
+    ],
+    [
+     "room",
+     "pièce",
+     "The flat has three rooms.",
+     "L'appartement a trois pièces."
+    ],
+    [
+     "bedroom",
+     "chambre",
+     "My bedroom is quiet.",
+     "Ma chambre est calme."
+    ],
+    [
+     "bathroom",
+     "salle de bain",
+     "The bathroom is upstairs.",
+     "La salle de bain est en haut."
+    ],
+    [
+     "kitchen",
+     "cuisine (pièce)",
+     "We eat in the kitchen.",
+     "On mange dans la cuisine."
+    ],
+    [
+     "living room",
+     "salon",
+     "The TV is in the living room.",
+     "La télé est dans le salon.",
+     "UK aussi : lounge"
+    ],
+    [
+     "garden",
+     "jardin",
+     "There's a garden behind the house.",
+     "Il y a un jardin derrière la maison.",
+     "US : yard"
+    ],
+    [
+     "table",
+     "table",
+     "The keys are on the table.",
+     "Les clés sont sur la table."
+    ],
+    [
+     "chair",
+     "chaise",
+     "There are four chairs.",
+     "Il y a quatre chaises."
+    ],
+    [
+     "sofa",
+     "canapé",
+     "The cat is on the sofa.",
+     "Le chat est sur le canapé.",
+     "aussi : couch"
+    ],
+    [
+     "bed",
+     "lit",
+     "There's a big bed.",
+     "Il y a un grand lit."
+    ],
+    [
+     "window",
+     "fenêtre",
+     "Open the window, please.",
+     "Ouvre la fenêtre, s'il te plaît."
+    ],
+    [
+     "door",
+     "porte",
+     "The door is open.",
+     "La porte est ouverte."
+    ],
+    [
+     "floor",
+     "sol / étage",
+     "My flat is on the second floor.",
+     "Mon appart est au deuxième étage."
+    ],
+    [
+     "in",
+     "dans",
+     "The milk is in the fridge.",
+     "Le lait est dans le frigo."
+    ],
+    [
+     "on",
+     "sur",
+     "Your phone is on the desk.",
+     "Ton téléphone est sur le bureau."
+    ],
+    [
+     "under",
+     "sous",
+     "The shoes are under the bed.",
+     "Les chaussures sont sous le lit."
+    ],
+    [
+     "next to",
+     "à côté de",
+     "The bathroom is next to the kitchen.",
+     "La salle de bain est à côté de la cuisine."
+    ],
+    [
+     "between",
+     "entre",
+     "The lamp is between the sofa and the window.",
+     "La lampe est entre le canapé et la fenêtre."
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "There is / there are : « il y a »"
+    },
+    {
+     "table": [
+      [
+       "There's a sofa.",
+       "There are two chairs."
+      ],
+      [
+       "Is there a garden?",
+       "Are there any shops?"
+      ],
+      [
+       "There isn't a lift.",
+       "There aren't any windows."
+      ]
+     ],
+     "head": [
+      "Singulier (there is)",
+      "Pluriel (there are)"
+     ]
+    },
+    {
+     "rule": "**There is** + singulier ou indénombrable. **There are** + pluriel. À l'oral : {{there's}}."
+    },
+    {
+     "trap": "« Il y a » ne se traduit jamais par *it has* ni *he has*. Et pour une durée (« il y a deux jours »), c'est une autre construction ({{two days ago}}), qu'on verra au passé."
+    },
+    {
+     "h": "Les prépositions de lieu"
+    },
+    {
+     "table": [
+      [
+       "in",
+       "dans"
+      ],
+      [
+       "on",
+       "sur (en contact)"
+      ],
+      [
+       "under",
+       "sous"
+      ],
+      [
+       "next to",
+       "à côté de"
+      ],
+      [
+       "between",
+       "entre"
+      ],
+      [
+       "behind",
+       "derrière"
+      ],
+      [
+       "in front of",
+       "devant"
+      ],
+      [
+       "opposite",
+       "en face de"
+      ],
+      [
+       "above",
+       "au-dessus de"
+      ]
+     ],
+     "head": [
+      "Anglais",
+      "Français"
+     ]
+    },
+    {
+     "trap": "« Devant » = {{in front of}}, pas *in front the*. Et {{opposite}} (en face) n'a pas de « of » : {{opposite the bank}}."
+    },
+    {
+     "h": "Les étages"
+    },
+    {
+     "ukus": "Grosse différence ! En **UK**, le rez-de-chaussée est le {{ground floor}} et le premier étage est le {{first floor}} (comme en France). En **US**, le rez-de-chaussée est déjà le {{first floor}} ! Un Américain au « second floor » est donc au 1er étage français. Et appartement : {{flat}} (UK) / {{apartment}} (US)."
+    },
+    {
+     "h": "Décrire son logement"
+    },
+    {
+     "ex": [
+      [
+       "I live in a flat on the third floor.",
+       "J'habite dans un appartement au troisième étage."
+      ],
+      [
+       "There are two bedrooms and a small kitchen.",
+       "Il y a deux chambres et une petite cuisine."
+      ],
+      [
+       "There isn't a garden, but there's a balcony.",
+       "Il n'y a pas de jardin, mais il y a un balcon."
+      ]
+     ]
+    }
+   ],
+   "dialogue": {
+    "title": "Flat for rent",
+    "scene": "Une étudiante visite un appartement à louer à Manchester.",
+    "cast": {
+     "G": {
+      "name": "Mr Green",
+      "accent": "uk"
+     },
+     "P": {
+      "name": "Priya",
+      "accent": "us"
+     }
+    },
+    "lines": [
+     [
+      "G",
+      "Come in! So, this is the living room.",
+      "Entrez ! Alors, voici le salon."
+     ],
+     [
+      "P",
+      "It's nice and bright. Is there a washing machine?",
+      "C'est agréable et lumineux. Il y a un lave-linge ?"
+     ],
+     [
+      "G",
+      "Yes, there's one in the kitchen, next to the fridge.",
+      "Oui, il y en a un dans la cuisine, à côté du frigo."
+     ],
+     [
+      "P",
+      "How many bedrooms are there?",
+      "Il y a combien de chambres ?"
+     ],
+     [
+      "G",
+      "There are two. The big one is opposite the bathroom.",
+      "Il y en a deux. La grande est en face de la salle de bain."
+     ],
+     [
+      "P",
+      "Great. And are there any shops near here?",
+      "Super. Et il y a des magasins près d'ici ?"
+     ],
+     [
+      "G",
+      "Yes, there's a supermarket on the corner and a bus stop in front of the building.",
+      "Oui, il y a un supermarché au coin et un arrêt de bus devant l'immeuble."
+     ],
+     [
+      "P",
+      "Perfect. Is there a lift?",
+      "Parfait. Il y a un ascenseur ?"
+     ],
+     [
+      "G",
+      "Ah… no, there isn't. Sorry, it's the fourth floor!",
+      "Ah… non. Désolé, c'est au quatrième étage !"
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "ð",
+    "title": "Le son /ð/ de « there »",
+    "explain": "Le /ð/ se fait avec la **langue entre les dents**, en faisant vibrer la voix (comme un « z » avec la langue sortie). C'est le son de {{the}}, {{this}}, {{there}}, {{mother}}. Les francophones le remplacent souvent par « z » ou « d » : entraîne-toi devant un miroir, la pointe de la langue doit être visible.",
+    "words": [
+     "the",
+     "this",
+     "that",
+     "there",
+     "they",
+     "mother",
+     "brother",
+     "together"
+    ],
+    "pairs": [
+     [
+      "they",
+      "day"
+     ],
+     [
+      "then",
+      "den"
+     ],
+     [
+      "though",
+      "dough"
+     ]
+    ],
+    "sentences": [
+     "There's a sofa there.",
+     "This is my mother and that's my brother."
+    ],
+    "tip": "Les mots grammaticaux {{the}}, {{there}}, {{this}} sont partout : c'est le son le plus fréquent de l'anglais. Ça vaut le coup de le travailler !"
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "q": "There ___ two bedrooms.",
+     "o": [
+      "are",
+      "is",
+      "have"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "___ there a garden?",
+     "o": [
+      "Is",
+      "Are",
+      "Has"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "Il y a un chat sous la table.",
+     "o": [
+      "There's a cat under the table.",
+      "It has a cat under the table.",
+      "There's a cat on the table."
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "instr": "Un Américain habite au « second floor ». En France, c'est…",
+     "q": "the second floor (US)",
+     "o": [
+      "le 1er étage",
+      "le 2e étage",
+      "le rez-de-chaussée"
+     ],
+     "a": 0,
+     "why": "Aux États-Unis, le rez-de-chaussée est le **first floor**."
+    },
+    {
+     "t": "cloze",
+     "q": "The keys are ___ the table. (sur)",
+     "a": [
+      "on"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "The car is ___ front of the house.",
+     "a": [
+      "in"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "There aren't ___ shops near here.",
+     "a": [
+      "any"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "The lamp is ___ the bed and the window. (entre)",
+     "a": [
+      "between"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il y a une cuisine et deux chambres.",
+     "a": [
+      "There's a kitchen and two bedrooms.",
+      "There is a kitchen and two bedrooms."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il n'y a pas d'ascenseur.",
+     "a": [
+      "There isn't a lift.",
+      "There's no lift.",
+      "There isn't an elevator.",
+      "There's no elevator."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "La salle de bain est à côté de ma chambre.",
+     "a": [
+      "The bathroom is next to my bedroom."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "J'habite dans un appartement.",
+     "a": [
+      "I live in a flat.",
+      "I live in an apartment."
+     ]
+    },
+    {
+     "t": "order",
+     "a": "Is there a supermarket near here?",
+     "fr": "Il y a un supermarché près d'ici ?"
+    },
+    {
+     "t": "order",
+     "a": "The bank is opposite the station.",
+     "fr": "La banque est en face de la gare."
+    }
+   ],
+   "task": {
+    "speak": "Fais la visite guidée de ton logement à voix haute, pièce par pièce, en situant trois objets dans chaque pièce.",
+    "write": "Rédige une petite annonce pour louer ton logement (type, pièces, étage, ce qu'il y a autour).",
+    "model": "Nice flat for rent in the city centre.\nIt's on the second floor. There are two bedrooms, a living room and a small kitchen.\nThere isn't a garden, but there's a balcony.\nThere's a supermarket opposite the building.",
+    "checklist": [
+     "There is / There are",
+     "Au moins trois prépositions de lieu",
+     "Une phrase négative",
+     "Une question (Is there…?)"
+    ]
+   }
+  },
+  {
+   "id": "a1-09",
+   "goal": "Te repérer en ville : demander et indiquer le chemin, donner des instructions.",
+   "vocab": [
+    [
+     "station",
+     "gare",
+     "Where's the station?",
+     "Où est la gare ?"
+    ],
+    [
+     "bank",
+     "banque",
+     "The bank is closed.",
+     "La banque est fermée."
+    ],
+    [
+     "post office",
+     "bureau de poste",
+     "Is there a post office near here?",
+     "Il y a une poste près d'ici ?"
+    ],
+    [
+     "museum",
+     "musée",
+     "The museum is free.",
+     "Le musée est gratuit."
+    ],
+    [
+     "pharmacy",
+     "pharmacie",
+     "I need a pharmacy.",
+     "J'ai besoin d'une pharmacie.",
+     "UK aussi : chemist's ; US : drugstore"
+    ],
+    [
+     "bus stop",
+     "arrêt de bus",
+     "The bus stop is over there.",
+     "L'arrêt de bus est là-bas."
+    ],
+    [
+     "street",
+     "rue",
+     "Go down this street.",
+     "Descends cette rue."
+    ],
+    [
+     "corner",
+     "coin",
+     "It's on the corner.",
+     "C'est au coin."
+    ],
+    [
+     "traffic lights",
+     "feux de circulation",
+     "Turn left at the traffic lights.",
+     "Tourne à gauche aux feux."
+    ],
+    [
+     "roundabout",
+     "rond-point",
+     "Go round the roundabout.",
+     "Fais le tour du rond-point.",
+     "US : traffic circle"
+    ],
+    [
+     "bridge",
+     "pont",
+     "Cross the bridge.",
+     "Traverse le pont."
+    ],
+    [
+     "turn left",
+     "tourner à gauche",
+     "Turn left here.",
+     "Tourne à gauche ici."
+    ],
+    [
+     "turn right",
+     "tourner à droite",
+     "Turn right after the bank.",
+     "Tourne à droite après la banque."
+    ],
+    [
+     "go straight on",
+     "aller tout droit",
+     "Go straight on for 200 metres.",
+     "Va tout droit sur 200 mètres.",
+     "US : go straight ahead"
+    ],
+    [
+     "cross",
+     "traverser",
+     "Cross the road.",
+     "Traverse la route."
+    ],
+    [
+     "take",
+     "prendre",
+     "Take the second street on the left.",
+     "Prends la deuxième rue à gauche."
+    ],
+    [
+     "far",
+     "loin",
+     "Is it far?",
+     "C'est loin ?"
+    ],
+    [
+     "near",
+     "près de",
+     "It's near the park.",
+     "C'est près du parc."
+    ],
+    [
+     "walk",
+     "marcher / marche",
+     "It's a five-minute walk.",
+     "C'est à cinq minutes à pied."
+    ],
+    [
+     "get lost",
+     "se perdre",
+     "I always get lost here.",
+     "Je me perds toujours ici."
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "L'impératif"
+    },
+    {
+     "p": "Pour donner un ordre ou une instruction, on utilise la **base du verbe**, sans sujet : {{Turn left.}} {{Go straight on.}} {{Cross the road.}} Négatif : {{Don't}} + verbe : {{Don't cross here.}}"
+    },
+    {
+     "tip": "L'impératif n'est pas impoli pour indiquer un chemin ou une recette. Pour demander un service, ajoute {{please}} ou utilise {{Could you…?}}."
+    },
+    {
+     "h": "Demander son chemin"
+    },
+    {
+     "ex": [
+      [
+       "Excuse me, where's the station?",
+       "Excusez-moi, où est la gare ?"
+      ],
+      [
+       "Excuse me, how do I get to the museum?",
+       "Excusez-moi, comment je vais au musée ?"
+      ],
+      [
+       "Is there a bank near here?",
+       "Il y a une banque près d'ici ?"
+      ],
+      [
+       "Is it far?",
+       "C'est loin ?"
+      ]
+     ]
+    },
+    {
+     "trap": "Pour aborder quelqu'un : {{Excuse me}} (et non *Sorry*, qui sert à s'excuser après coup, ni *Pardon*, qui veut dire « pardon ? » quand on n'a pas compris)."
+    },
+    {
+     "h": "Indiquer le chemin"
+    },
+    {
+     "table": [
+      [
+       "Go straight on.",
+       "Va tout droit."
+      ],
+      [
+       "Turn left / right.",
+       "Tourne à gauche / droite."
+      ],
+      [
+       "Take the first left.",
+       "Prends la première à gauche."
+      ],
+      [
+       "Go past the church.",
+       "Passe devant l'église."
+      ],
+      [
+       "It's on your left.",
+       "C'est sur ta gauche."
+      ],
+      [
+       "It's at the end of the street.",
+       "C'est au bout de la rue."
+      ]
+     ],
+     "head": [
+      "Anglais",
+      "Français"
+     ]
+    },
+    {
+     "h": "La distance"
+    },
+    {
+     "p": "{{It's a five-minute walk.}} (à 5 minutes à pied) — note : **minute** sans -s quand c'est un adjectif. Ou : {{It's about 300 metres.}}"
+    },
+    {
+     "ukus": "Les Américains donnent souvent les distances en {{blocks}} (pâtés de maisons) : {{It's two blocks from here.}} Ils disent {{go straight ahead}} plutôt que {{go straight on}}, et {{metres}} s'écrit {{meters}}."
+    }
+   ],
+   "dialogue": {
+    "title": "Lost in London",
+    "scene": "Un touriste américain perdu demande son chemin à une passante près de la Tamise.",
+    "cast": {
+     "T": {
+      "name": "Tyler",
+      "accent": "us"
+     },
+     "W": {
+      "name": "Woman",
+      "accent": "uk"
+     }
+    },
+    "lines": [
+     [
+      "T",
+      "Excuse me, how do I get to the British Museum?",
+      "Excusez-moi, comment je vais au British Museum ?"
+     ],
+     [
+      "W",
+      "Oh, it's quite far. It's about a twenty-minute walk.",
+      "Oh, c'est assez loin. C'est à environ vingt minutes à pied."
+     ],
+     [
+      "T",
+      "That's OK, I like walking.",
+      "Ce n'est pas grave, j'aime marcher."
+     ],
+     [
+      "W",
+      "Right. Go straight on, then cross the bridge.",
+      "Bon. Allez tout droit, puis traversez le pont."
+     ],
+     [
+      "T",
+      "Cross the bridge… OK.",
+      "Traverser le pont… D'accord."
+     ],
+     [
+      "W",
+      "After the bridge, take the second street on the left. Go past a big church, and the museum is on your right.",
+      "Après le pont, prenez la deuxième rue à gauche. Passez devant une grande église, et le musée est sur votre droite."
+     ],
+     [
+      "T",
+      "Second left, past the church, on the right. Thank you so much!",
+      "Deuxième à gauche, après l'église, sur la droite. Merci beaucoup !"
+     ],
+     [
+      "W",
+      "No problem. Don't get lost!",
+      "De rien. Ne vous perdez pas !"
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "w",
+    "title": "Le son /w/ de « where »",
+    "explain": "Le /w/ ressemble au « ou » de « oui », mais plus rapide, lèvres bien arrondies en avant. Dans {{where}}, {{what}}, {{when}}, {{which}}, le h ne se prononce pas : « wèr », « wot ». Attention aussi à {{one}} et {{once}}, qui commencent par un /w/ !",
+    "words": [
+     "where",
+     "what",
+     "when",
+     "which",
+     "walk",
+     "one",
+     "once",
+     "way"
+    ],
+    "pairs": [
+     [
+      "where",
+      "wear"
+     ],
+     [
+      "which",
+      "witch"
+     ],
+     [
+      "west",
+      "vest"
+     ]
+    ],
+    "sentences": [
+     "Where's the way out?",
+     "When do we walk to the station?"
+    ],
+    "tip": "{{where}} et {{wear}} se prononcent exactement pareil ! Comme {{which}} et {{witch}}. Le contexte fait tout."
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "instr": "Pour aborder quelqu'un dans la rue :",
+     "q": "___, where's the station?",
+     "o": [
+      "Excuse me",
+      "Sorry",
+      "Pardon"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "Va tout droit.",
+     "o": [
+      "Go straight on.",
+      "Go right.",
+      "Go straight in."
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "C'est à dix minutes à pied.",
+     "o": [
+      "It's a ten-minute walk.",
+      "It's a ten-minutes walk.",
+      "It's ten minutes of walk."
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "Ne traverse pas ici !",
+     "o": [
+      "Don't cross here!",
+      "No cross here!",
+      "Not cross here!"
+     ],
+     "a": 0
+    },
+    {
+     "t": "cloze",
+     "q": "Turn ___ at the traffic lights. (à gauche)",
+     "a": [
+      "left"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "Take the second street ___ the right.",
+     "a": [
+      "on"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "How do I get ___ the station?",
+     "a": [
+      "to"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "The museum is at the ___ of the street. (au bout)",
+     "a": [
+      "end"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Excusez-moi, où est la poste ?",
+     "a": [
+      "Excuse me, where's the post office?",
+      "Excuse me, where is the post office?"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "C'est loin ?",
+     "a": [
+      "Is it far?"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Tourne à droite après la banque.",
+     "a": [
+      "Turn right after the bank."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "C'est sur ta gauche.",
+     "a": [
+      "It's on your left.",
+      "It is on your left."
+     ]
+    },
+    {
+     "t": "order",
+     "a": "Is there a pharmacy near here?",
+     "fr": "Y a-t-il une pharmacie près d'ici ?"
+    },
+    {
+     "t": "order",
+     "a": "Go past the church and turn left.",
+     "fr": "Passe devant l'église et tourne à gauche."
+    }
+   ],
+   "task": {
+    "speak": "Explique à voix haute le chemin de chez toi jusqu'à la boulangerie ou la gare la plus proche.",
+    "write": "Écris à un ami anglophone comment venir de la gare jusqu'à chez toi (6 instructions minimum).",
+    "model": "When you leave the station, turn right.\nGo straight on for about 200 metres.\nTurn left at the traffic lights.\nGo past the bakery and take the second street on the right.\nMy building is opposite the park. It's a ten-minute walk.",
+    "checklist": [
+     "Verbes à l'impératif",
+     "left / right / straight on",
+     "Au moins un repère (past, opposite, next to)",
+     "La distance"
+    ]
+   }
+  },
+  {
+   "id": "a1-10",
+   "goal": "Dire ce que tu sais faire ou non, demander et accorder une permission avec can.",
+   "vocab": [
+    [
+     "swim",
+     "nager",
+     "I can swim.",
+     "Je sais nager."
+    ],
+    [
+     "drive",
+     "conduire",
+     "Can you drive?",
+     "Tu sais conduire ?"
+    ],
+    [
+     "ride a bike",
+     "faire du vélo",
+     "My son can ride a bike.",
+     "Mon fils sait faire du vélo."
+    ],
+    [
+     "cook",
+     "cuisiner",
+     "He can cook very well.",
+     "Il cuisine très bien."
+    ],
+    [
+     "sing",
+     "chanter",
+     "I can't sing!",
+     "Je ne sais pas chanter !"
+    ],
+    [
+     "speak",
+     "parler (une langue)",
+     "She can speak three languages.",
+     "Elle parle trois langues."
+    ],
+    [
+     "run",
+     "courir",
+     "I can run ten kilometres.",
+     "Je peux courir dix kilomètres."
+    ],
+    [
+     "ski",
+     "skier",
+     "Can you ski?",
+     "Tu sais skier ?"
+    ],
+    [
+     "play chess",
+     "jouer aux échecs",
+     "My grandfather can play chess.",
+     "Mon grand-père sait jouer aux échecs."
+    ],
+    [
+     "draw",
+     "dessiner",
+     "I can't draw at all.",
+     "Je ne sais pas du tout dessiner."
+    ],
+    [
+     "climb",
+     "grimper, escalader",
+     "Cats can climb trees.",
+     "Les chats savent grimper aux arbres.",
+     "le b est muet"
+    ],
+    [
+     "fix",
+     "réparer",
+     "Can you fix my bike?",
+     "Tu peux réparer mon vélo ?"
+    ],
+    [
+     "help",
+     "aider",
+     "Can I help you?",
+     "Je peux vous aider ?"
+    ],
+    [
+     "well",
+     "bien (adverbe)",
+     "She sings well.",
+     "Elle chante bien."
+    ],
+    [
+     "a bit",
+     "un peu",
+     "I can speak a bit of Spanish.",
+     "Je parle un peu espagnol."
+    ],
+    [
+     "skill",
+     "compétence",
+     "Cooking is a useful skill.",
+     "Cuisiner est une compétence utile."
+    ],
+    [
+     "learn",
+     "apprendre",
+     "I want to learn to swim.",
+     "Je veux apprendre à nager."
+    ],
+    [
+     "try",
+     "essayer",
+     "Try again!",
+     "Réessaie !"
+    ],
+    [
+     "easy",
+     "facile",
+     "It's easy!",
+     "C'est facile !"
+    ],
+    [
+     "difficult",
+     "difficile",
+     "Skiing is difficult.",
+     "Le ski, c'est difficile."
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "Can : savoir, pouvoir"
+    },
+    {
+     "p": "{{can}} exprime la **capacité** (savoir faire), la **possibilité** et la **permission**. Il est invariable : même forme pour tous, **sans -s**, et suivi du verbe de base **sans to**."
+    },
+    {
+     "table": [
+      [
+       "I can swim.",
+       "I can't swim.",
+       "Can you swim?"
+      ],
+      [
+       "She can drive.",
+       "She can't drive.",
+       "Can she drive?"
+      ]
+     ],
+     "head": [
+      "Affirmatif",
+      "Négatif",
+      "Question"
+     ]
+    },
+    {
+     "trap": "Trois erreurs typiques : *she cans*, *I can to swim*, *Do you can…?*. Can n'a jamais de -s, jamais de to après, et forme ses questions seul : {{Can you…?}}"
+    },
+    {
+     "h": "Savoir faire : can, pas know"
+    },
+    {
+     "p": "« Je sais nager » = {{I can swim}}. On n'utilise pas *I know swim*. {{know}} s'emploie pour connaître une information : {{I know the answer.}}"
+    },
+    {
+     "h": "Réponses courtes"
+    },
+    {
+     "ex": [
+      [
+       "Can you cook? – Yes, I can.",
+       "Tu sais cuisiner ? – Oui."
+      ],
+      [
+       "Can he ski? – No, he can't.",
+       "Il sait skier ? – Non."
+      ]
+     ]
+    },
+    {
+     "h": "Demander une permission ou un service"
+    },
+    {
+     "ex": [
+      [
+       "Can I open the window?",
+       "Je peux ouvrir la fenêtre ?"
+      ],
+      [
+       "Can you help me, please?",
+       "Tu peux m'aider, s'il te plaît ?"
+      ],
+      [
+       "Could you repeat that, please?",
+       "Pourriez-vous répéter, s'il vous plaît ?"
+      ]
+     ]
+    },
+    {
+     "tip": "{{Could}} est plus poli que {{can}} pour demander un service. Utilise-le avec des inconnus et au travail."
+    },
+    {
+     "h": "Nuancer"
+    },
+    {
+     "p": "{{I can swim very well.}} (très bien) / {{I can swim quite well.}} (assez bien) / {{I can't swim very well.}} (pas très bien) / {{I can't swim at all.}} (pas du tout)."
+    }
+   ],
+   "dialogue": {
+    "title": "The summer camp job",
+    "scene": "Entretien d'embauche pour être animateur dans une colonie de vacances américaine.",
+    "cast": {
+     "H": {
+      "name": "Holly",
+      "accent": "us"
+     },
+     "T": {
+      "name": "Theo",
+      "accent": "uk"
+     }
+    },
+    "lines": [
+     [
+      "H",
+      "So, Theo, tell me about your skills. Can you swim?",
+      "Alors, Theo, parle-moi de tes compétences. Tu sais nager ?"
+     ],
+     [
+      "T",
+      "Yes, I can. I swim very well.",
+      "Oui. Je nage très bien."
+     ],
+     [
+      "H",
+      "Great. Can you play any musical instruments?",
+      "Super. Tu joues d'un instrument ?"
+     ],
+     [
+      "T",
+      "I can play the guitar a bit, but I can't sing at all!",
+      "Je joue un peu de guitare, mais je ne sais pas du tout chanter !"
+     ],
+     [
+      "H",
+      "That's OK. Can you speak any other languages?",
+      "Pas grave. Tu parles d'autres langues ?"
+     ],
+     [
+      "T",
+      "Yes, I can speak French and a bit of Spanish.",
+      "Oui, je parle français et un peu espagnol."
+     ],
+     [
+      "H",
+      "Perfect, we have kids from Quebec. Last question: can you drive?",
+      "Parfait, on a des enfants du Québec. Dernière question : tu sais conduire ?"
+     ],
+     [
+      "T",
+      "No, I can't. Sorry. But I can ride a bike!",
+      "Non, désolé. Mais je sais faire du vélo !"
+     ],
+     [
+      "H",
+      "Ha! That's fine. Can you start in June?",
+      "Ha ! Ça ira. Tu peux commencer en juin ?"
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "can-cant",
+    "title": "can /kən/ ou can't /kɑːnt/ ?",
+    "explain": "Le piège : on n'entend presque jamais le t de {{can't}}. La différence est dans la **voyelle** et l'**accent**. À l'affirmative, {{can}} est faible et rapide : I c'n SWIM /kən/. À la négative, {{can't}} est accentué et long : I CAN'T swim. En britannique /kɑːnt/ (« kânt »), en américain /kænt/ (« kènt »).",
+    "words": [
+     "can",
+     "can't",
+     "could",
+     "couldn't"
+    ],
+    "pairs": [
+     [
+      "can",
+      "can't"
+     ],
+     [
+      "I can go",
+      "I can't go"
+     ]
+    ],
+    "sentences": [
+     "I can swim, but I can't dive.",
+     "Can you come? – Yes, I can."
+    ],
+    "tip": "En réponse courte, {{Yes, I can}} se prononce avec la voyelle pleine /kæn/ car c'est le dernier mot, accentué."
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "q": "She ___ speak Italian.",
+     "o": [
+      "can",
+      "cans",
+      "can to"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "___ you ride a bike?",
+     "o": [
+      "Can",
+      "Do",
+      "Are"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "Je sais nager.",
+     "o": [
+      "I can swim.",
+      "I know swim.",
+      "I know to swim."
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "instr": "La formule la plus polie :",
+     "q": "À un inconnu :",
+     "o": [
+      "Could you help me, please?",
+      "Help me.",
+      "You can help me?"
+     ],
+     "a": 0
+    },
+    {
+     "t": "cloze",
+     "q": "I ___ drive. I haven't got a licence. (négation)",
+     "a": [
+      "can't",
+      "cannot"
+     ]
+    },
+    {
+     "t": "cloze",
+     "instr": "Réponse courte.",
+     "q": "Can he cook? – Yes, he ___.",
+     "a": [
+      "can"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "I can't sing ___ all.",
+     "a": [
+      "at"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Tu sais conduire ?",
+     "a": [
+      "Can you drive?"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Mon fils ne sait pas nager.",
+     "a": [
+      "My son can't swim.",
+      "My son cannot swim."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je peux ouvrir la fenêtre ?",
+     "a": [
+      "Can I open the window?",
+      "Could I open the window?"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Elle parle un peu allemand.",
+     "a": [
+      "She can speak a bit of German.",
+      "She speaks a bit of German.",
+      "She speaks a little German.",
+      "She can speak a little German."
+     ]
+    },
+    {
+     "t": "order",
+     "a": "Could you repeat that, please?",
+     "fr": "Pourriez-vous répéter, s'il vous plaît ?"
+    },
+    {
+     "t": "order",
+     "a": "My grandmother can't use a computer.",
+     "fr": "Ma grand-mère ne sait pas utiliser un ordinateur."
+    }
+   ],
+   "task": {
+    "speak": "Prépare-toi à un entretien : dis cinq choses que tu sais faire (avec well, quite well, a bit) et trois que tu ne sais pas faire.",
+    "write": "Écris ton « profil de compétences » pour un site de bénévolat : langues, sports, talents, ce que tu veux apprendre.",
+    "model": "I can speak French and English quite well.\nI can cook and I can drive.\nI can't play an instrument, but I want to learn the piano.\nI can swim very well, but I can't ski at all.",
+    "checklist": [
+     "can + verbe sans to",
+     "can't à la négative",
+     "well / quite well / at all",
+     "Une question avec Can you…?"
+    ]
+   }
+  },
+  {
+   "id": "a1-11",
+   "goal": "Décrire ce qui se passe en ce moment (présent continu), parler de vêtements et de météo.",
+   "vocab": [
+    [
+     "wear",
+     "porter (vêtement)",
+     "She's wearing a red dress.",
+     "Elle porte une robe rouge."
+    ],
+    [
+     "shirt",
+     "chemise",
+     "He's wearing a white shirt.",
+     "Il porte une chemise blanche."
+    ],
+    [
+     "T-shirt",
+     "tee-shirt",
+     "I'm wearing an old T-shirt.",
+     "Je porte un vieux tee-shirt."
+    ],
+    [
+     "jumper",
+     "pull",
+     "Take a jumper, it's cold.",
+     "Prends un pull, il fait froid.",
+     "US : sweater"
+    ],
+    [
+     "jacket",
+     "veste",
+     "Where's my jacket?",
+     "Où est ma veste ?"
+    ],
+    [
+     "coat",
+     "manteau",
+     "Put your coat on.",
+     "Mets ton manteau."
+    ],
+    [
+     "trousers",
+     "pantalon",
+     "These trousers are too long.",
+     "Ce pantalon est trop long.",
+     "US : pants ; toujours pluriel"
+    ],
+    [
+     "jeans",
+     "jean",
+     "I'm wearing jeans.",
+     "Je porte un jean.",
+     "toujours pluriel"
+    ],
+    [
+     "shoes",
+     "chaussures",
+     "Nice shoes!",
+     "Jolies chaussures !"
+    ],
+    [
+     "dress",
+     "robe",
+     "What a beautiful dress!",
+     "Quelle belle robe !"
+    ],
+    [
+     "weather",
+     "temps (météo)",
+     "What's the weather like?",
+     "Quel temps fait-il ?"
+    ],
+    [
+     "sunny",
+     "ensoleillé",
+     "It's sunny today.",
+     "Il fait beau aujourd'hui."
+    ],
+    [
+     "raining",
+     "en train de pleuvoir",
+     "It's raining.",
+     "Il pleut."
+    ],
+    [
+     "cloudy",
+     "nuageux",
+     "It's cloudy.",
+     "C'est nuageux."
+    ],
+    [
+     "windy",
+     "venteux",
+     "It's very windy.",
+     "Il y a beaucoup de vent."
+    ],
+    [
+     "cold",
+     "froid",
+     "It's cold outside.",
+     "Il fait froid dehors."
+    ],
+    [
+     "hot",
+     "chaud",
+     "It's hot in here.",
+     "Il fait chaud ici."
+    ],
+    [
+     "snowing",
+     "en train de neiger",
+     "Look, it's snowing!",
+     "Regarde, il neige !"
+    ],
+    [
+     "right now",
+     "en ce moment même",
+     "I'm busy right now.",
+     "Je suis occupé, là."
+    ],
+    [
+     "at the moment",
+     "en ce moment",
+     "She's working at home at the moment.",
+     "Elle travaille chez elle en ce moment."
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "Le présent continu : en ce moment"
+    },
+    {
+     "p": "Pour une action **en cours**, maintenant ou en ce moment, on utilise **be + verbe-ing**. C'est l'équivalent de « être en train de »."
+    },
+    {
+     "table": [
+      [
+       "I'm working.",
+       "I'm not working.",
+       "Am I working?"
+      ],
+      [
+       "She's reading.",
+       "She isn't reading.",
+       "Is she reading?"
+      ],
+      [
+       "They're eating.",
+       "They aren't eating.",
+       "Are they eating?"
+      ]
+     ],
+     "head": [
+      "Affirmatif",
+      "Négatif",
+      "Question"
+     ]
+    },
+    {
+     "h": "L'orthographe du -ing"
+    },
+    {
+     "table": [
+      [
+       "la plupart",
+       "+ ing",
+       "read → reading"
+      ],
+      [
+       "-e final",
+       "on enlève le e",
+       "make → making, write → writing"
+      ],
+      [
+       "consonne-voyelle-consonne (accentuée)",
+       "on double",
+       "run → running, swim → swimming, sit → sitting"
+      ],
+      [
+       "-ie",
+       "→ ying",
+       "lie → lying"
+      ]
+     ],
+     "head": [
+      "Verbe",
+      "Règle",
+      "Exemple"
+     ]
+    },
+    {
+     "h": "Présent simple ou présent continu ?"
+    },
+    {
+     "table": [
+      [
+       "I work in a bank.",
+       "I'm working from home today."
+      ],
+      [
+       "She usually wears jeans.",
+       "She's wearing a dress tonight."
+      ],
+      [
+       "It rains a lot in Brest.",
+       "It's raining now."
+      ]
+     ],
+     "head": [
+      "Simple : habitude, vérité",
+      "Continu : en ce moment"
+     ]
+    },
+    {
+     "trap": "Le français dit « je travaille » dans les deux cas. En anglais, demande-toi : habitude → {{I work}} ; maintenant → {{I'm working}}. Les mots {{now}}, {{right now}}, {{at the moment}}, {{today}}, {{Look!}} annoncent le continu."
+    },
+    {
+     "trap": "Certains verbes d'état ne se mettent presque jamais au continu : {{like}}, {{love}}, {{want}}, {{know}}, {{understand}}, {{need}}. On dit {{I understand}}, pas *I'm understanding*."
+    },
+    {
+     "h": "La météo"
+    },
+    {
+     "ex": [
+      [
+       "What's the weather like?",
+       "Quel temps fait-il ?"
+      ],
+      [
+       "It's sunny / cloudy / windy.",
+       "Il fait beau / nuageux / il y a du vent."
+      ],
+      [
+       "It's raining / snowing.",
+       "Il pleut / neige."
+      ]
+     ]
+    },
+    {
+     "ukus": "Vêtements : {{jumper}} (UK) / {{sweater}} (US) ; {{trousers}} (UK) / {{pants}} (US). Attention : en anglais britannique, {{pants}} veut dire **slip / caleçon** ! Et les températures américaines sont en Fahrenheit : 70°F ≈ 21°C."
+    }
+   ],
+   "dialogue": {
+    "title": "On the phone",
+    "scene": "Un appel vidéo entre deux sœurs, l'une à Édimbourg, l'autre en Californie.",
+    "cast": {
+     "F": {
+      "name": "Fiona",
+      "accent": "uk"
+     },
+     "G": {
+      "name": "Grace",
+      "accent": "us"
+     }
+    },
+    "lines": [
+     [
+      "G",
+      "Hey sis! What are you doing?",
+      "Salut sœurette ! Qu'est-ce que tu fais ?"
+     ],
+     [
+      "F",
+      "I'm sitting in a café. I'm waiting for Ollie. And you?",
+      "Je suis assise dans un café. J'attends Ollie. Et toi ?"
+     ],
+     [
+      "G",
+      "I'm having breakfast on the balcony. It's so sunny here!",
+      "Je prends mon petit-déj sur le balcon. Il fait tellement beau ici !"
+     ],
+     [
+      "F",
+      "Lucky you. It's raining again here, and it's really windy.",
+      "Veinarde. Ici il pleut encore, et il y a beaucoup de vent."
+     ],
+     [
+      "G",
+      "Are you wearing that big green coat?",
+      "Tu portes ce grand manteau vert ?"
+     ],
+     [
+      "F",
+      "Of course! And two jumpers. What are you wearing?",
+      "Évidemment ! Et deux pulls. Et toi, tu portes quoi ?"
+     ],
+     [
+      "G",
+      "Shorts and a T-shirt. Sorry!",
+      "Un short et un tee-shirt. Désolée !"
+     ],
+     [
+      "F",
+      "I hate you. Oh, Ollie's coming. Talk later!",
+      "Je te déteste. Oh, Ollie arrive. On se parle plus tard !"
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "ŋ",
+    "title": "Le son /ŋ/ de -ing",
+    "explain": "La terminaison -ing se prononce /ɪŋ/ : un i court, puis un son nasal fait **au fond de la gorge**, comme dans « parking » à la française, mais sans prononcer de « g » final. La langue touche le palais arrière et l'air sort par le nez. Ne dis pas « inne » ni « ingue ».",
+    "words": [
+     "sing",
+     "thing",
+     "long",
+     "wearing",
+     "raining",
+     "morning",
+     "evening",
+     "young"
+    ],
+    "pairs": [
+     [
+      "sin",
+      "sing"
+     ],
+     [
+      "thin",
+      "thing"
+     ],
+     [
+      "ran",
+      "rang"
+     ]
+    ],
+    "sentences": [
+     "It's raining this morning.",
+     "She's singing a long song."
+    ],
+    "tip": "À l'oral détendu, on entend souvent « -in' » : {{goin'}}, {{nothin'}}. C'est normal en conversation, mais garde le vrai /ŋ/ pour bien parler."
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "q": "Look! It ___.",
+     "o": [
+      "'s snowing",
+      "snows",
+      "snowing"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "She usually ___ to work by bus.",
+     "o": [
+      "goes",
+      "is going",
+      "go"
+     ],
+     "a": 0,
+     "why": "**usually** = habitude → présent simple."
+    },
+    {
+     "t": "mcq",
+     "q": "What ___ you doing?",
+     "o": [
+      "are",
+      "do",
+      "is"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "Je comprends.",
+     "o": [
+      "I understand.",
+      "I'm understanding.",
+      "I am understand."
+     ],
+     "a": 0,
+     "why": "**understand** est un verbe d'état."
+    },
+    {
+     "t": "cloze",
+     "instr": "Écris la forme -ing.",
+     "q": "He's ___ in the sea. (swim)",
+     "a": [
+      "swimming"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "I'm ___ an email. (write)",
+     "a": [
+      "writing"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "They ___ watching TV right now. (négation)",
+     "a": [
+      "aren't",
+      "are not"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "What's the weather ___?",
+     "a": [
+      "like"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il pleut.",
+     "a": [
+      "It's raining.",
+      "It is raining."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Elle porte une veste bleue.",
+     "a": [
+      "She's wearing a blue jacket.",
+      "She is wearing a blue jacket."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je travaille chez moi aujourd'hui.",
+     "a": [
+      "I'm working from home today.",
+      "I'm working at home today."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Qu'est-ce que tu fais ?",
+     "a": [
+      "What are you doing?"
+     ]
+    },
+    {
+     "t": "order",
+     "a": "My parents are travelling in Italy at the moment.",
+     "fr": "Mes parents voyagent en Italie en ce moment."
+    },
+    {
+     "t": "order",
+     "a": "Why are you wearing a coat?",
+     "fr": "Pourquoi tu portes un manteau ?"
+    }
+   ],
+   "task": {
+    "speak": "Regarde autour de toi ou par la fenêtre et décris tout ce qui se passe en ce moment : les gens, la météo, les vêtements.",
+    "write": "Écris un message à un ami : où tu es, ce que tu fais, ce que tu portes, le temps qu'il fait. Ajoute une habitude au présent simple.",
+    "model": "Hi Sam! I'm sitting on the train. I'm going to Bordeaux for work.\nIt's raining and it's cold. I'm wearing my big coat.\nI usually drive, but my car is at the garage!\nWhat are you doing?",
+    "checklist": [
+     "be + -ing",
+     "Orthographe du -ing",
+     "Au moins une phrase au présent simple",
+     "La météo"
+    ]
+   }
+  },
+  {
+   "id": "a1-12",
+   "goal": "Remplacer les noms par des pronoms et dire à qui appartient un objet.",
+   "vocab": [
+    [
+     "me",
+     "me, moi",
+     "Call me!",
+     "Appelle-moi !"
+    ],
+    [
+     "him",
+     "le, lui (homme)",
+     "I know him.",
+     "Je le connais."
+    ],
+    [
+     "her",
+     "la, lui (femme)",
+     "Ask her.",
+     "Demande-lui."
+    ],
+    [
+     "us",
+     "nous",
+     "Come with us!",
+     "Viens avec nous !"
+    ],
+    [
+     "them",
+     "les, leur, eux",
+     "I love them.",
+     "Je les adore."
+    ],
+    [
+     "mine",
+     "le mien, à moi",
+     "This bag is mine.",
+     "Ce sac est à moi."
+    ],
+    [
+     "yours",
+     "le tien, à toi",
+     "Is this yours?",
+     "C'est à toi ?"
+    ],
+    [
+     "his",
+     "le sien, à lui",
+     "The car is his.",
+     "La voiture est à lui."
+    ],
+    [
+     "hers",
+     "le sien, à elle",
+     "The phone is hers.",
+     "Le téléphone est à elle."
+    ],
+    [
+     "ours",
+     "le nôtre",
+     "This house is ours.",
+     "Cette maison est à nous."
+    ],
+    [
+     "theirs",
+     "le leur",
+     "The dog is theirs.",
+     "Le chien est à eux."
+    ],
+    [
+     "whose",
+     "à qui",
+     "Whose keys are these?",
+     "À qui sont ces clés ?"
+    ],
+    [
+     "bag",
+     "sac",
+     "My bag is heavy.",
+     "Mon sac est lourd."
+    ],
+    [
+     "keys",
+     "clés",
+     "Where are my keys?",
+     "Où sont mes clés ?"
+    ],
+    [
+     "wallet",
+     "portefeuille",
+     "I can't find my wallet.",
+     "Je ne trouve pas mon portefeuille.",
+     "US aussi : billfold ; porte-monnaie : purse (UK)"
+    ],
+    [
+     "glasses",
+     "lunettes",
+     "Your glasses are on the table.",
+     "Tes lunettes sont sur la table.",
+     "toujours pluriel"
+    ],
+    [
+     "umbrella",
+     "parapluie",
+     "Take an umbrella.",
+     "Prends un parapluie."
+    ],
+    [
+     "laptop",
+     "ordinateur portable",
+     "Is that your laptop?",
+     "C'est ton ordinateur ?"
+    ],
+    [
+     "charger",
+     "chargeur",
+     "Can I borrow your charger?",
+     "Je peux emprunter ton chargeur ?"
+    ],
+    [
+     "lost property",
+     "objets trouvés",
+     "Ask at lost property.",
+     "Demande aux objets trouvés.",
+     "US : lost and found"
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "Les pronoms compléments"
+    },
+    {
+     "table": [
+      [
+       "I",
+       "me",
+       "my",
+       "mine"
+      ],
+      [
+       "you",
+       "you",
+       "your",
+       "yours"
+      ],
+      [
+       "he",
+       "him",
+       "his",
+       "his"
+      ],
+      [
+       "she",
+       "her",
+       "her",
+       "hers"
+      ],
+      [
+       "it",
+       "it",
+       "its",
+       "—"
+      ],
+      [
+       "we",
+       "us",
+       "our",
+       "ours"
+      ],
+      [
+       "they",
+       "them",
+       "their",
+       "theirs"
+      ]
+     ],
+     "head": [
+      "Sujet",
+      "Complément",
+      "Possessif + nom",
+      "Pronom possessif"
+     ]
+    },
+    {
+     "p": "Le pronom complément se place **après** le verbe ou une préposition, contrairement au français : « je **le** vois » = {{I see him}} ; « avec **elle** » = {{with her}}."
+    },
+    {
+     "trap": "Après une préposition, toujours le complément : {{for me}}, {{with them}}, {{between us}}. Pas *for I* ni *with they*."
+    },
+    {
+     "h": "Mine, yours, his… : le pronom possessif"
+    },
+    {
+     "p": "Il **remplace** « possessif + nom » : {{It's my bag}} → {{It's mine}}. Pas de « the » devant : « c'est le mien » = {{it's mine}}."
+    },
+    {
+     "trap": "*It's the mine* et *a friend of me* sont faux. On dit {{It's mine}} et {{a friend of mine}} (un de mes amis)."
+    },
+    {
+     "h": "Whose ? : à qui ?"
+    },
+    {
+     "ex": [
+      [
+       "Whose phone is this? – It's Tom's.",
+       "À qui est ce téléphone ? – À Tom."
+      ],
+      [
+       "Whose shoes are these? – They're mine.",
+       "À qui sont ces chaussures ? – À moi."
+      ]
+     ]
+    },
+    {
+     "trap": "{{whose}} (à qui) et {{who's}} (= who is, qui est) se prononcent pareil. Seul le contexte les distingue à l'oral."
+    },
+    {
+     "tip": "Retiens la logique : la plupart des pronoms possessifs = possessif + s ({{yours}}, {{hers}}, {{ours}}, {{theirs}}). Exceptions : {{mine}} et {{his}}."
+    }
+   ],
+   "dialogue": {
+    "title": "Whose is this?",
+    "scene": "Fin de soirée chez des amis : tout le monde cherche ses affaires.",
+    "cast": {
+     "N": {
+      "name": "Nick",
+      "accent": "uk"
+     },
+     "A": {
+      "name": "Amber",
+      "accent": "us"
+     }
+    },
+    "lines": [
+     [
+      "N",
+      "OK, everyone's leaving. Whose umbrella is this?",
+      "Bon, tout le monde part. À qui est ce parapluie ?"
+     ],
+     [
+      "A",
+      "It's not mine. I think it's Jack's.",
+      "Ce n'est pas le mien. Je crois que c'est celui de Jack."
+     ],
+     [
+      "N",
+      "Jack! Is this yours? … He can't hear me.",
+      "Jack ! C'est à toi ? … Il ne m'entend pas."
+     ],
+     [
+      "A",
+      "Give it to me, I can give it to him tomorrow.",
+      "Donne-le-moi, je peux le lui donner demain."
+     ],
+     [
+      "N",
+      "Thanks. And these glasses? Are they yours?",
+      "Merci. Et ces lunettes ? Elles sont à toi ?"
+     ],
+     [
+      "A",
+      "No, they're Maya's. Hers are black.",
+      "Non, c'est celles de Maya. Les siennes sont noires."
+     ],
+     [
+      "N",
+      "And whose is this charger?",
+      "Et à qui est ce chargeur ?"
+     ],
+     [
+      "A",
+      "Oh! That's mine! I need it. Thank you!",
+      "Oh ! C'est le mien ! J'en ai besoin. Merci !"
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "weak-pronouns",
+    "title": "Les formes faibles : him, her, them",
+    "explain": "En phrase, les pronoms compléments sont très réduits. {{him}} perd son h : « tell 'im ». {{her}} devient /ə/ : « ask 'er ». {{them}} devient /ðəm/ ou même « 'em » : « call 'em ». Pour comprendre les natifs, il faut reconnaître ces formes réduites.",
+    "words": [
+     "him",
+     "her",
+     "them",
+     "us",
+     "me"
+    ],
+    "pairs": [
+     [
+      "tell him",
+      "tell 'im"
+     ],
+     [
+      "call them",
+      "call 'em"
+     ]
+    ],
+    "sentences": [
+     "Give it to him.",
+     "I don't know her.",
+     "Ask them about it."
+    ],
+    "tip": "Quand le pronom est mis en contraste, il retrouve sa forme pleine : not HIM, HER!"
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "q": "This is my sister. I love ___.",
+     "o": [
+      "her",
+      "she",
+      "hers"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "Can you help ___?",
+     "o": [
+      "us",
+      "we",
+      "our"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "C'est le mien.",
+     "o": [
+      "It's mine.",
+      "It's the mine.",
+      "It's my."
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "___ bag is this?",
+     "o": [
+      "Whose",
+      "Who's",
+      "Who"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "un de mes amis",
+     "o": [
+      "a friend of mine",
+      "a friend of me",
+      "one of my friend"
+     ],
+     "a": 0
+    },
+    {
+     "t": "cloze",
+     "q": "Tom is nice. I like ___.",
+     "a": [
+      "him"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "These are my parents. I call ___ every Sunday.",
+     "a": [
+      "them"
+     ]
+    },
+    {
+     "t": "cloze",
+     "instr": "Pronom possessif.",
+     "q": "It's her laptop. It's ___.",
+     "a": [
+      "hers"
+     ]
+    },
+    {
+     "t": "cloze",
+     "instr": "Pronom possessif.",
+     "q": "It's our house. It's ___.",
+     "a": [
+      "ours"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Ces clés sont à toi ?",
+     "a": [
+      "Are these keys yours?",
+      "Are these your keys?"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je ne le connais pas.",
+     "a": [
+      "I don't know him."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Viens avec nous !",
+     "a": [
+      "Come with us!"
+     ]
+    },
+    {
+     "t": "order",
+     "a": "Whose glasses are these?",
+     "fr": "À qui sont ces lunettes ?"
+    },
+    {
+     "t": "order",
+     "a": "Give it to them, please.",
+     "fr": "Donne-le-leur, s'il te plaît."
+    }
+   ],
+   "task": {
+    "speak": "Prends cinq objets autour de toi et dis à qui ils appartiennent, en utilisant whose, mine, his, hers, theirs.",
+    "write": "Écris un message au groupe d'amis après une soirée : liste les objets oubliés et demande à qui ils sont.",
+    "model": "Hi everyone! Thanks for coming last night.\nThere's a black umbrella here. Is it yours, Leo?\nAnd whose glasses are these? I think they're Sara's.\nThe charger is mine, don't worry!\nCome and get them when you can.",
+    "checklist": [
+     "Pronoms compléments après le verbe",
+     "mine / yours / his / hers…",
+     "Au moins un Whose…?",
+     "Pas de « the » devant mine"
+    ]
+   }
+  },
+  {
+   "id": "a1-13",
+   "goal": "Parler du passé avec was / were, donner une date et utiliser les ordinaux.",
+   "vocab": [
+    [
+     "yesterday",
+     "hier",
+     "Where were you yesterday?",
+     "Où étais-tu hier ?"
+    ],
+    [
+     "last night",
+     "hier soir",
+     "I was tired last night.",
+     "J'étais fatigué hier soir."
+    ],
+    [
+     "ago",
+     "il y a (durée)",
+     "I was in Rome two years ago.",
+     "J'étais à Rome il y a deux ans."
+    ],
+    [
+     "born",
+     "né",
+     "I was born in 1990.",
+     "Je suis né en 1990.",
+     "toujours avec was / were"
+    ],
+    [
+     "birthday",
+     "anniversaire",
+     "When is your birthday?",
+     "C'est quand ton anniversaire ?"
+    ],
+    [
+     "January",
+     "janvier",
+     "My birthday is in January.",
+     "Mon anniversaire est en janvier.",
+     "majuscule obligatoire"
+    ],
+    [
+     "February",
+     "février",
+     "February is short.",
+     "Février est court."
+    ],
+    [
+     "March",
+     "mars",
+     "It was cold in March.",
+     "Il faisait froid en mars."
+    ],
+    [
+     "April",
+     "avril",
+     "See you in April.",
+     "À avril."
+    ],
+    [
+     "May",
+     "mai",
+     "We were in Spain in May.",
+     "On était en Espagne en mai."
+    ],
+    [
+     "June",
+     "juin",
+     "School finishes in June.",
+     "L'école finit en juin."
+    ],
+    [
+     "July",
+     "juillet",
+     "It's hot in July.",
+     "Il fait chaud en juillet."
+    ],
+    [
+     "August",
+     "août",
+     "Paris is quiet in August.",
+     "Paris est calme en août."
+    ],
+    [
+     "September",
+     "septembre",
+     "I start in September.",
+     "Je commence en septembre."
+    ],
+    [
+     "October",
+     "octobre",
+     "Halloween is in October.",
+     "Halloween, c'est en octobre."
+    ],
+    [
+     "November",
+     "novembre",
+     "It rains a lot in November.",
+     "Il pleut beaucoup en novembre."
+    ],
+    [
+     "December",
+     "décembre",
+     "Christmas is in December.",
+     "Noël est en décembre."
+    ],
+    [
+     "first",
+     "premier",
+     "It's my first time here.",
+     "C'est ma première fois ici."
+    ],
+    [
+     "second",
+     "deuxième",
+     "The second of May.",
+     "Le deux mai."
+    ],
+    [
+     "third",
+     "troisième",
+     "My flat is on the third floor.",
+     "Mon appart est au troisième étage."
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "Le passé de be : was et were"
+    },
+    {
+     "table": [
+      [
+       "I was",
+       "I wasn't",
+       "Was I…?"
+      ],
+      [
+       "you were",
+       "you weren't",
+       "Were you…?"
+      ],
+      [
+       "he / she / it was",
+       "he wasn't",
+       "Was she…?"
+      ],
+      [
+       "we were",
+       "we weren't",
+       "Were we…?"
+      ],
+      [
+       "they were",
+       "they weren't",
+       "Were they…?"
+      ]
+     ],
+     "head": [
+      "Affirmatif",
+      "Négatif",
+      "Question"
+     ]
+    },
+    {
+     "rule": "**was** avec I, he, she, it. **were** avec you, we, they. C'est le seul verbe anglais qui a deux formes au passé."
+    },
+    {
+     "ex": [
+      [
+       "I was at home yesterday.",
+       "J'étais à la maison hier."
+      ],
+      [
+       "Were you tired? – Yes, I was.",
+       "Tu étais fatigué ? – Oui."
+      ],
+      [
+       "The film wasn't very good.",
+       "Le film n'était pas très bon."
+      ]
+     ]
+    },
+    {
+     "h": "Né : was born"
+    },
+    {
+     "trap": "« Je suis né » se dit {{I was born}}, avec le **passé** (c'est un événement passé). Jamais *I am born*. Question : {{Where were you born?}}"
+    },
+    {
+     "h": "Ago : il y a"
+    },
+    {
+     "p": "« Il y a deux jours » = {{two days ago}}. **ago** se place **après** la durée : {{a week ago}}, {{ten minutes ago}}, {{a long time ago}}."
+    },
+    {
+     "h": "Les ordinaux et les dates"
+    },
+    {
+     "table": [
+      [
+       "1st",
+       "first"
+      ],
+      [
+       "2nd",
+       "second"
+      ],
+      [
+       "3rd",
+       "third"
+      ],
+      [
+       "4th",
+       "fourth"
+      ],
+      [
+       "5th",
+       "fifth"
+      ],
+      [
+       "12th",
+       "twelfth"
+      ],
+      [
+       "20th",
+       "twentieth"
+      ],
+      [
+       "21st",
+       "twenty-first"
+      ],
+      [
+       "31st",
+       "thirty-first"
+      ]
+     ],
+     "head": [
+      "Écrit",
+      "Dit"
+     ]
+    },
+    {
+     "p": "En anglais, les dates s'énoncent avec les **ordinaux** : le 14 juillet = {{the fourteenth of July}} (UK) ou {{July fourteenth}} (US). Prépositions : {{in}} + mois / année ({{in May}}, {{in 2010}}), {{on}} + date précise ({{on the 3rd of May}})."
+    },
+    {
+     "ukus": "Les Américains écrivent le mois **en premier** : 03/05 = 5 mars aux États-Unis, mais 3 mai au Royaume-Uni ! Pour éviter les malentendus au travail, écris le mois en lettres : {{3 May 2025}} ou {{May 3, 2025}}."
+    },
+    {
+     "tip": "Les années se lisent par paires : 1990 = {{nineteen ninety}}, 2015 = {{twenty fifteen}} (ou {{two thousand and fifteen}} en UK)."
+    }
+   ],
+   "dialogue": {
+    "title": "Where were you?",
+    "scene": "Lundi matin au bureau, un collègue n'était pas à la réunion de vendredi.",
+    "cast": {
+     "J": {
+      "name": "Jess",
+      "accent": "us"
+     },
+     "H": {
+      "name": "Harry",
+      "accent": "uk"
+     }
+    },
+    "lines": [
+     [
+      "J",
+      "Harry! Where were you on Friday? You weren't at the meeting.",
+      "Harry ! Où étais-tu vendredi ? Tu n'étais pas à la réunion."
+     ],
+     [
+      "H",
+      "Sorry, I was in Edinburgh. It was my grandmother's birthday.",
+      "Désolé, j'étais à Édimbourg. C'était l'anniversaire de ma grand-mère."
+     ],
+     [
+      "J",
+      "Oh, nice! How old was she?",
+      "Oh, sympa ! Elle avait quel âge ?"
+     ],
+     [
+      "H",
+      "She was ninety! She was born on the eighth of March, 1935.",
+      "Quatre-vingt-dix ans ! Elle est née le 8 mars 1935."
+     ],
+     [
+      "J",
+      "Wow. Was the party good?",
+      "Waouh. La fête était bien ?"
+     ],
+     [
+      "H",
+      "It was great. All the family was there. And the meeting?",
+      "C'était génial. Toute la famille était là. Et la réunion ?"
+     ],
+     [
+      "J",
+      "It was long and boring. You were lucky!",
+      "Elle était longue et ennuyeuse. Tu as eu de la chance !"
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "ɜː",
+    "title": "Le son /ɜː/ de « first »",
+    "explain": "Le /ɜː/ ressemble au « eu » de « peur », mais long et sans arrondir les lèvres. On le trouve dans {{first}}, {{third}}, {{birthday}}, {{work}}, {{word}}. En britannique, le r ne s'entend pas ; en américain, la langue se recourbe et on entend un r continu /ɝ/.",
+    "words": [
+     "first",
+     "third",
+     "birthday",
+     "thirty",
+     "work",
+     "word",
+     "were",
+     "girl"
+    ],
+    "pairs": [
+     [
+      "walk",
+      "work"
+     ],
+     [
+      "ward",
+      "word"
+     ],
+     [
+      "bed",
+      "bird"
+     ]
+    ],
+    "sentences": [
+     "My first birthday party.",
+     "She was thirty on the third."
+    ],
+    "tip": "{{work}} (travailler) et {{walk}} (marcher) : deux sons très différents ! Work = « weurk », walk = « wôk »."
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "q": "I ___ at home last night.",
+     "o": [
+      "was",
+      "were",
+      "am"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "___ you at the party?",
+     "o": [
+      "Were",
+      "Was",
+      "Did"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "Je suis né à Lyon.",
+     "o": [
+      "I was born in Lyon.",
+      "I am born in Lyon.",
+      "I born in Lyon."
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "il y a trois ans",
+     "o": [
+      "three years ago",
+      "ago three years",
+      "there are three years"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "My birthday is ___ June.",
+     "o": [
+      "in",
+      "on",
+      "at"
+     ],
+     "a": 0
+    },
+    {
+     "t": "cloze",
+     "q": "They ___ in London yesterday.",
+     "a": [
+      "were"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "The film ___ very good. (négation)",
+     "a": [
+      "wasn't",
+      "was not"
+     ]
+    },
+    {
+     "t": "cloze",
+     "instr": "Écris l'ordinal en lettres (3e).",
+     "q": "It's my ___ time in New York.",
+     "a": [
+      "third"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "The meeting is ___ the 5th of May.",
+     "a": [
+      "on"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Où étais-tu hier ?",
+     "a": [
+      "Where were you yesterday?"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "C'était génial !",
+     "a": [
+      "It was great!"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "J'étais en Espagne il y a deux semaines.",
+     "a": [
+      "I was in Spain two weeks ago."
+     ]
+    },
+    {
+     "t": "order",
+     "a": "When were you born?",
+     "fr": "Quand es-tu né ?"
+    },
+    {
+     "t": "order",
+     "a": "My parents weren't at home last weekend.",
+     "fr": "Mes parents n'étaient pas à la maison le week-end dernier."
+    }
+   ],
+   "task": {
+    "speak": "Dis ta date de naissance, celles de trois proches, et où tu étais hier, la semaine dernière et il y a un an.",
+    "write": "Écris 6 phrases sur ton enfance avec was / were (où tu es né, ta maison, ton école, ton meilleur ami…).",
+    "model": "I was born on the twelfth of April 1992 in Rennes.\nOur house was small but it was near the sea.\nMy first school was very old.\nMy best friend was Thomas. We were always together.\nI wasn't a good student!",
+    "checklist": [
+     "was / were bien choisis",
+     "I was born",
+     "Une date avec un ordinal",
+     "ago au moins une fois"
+    ]
+   }
+  },
+  {
+   "id": "a1-14",
+   "goal": "Raconter ton week-end au prétérit avec les verbes réguliers.",
+   "vocab": [
+    [
+     "last weekend",
+     "le week-end dernier",
+     "What did you do last weekend?",
+     "Qu'as-tu fait le week-end dernier ?"
+    ],
+    [
+     "visit",
+     "rendre visite, visiter",
+     "I visited my parents.",
+     "J'ai rendu visite à mes parents."
+    ],
+    [
+     "stay",
+     "rester, séjourner",
+     "We stayed at home.",
+     "On est restés à la maison."
+    ],
+    [
+     "watch",
+     "regarder",
+     "I watched a film.",
+     "J'ai regardé un film."
+    ],
+    [
+     "play",
+     "jouer",
+     "They played tennis.",
+     "Ils ont joué au tennis."
+    ],
+    [
+     "clean",
+     "nettoyer",
+     "I cleaned the flat.",
+     "J'ai nettoyé l'appart."
+    ],
+    [
+     "tidy",
+     "ranger",
+     "I tidied my room.",
+     "J'ai rangé ma chambre."
+    ],
+    [
+     "walk",
+     "marcher, se promener",
+     "We walked in the park.",
+     "On s'est promenés dans le parc."
+    ],
+    [
+     "relax",
+     "se détendre",
+     "I relaxed on Sunday.",
+     "Je me suis détendu dimanche."
+    ],
+    [
+     "chat",
+     "bavarder",
+     "We chatted for hours.",
+     "On a bavardé pendant des heures."
+    ],
+    [
+     "call",
+     "appeler",
+     "I called my sister.",
+     "J'ai appelé ma sœur."
+    ],
+    [
+     "invite",
+     "inviter",
+     "They invited us for dinner.",
+     "Ils nous ont invités à dîner."
+    ],
+    [
+     "try",
+     "essayer, goûter",
+     "I tried a new restaurant.",
+     "J'ai testé un nouveau restaurant."
+    ],
+    [
+     "move",
+     "déménager, bouger",
+     "They moved last month.",
+     "Ils ont déménagé le mois dernier."
+    ],
+    [
+     "start",
+     "commencer",
+     "It started to rain.",
+     "Il a commencé à pleuvoir."
+    ],
+    [
+     "decide",
+     "décider",
+     "We decided to stay.",
+     "On a décidé de rester."
+    ],
+    [
+     "need",
+     "avoir besoin",
+     "I needed a break.",
+     "J'avais besoin d'une pause."
+    ],
+    [
+     "want",
+     "vouloir",
+     "She wanted to go out.",
+     "Elle voulait sortir."
+    ],
+    [
+     "then",
+     "ensuite, puis",
+     "Then we watched TV.",
+     "Ensuite, on a regardé la télé."
+    ],
+    [
+     "after that",
+     "après ça",
+     "After that, I went to bed.",
+     "Après ça, je suis allé me coucher."
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "Le prétérit : une action terminée"
+    },
+    {
+     "p": "Le **prétérit** (simple past) raconte une action **terminée** à un moment passé précis : {{yesterday}}, {{last week}}, {{in 2019}}, {{two days ago}}. Il traduit à la fois le passé composé et le passé simple français."
+    },
+    {
+     "ex": [
+      [
+       "I watched a film last night.",
+       "J'ai regardé un film hier soir."
+      ],
+      [
+       "We visited Rome in 2019.",
+       "Nous avons visité Rome en 2019."
+      ]
+     ]
+    },
+    {
+     "rule": "Verbes réguliers : verbe + **-ed**, à **toutes** les personnes. I worked, she worked, they worked."
+    },
+    {
+     "h": "L'orthographe du -ed"
+    },
+    {
+     "table": [
+      [
+       "la plupart",
+       "+ ed",
+       "work → worked"
+      ],
+      [
+       "-e final",
+       "+ d",
+       "live → lived, dance → danced"
+      ],
+      [
+       "consonne + y",
+       "y → ied",
+       "study → studied, try → tried"
+      ],
+      [
+       "voyelle + y",
+       "+ ed",
+       "play → played, stay → stayed"
+      ],
+      [
+       "consonne-voyelle-consonne (accentuée)",
+       "on double",
+       "stop → stopped, plan → planned"
+      ]
+     ],
+     "head": [
+      "Verbe",
+      "Règle",
+      "Exemple"
+     ]
+    },
+    {
+     "trap": "Le prétérit n'a **pas de -s** à la 3e personne : {{she worked}}, jamais *she workeds*."
+    },
+    {
+     "h": "Raconter dans l'ordre"
+    },
+    {
+     "p": "Pour enchaîner les actions : {{First}}, … {{Then}}, … {{After that}}, … {{Finally}}, … C'est simple et ça rend ton récit beaucoup plus clair."
+    },
+    {
+     "trap": "« Le week-end dernier » = {{last weekend}}, sans « the » ni « in ». De même : {{last night}}, {{last Monday}}, {{last year}}."
+    },
+    {
+     "ukus": "L'américain écrit souvent un seul l : {{traveled}}, {{canceled}} ; le britannique double : {{travelled}}, {{cancelled}}."
+    }
+   ],
+   "dialogue": {
+    "title": "Monday morning",
+    "scene": "Deux collègues à la machine à café, lundi matin.",
+    "cast": {
+     "R": {
+      "name": "Ryan",
+      "accent": "us"
+     },
+     "S": {
+      "name": "Sophie",
+      "accent": "uk"
+     }
+    },
+    "lines": [
+     [
+      "R",
+      "Hi Sophie! Did you have a good weekend?",
+      "Salut Sophie ! Tu as passé un bon week-end ?"
+     ],
+     [
+      "S",
+      "Yes, lovely, thanks. On Saturday I visited my sister in Brighton.",
+      "Oui, très bon, merci. Samedi, j'ai rendu visite à ma sœur à Brighton."
+     ],
+     [
+      "R",
+      "Nice! What did you do there?",
+      "Sympa ! Vous avez fait quoi là-bas ?"
+     ],
+     [
+      "S",
+      "We walked on the beach and we tried a new fish restaurant. Then it started to rain!",
+      "On s'est promenées sur la plage et on a testé un nouveau resto de poisson. Puis il s'est mis à pleuvoir !"
+     ],
+     [
+      "R",
+      "Typical English weather!",
+      "Météo anglaise typique !"
+     ],
+     [
+      "S",
+      "Exactly. And you?",
+      "Exactement. Et toi ?"
+     ],
+     [
+      "R",
+      "Oh, I stayed at home. I cleaned the apartment and I watched the game on TV.",
+      "Oh, je suis resté à la maison. J'ai nettoyé l'appart et j'ai regardé le match à la télé."
+     ],
+     [
+      "S",
+      "Sounds relaxing.",
+      "Ça a l'air reposant."
+     ],
+     [
+      "R",
+      "It was! But I needed this coffee this morning.",
+      "Ça l'était ! Mais j'avais besoin de ce café ce matin."
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "ed",
+    "title": "-ed : /t/, /d/ ou /ɪd/",
+    "explain": "Le -ed ne se prononce presque jamais « èd » ! Après un son sourd (p, k, f, s, sh, ch) : /t/ → {{worked}} « workt », {{watched}} « wotcht ». Après un son sonore (voyelle, b, g, l, m, n, v, z) : /d/ → {{played}}, {{called}}. Seulement après **t** ou **d** : syllabe en plus /ɪd/ → {{wanted}}, {{decided}}, {{visited}}.",
+    "words": [
+     "worked",
+     "watched",
+     "walked",
+     "played",
+     "called",
+     "stayed",
+     "wanted",
+     "decided",
+     "visited",
+     "needed"
+    ],
+    "pairs": [
+     [
+      "work",
+      "worked"
+     ],
+     [
+      "want",
+      "wanted"
+     ],
+     [
+      "play",
+      "played"
+     ]
+    ],
+    "sentences": [
+     "I walked and talked.",
+     "She wanted to visit, so she decided to stay."
+    ],
+    "tip": "Erreur classique : dire « wok-èd » pour {{worked}}. C'est une seule syllabe ! Seuls les verbes en t et d gagnent une syllabe."
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "q": "I ___ TV last night.",
+     "o": [
+      "watched",
+      "watch",
+      "watching"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "She ___ in Madrid in 2020.",
+     "o": [
+      "lived",
+      "liveed",
+      "lives"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "instr": "Quelle orthographe est correcte ?",
+     "q": "study → ?",
+     "o": [
+      "studied",
+      "studyed",
+      "studed"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "le week-end dernier",
+     "o": [
+      "last weekend",
+      "the last weekend",
+      "in the last weekend"
+     ],
+     "a": 0
+    },
+    {
+     "t": "cloze",
+     "instr": "Mets le verbe au prétérit.",
+     "q": "We ___ tennis on Sunday. (play)",
+     "a": [
+      "played"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "They ___ to Canada last year. (move)",
+     "a": [
+      "moved"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "The bus ___ suddenly. (stop)",
+     "a": [
+      "stopped"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "I ___ my mum yesterday. (call)",
+     "a": [
+      "called"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "J'ai nettoyé la cuisine.",
+     "a": [
+      "I cleaned the kitchen."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Nous sommes restés à la maison samedi.",
+     "a": [
+      "We stayed at home on Saturday.",
+      "We stayed home on Saturday.",
+      "We stayed at home Saturday."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Elle a travaillé jusqu'à huit heures.",
+     "a": [
+      "She worked until eight.",
+      "She worked until eight o'clock.",
+      "She worked till eight."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Ils ont décidé de partir.",
+     "a": [
+      "They decided to leave.",
+      "They decided to go."
+     ]
+    },
+    {
+     "t": "order",
+     "a": "First we walked to the park, then we played football.",
+     "fr": "D'abord on a marché jusqu'au parc, puis on a joué au foot."
+    },
+    {
+     "t": "order",
+     "a": "She invited me to her birthday party.",
+     "fr": "Elle m'a invité à sa fête d'anniversaire."
+    }
+   ],
+   "task": {
+    "speak": "Raconte ton dernier week-end en une minute, dans l'ordre, avec first, then, after that.",
+    "write": "Écris un paragraphe de 6 à 8 phrases sur ton dernier week-end, uniquement avec des verbes réguliers.",
+    "model": "Last weekend was great. On Saturday morning, I stayed in bed until ten.\nThen I cleaned the flat and I called my brother.\nIn the afternoon, we walked by the river.\nAfter that, we watched a film at his place.\nOn Sunday, I relaxed and tried a new recipe.",
+    "checklist": [
+     "-ed à chaque verbe",
+     "Orthographe (tried, stopped…)",
+     "first / then / after that",
+     "last weekend, on Saturday"
+    ]
+   }
+  },
+  {
+   "id": "a1-15",
+   "goal": "Raconter un voyage avec les verbes irréguliers, poser des questions et nier au passé.",
+   "vocab": [
+    [
+     "went",
+     "prétérit de go (aller)",
+     "We went to Scotland.",
+     "Nous sommes allés en Écosse."
+    ],
+    [
+     "had",
+     "prétérit de have (avoir)",
+     "We had a great time.",
+     "On s'est bien amusés."
+    ],
+    [
+     "saw",
+     "prétérit de see (voir)",
+     "I saw a castle.",
+     "J'ai vu un château."
+    ],
+    [
+     "bought",
+     "prétérit de buy (acheter)",
+     "I bought some souvenirs.",
+     "J'ai acheté des souvenirs."
+    ],
+    [
+     "took",
+     "prétérit de take (prendre)",
+     "We took the train.",
+     "On a pris le train."
+    ],
+    [
+     "ate",
+     "prétérit de eat (manger)",
+     "We ate fish and chips.",
+     "On a mangé du fish and chips."
+    ],
+    [
+     "drank",
+     "prétérit de drink (boire)",
+     "They drank tea.",
+     "Ils ont bu du thé."
+    ],
+    [
+     "got",
+     "prétérit de get (obtenir, arriver)",
+     "We got there at night.",
+     "On est arrivés là-bas de nuit."
+    ],
+    [
+     "came",
+     "prétérit de come (venir)",
+     "My friend came with me.",
+     "Mon ami est venu avec moi."
+    ],
+    [
+     "left",
+     "prétérit de leave (partir, quitter)",
+     "We left on Monday.",
+     "On est partis lundi."
+    ],
+    [
+     "flew",
+     "prétérit de fly (prendre l'avion)",
+     "I flew to New York.",
+     "J'ai pris l'avion pour New York."
+    ],
+    [
+     "slept",
+     "prétérit de sleep (dormir)",
+     "I slept well.",
+     "J'ai bien dormi."
+    ],
+    [
+     "spent",
+     "prétérit de spend (passer (du temps), dépenser)",
+     "We spent a week there.",
+     "On y a passé une semaine."
+    ],
+    [
+     "met",
+     "prétérit de meet (rencontrer)",
+     "We met nice people.",
+     "On a rencontré des gens sympas."
+    ],
+    [
+     "made",
+     "prétérit de make (faire, fabriquer)",
+     "We made a lot of friends.",
+     "On s'est fait beaucoup d'amis."
+    ],
+    [
+     "did",
+     "prétérit de do (faire)",
+     "What did you do?",
+     "Qu'as-tu fait ?"
+    ],
+    [
+     "holiday",
+     "vacances",
+     "Where did you go on holiday?",
+     "Où es-tu allé en vacances ?",
+     "US : vacation"
+    ],
+    [
+     "trip",
+     "voyage, excursion",
+     "It was a long trip.",
+     "C'était un long voyage."
+    ],
+    [
+     "hotel",
+     "hôtel",
+     "The hotel was near the beach.",
+     "L'hôtel était près de la plage."
+    ],
+    [
+     "abroad",
+     "à l'étranger",
+     "Do you often go abroad?",
+     "Tu pars souvent à l'étranger ?"
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "Les verbes irréguliers"
+    },
+    {
+     "p": "Les verbes les plus fréquents sont **irréguliers** : leur prétérit ne finit pas en -ed. Il faut les apprendre par cœur, mais bonne nouvelle : une seule forme pour toutes les personnes."
+    },
+    {
+     "table": [
+      [
+       "go",
+       "went",
+       "aller"
+      ],
+      [
+       "have",
+       "had",
+       "avoir"
+      ],
+      [
+       "see",
+       "saw",
+       "voir"
+      ],
+      [
+       "buy",
+       "bought",
+       "acheter"
+      ],
+      [
+       "take",
+       "took",
+       "prendre"
+      ],
+      [
+       "eat",
+       "ate",
+       "manger"
+      ],
+      [
+       "get",
+       "got",
+       "obtenir"
+      ],
+      [
+       "make",
+       "made",
+       "faire"
+      ],
+      [
+       "do",
+       "did",
+       "faire"
+      ],
+      [
+       "come",
+       "came",
+       "venir"
+      ]
+     ],
+     "head": [
+      "Base",
+      "Prétérit",
+      "Français"
+     ]
+    },
+    {
+     "tip": "Les prétérits de cette unité entrent dans ton Coffre et sont révisés automatiquement : laisse les révisions faire le travail de mémorisation !"
+    },
+    {
+     "h": "Questions et négation : did"
+    },
+    {
+     "rule": "Questions : **Did** + sujet + verbe **de base**. Négation : **didn't** + verbe **de base**. Le passé est porté par did, donc le verbe revient à la base."
+    },
+    {
+     "table": [
+      [
+       "Did you see the castle?",
+       "I didn't see the castle."
+      ],
+      [
+       "Did she go to Spain?",
+       "She didn't go to Spain."
+      ],
+      [
+       "Where did you stay?",
+       "We didn't stay at a hotel."
+      ]
+     ],
+     "head": [
+      "Question",
+      "Négation"
+     ]
+    },
+    {
+     "trap": "*Did you went?* et *I didn't saw* sont des fautes très fréquentes. Après did / didn't, toujours la **base** : {{Did you go?}} {{I didn't see.}}"
+    },
+    {
+     "trap": "Exception : le verbe **be** n'utilise jamais did : {{Were you tired?}} et non *Did you be tired?*"
+    },
+    {
+     "h": "Réponses courtes"
+    },
+    {
+     "ex": [
+      [
+       "Did you have a good time? – Yes, we did!",
+       "Vous vous êtes bien amusés ? – Oui !"
+      ],
+      [
+       "Did it rain? – No, it didn't.",
+       "Il a plu ? – Non."
+      ]
+     ]
+    },
+    {
+     "ukus": "Vacances : {{holiday}} (UK, souvent {{on holiday}}) / {{vacation}} (US, {{on vacation}}). Pour un Américain, {{holiday}} désigne un jour férié."
+    }
+   ],
+   "dialogue": {
+    "title": "Holiday stories",
+    "scene": "Retour de vacances : deux amies se retrouvent autour d'un verre.",
+    "cast": {
+     "M": {
+      "name": "Megan",
+      "accent": "uk"
+     },
+     "D": {
+      "name": "Dana",
+      "accent": "us"
+     }
+    },
+    "lines": [
+     [
+      "D",
+      "So, how was Scotland? Did you have a good time?",
+      "Alors, c'était comment l'Écosse ? Tu t'es bien amusée ?"
+     ],
+     [
+      "M",
+      "It was amazing! We flew to Edinburgh and then we took the train to the Highlands.",
+      "C'était génial ! On a pris l'avion pour Édimbourg, puis le train jusqu'aux Highlands."
+     ],
+     [
+      "D",
+      "Did you see the Loch Ness Monster?",
+      "Tu as vu le monstre du Loch Ness ?"
+     ],
+     [
+      "M",
+      "No, we didn't! But we saw a lot of castles and we met some lovely people.",
+      "Non ! Mais on a vu plein de châteaux et on a rencontré des gens adorables."
+     ],
+     [
+      "D",
+      "Where did you stay?",
+      "Vous avez logé où ?"
+     ],
+     [
+      "M",
+      "We stayed in small hotels. And we ate haggis!",
+      "Dans des petits hôtels. Et on a mangé du haggis !"
+     ],
+     [
+      "D",
+      "Really? Did you like it?",
+      "Sérieux ? Tu as aimé ?"
+     ],
+     [
+      "M",
+      "Actually, yes, I did. And I bought you a present!",
+      "En fait, oui. Et je t'ai acheté un cadeau !"
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "ɔː-past",
+    "title": "Les irréguliers en /ɔː/ : bought, saw",
+    "explain": "Beaucoup de prétérits irréguliers ont le même son /ɔː/, un « o » long et arrondi : {{bought}}, {{brought}}, {{thought}}, {{caught}}, {{taught}}, {{saw}}. Les lettres « ough » et « augh » sont trompeuses : le gh est muet ! « bôt », « thôt », « kôt ». En américain, le son s'ouvre souvent vers « â ».",
+    "words": [
+     "bought",
+     "brought",
+     "thought",
+     "caught",
+     "taught",
+     "saw",
+     "fought"
+    ],
+    "pairs": [
+     [
+      "bought",
+      "boat"
+     ],
+     [
+      "caught",
+      "coat"
+     ],
+     [
+      "saw",
+      "so"
+     ]
+    ],
+    "sentences": [
+     "I thought you bought it.",
+     "She caught the train and saw the sea."
+    ],
+    "tip": "Mémorise-les en groupe : buy/bought, bring/brought, think/thought, catch/caught, teach/taught. Même son, même logique."
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "q": "We ___ to Italy last summer.",
+     "o": [
+      "went",
+      "goed",
+      "go"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "Did you ___ the museum?",
+     "o": [
+      "see",
+      "saw",
+      "seen"
+     ],
+     "a": 0,
+     "why": "Après **did**, verbe de base."
+    },
+    {
+     "t": "mcq",
+     "q": "I didn't ___ anything.",
+     "o": [
+      "buy",
+      "bought",
+      "buyed"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "Tu étais fatigué ?",
+     "o": [
+      "Were you tired?",
+      "Did you be tired?",
+      "Did you were tired?"
+     ],
+     "a": 0
+    },
+    {
+     "t": "cloze",
+     "instr": "Prétérit du verbe.",
+     "q": "We ___ a lot of photos. (take)",
+     "a": [
+      "took"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "She ___ a great time. (have)",
+     "a": [
+      "had"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "They ___ at 6 a.m. (leave)",
+     "a": [
+      "left"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "Where ___ you stay?",
+     "a": [
+      "did"
+     ]
+    },
+    {
+     "t": "cloze",
+     "instr": "Réponse courte négative.",
+     "q": "Did it rain? – No, it ___.",
+     "a": [
+      "didn't",
+      "did not"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Qu'as-tu fait le week-end dernier ?",
+     "a": [
+      "What did you do last weekend?"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Nous avons mangé dans un bon restaurant.",
+     "a": [
+      "We ate in a good restaurant.",
+      "We ate at a good restaurant."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je n'ai pas vu le film.",
+     "a": [
+      "I didn't see the film.",
+      "I didn't see the movie."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Où es-tu allé en vacances ?",
+     "a": [
+      "Where did you go on holiday?",
+      "Where did you go on vacation?"
+     ]
+    },
+    {
+     "t": "order",
+     "a": "We spent two weeks abroad.",
+     "fr": "Nous avons passé deux semaines à l'étranger."
+    }
+   ],
+   "task": {
+    "speak": "Raconte tes dernières vacances en deux minutes : où, comment, avec qui, ce que tu as vu, mangé, acheté. Pose ensuite trois questions avec Did you…?",
+    "write": "Écris une carte postale (8 phrases) à un ami anglophone pour raconter un voyage, avec au moins 6 verbes irréguliers.",
+    "model": "Dear Max,\nWe arrived in Lisbon on Monday. We flew from Paris and the trip was easy.\nWe saw the old town and we ate amazing cakes.\nYesterday we took a tram to the sea. I bought you a small present!\nWe didn't have rain at all.\nSee you soon,\nLéa",
+    "checklist": [
+     "Au moins 6 irréguliers",
+     "Une négation avec didn't + base",
+     "Une question avec Did…?",
+     "was / were pour la description"
+    ]
+   }
+  },
+  {
+   "id": "a1-16",
+   "goal": "Parler de tes projets et de tes intentions avec be going to.",
+   "vocab": [
+    [
+     "plan",
+     "projet / prévoir",
+     "What are your plans?",
+     "Quels sont tes projets ?"
+    ],
+    [
+     "tomorrow",
+     "demain",
+     "I'm going to call him tomorrow.",
+     "Je vais l'appeler demain."
+    ],
+    [
+     "tonight",
+     "ce soir",
+     "What are you doing tonight?",
+     "Tu fais quoi ce soir ?"
+    ],
+    [
+     "next week",
+     "la semaine prochaine",
+     "We're going to move next week.",
+     "On va déménager la semaine prochaine."
+    ],
+    [
+     "next year",
+     "l'année prochaine",
+     "I'm going to learn Spanish next year.",
+     "Je vais apprendre l'espagnol l'année prochaine."
+    ],
+    [
+     "soon",
+     "bientôt",
+     "See you soon!",
+     "À bientôt !"
+    ],
+    [
+     "later",
+     "plus tard",
+     "I'll do it later.",
+     "Je le ferai plus tard."
+    ],
+    [
+     "in the future",
+     "dans le futur, à l'avenir",
+     "In the future, I want to live abroad.",
+     "À l'avenir, je veux vivre à l'étranger."
+    ],
+    [
+     "save money",
+     "économiser",
+     "I'm going to save money.",
+     "Je vais économiser."
+    ],
+    [
+     "get married",
+     "se marier",
+     "They're going to get married.",
+     "Ils vont se marier."
+    ],
+    [
+     "change jobs",
+     "changer de travail",
+     "She's going to change jobs.",
+     "Elle va changer de travail."
+    ],
+    [
+     "book",
+     "réserver",
+     "I'm going to book a hotel.",
+     "Je vais réserver un hôtel."
+    ],
+    [
+     "look for",
+     "chercher",
+     "He's going to look for a flat.",
+     "Il va chercher un appartement."
+    ],
+    [
+     "get fit",
+     "se remettre en forme",
+     "I'm going to get fit this year.",
+     "Je vais me remettre en forme cette année."
+    ],
+    [
+     "give up",
+     "arrêter, abandonner",
+     "He's going to give up smoking.",
+     "Il va arrêter de fumer."
+    ],
+    [
+     "take an exam",
+     "passer un examen",
+     "I'm going to take an English exam.",
+     "Je vais passer un examen d'anglais.",
+     "pass an exam = réussir"
+    ],
+    [
+     "the day after tomorrow",
+     "après-demain",
+     "We're leaving the day after tomorrow.",
+     "On part après-demain."
+    ],
+    [
+     "this summer",
+     "cet été",
+     "What are you going to do this summer?",
+     "Que vas-tu faire cet été ?"
+    ],
+    [
+     "maybe",
+     "peut-être",
+     "Maybe I'm going to stay.",
+     "Peut-être que je vais rester."
+    ],
+    [
+     "hope",
+     "espérer",
+     "I hope so!",
+     "Je l'espère !"
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "Be going to : l'intention"
+    },
+    {
+     "p": "{{be going to}} + verbe exprime une **intention**, un projet déjà décidé : « je vais faire ». C'est très proche du futur proche français."
+    },
+    {
+     "table": [
+      [
+       "I'm going to travel.",
+       "I'm not going to travel.",
+       "Am I going to travel?"
+      ],
+      [
+       "She's going to study.",
+       "She isn't going to study.",
+       "Is she going to study?"
+      ],
+      [
+       "They're going to move.",
+       "They aren't going to move.",
+       "Are they going to move?"
+      ]
+     ],
+     "head": [
+      "Affirmatif",
+      "Négatif",
+      "Question"
+     ]
+    },
+    {
+     "rule": "be (am / is / are) + going to + verbe de base."
+    },
+    {
+     "trap": "N'oublie pas le **be** : *I going to travel* est faux. Et pas de -ing sur le second verbe : {{I'm going to travel}}, pas *going to travelling*."
+    },
+    {
+     "h": "Une prédiction évidente"
+    },
+    {
+     "p": "On l'utilise aussi quand on **voit** que quelque chose va arriver : {{Look at those clouds! It's going to rain.}} {{Be careful, you're going to fall!}}"
+    },
+    {
+     "h": "Le présent continu pour un rendez-vous"
+    },
+    {
+     "p": "Pour un projet **organisé** (date, heure, billet réservé), les natifs utilisent souvent le **présent continu** : {{I'm meeting Tom tomorrow at six.}} {{We're flying to Rome on Friday.}}"
+    },
+    {
+     "tip": "Pour débuter : intention → {{going to}} ; rendez-vous fixé dans l'agenda → présent continu. Les deux sont souvent possibles, ne t'inquiète pas trop."
+    },
+    {
+     "h": "Les expressions du futur"
+    },
+    {
+     "p": "{{tomorrow}}, {{tonight}}, {{next week}} (sans « the »), {{next month}}, {{this weekend}}, {{in two days}} (dans deux jours), {{soon}}, {{one day}} (un jour)."
+    },
+    {
+     "trap": "« Dans deux jours » = {{in two days}}. « Il y a deux jours » = {{two days ago}}. Ne mélange pas les deux !"
+    }
+   ],
+   "dialogue": {
+    "title": "New Year's resolutions",
+    "scene": "Le 31 décembre au soir, deux amis parlent de leurs bonnes résolutions.",
+    "cast": {
+     "K": {
+      "name": "Kyle",
+      "accent": "us"
+     },
+     "I": {
+      "name": "Imogen",
+      "accent": "uk"
+     }
+    },
+    "lines": [
+     [
+      "K",
+      "So, what are your resolutions for next year?",
+      "Alors, c'est quoi tes résolutions pour l'année prochaine ?"
+     ],
+     [
+      "I",
+      "I'm going to get fit. I'm going to run three times a week.",
+      "Je vais me remettre en forme. Je vais courir trois fois par semaine."
+     ],
+     [
+      "K",
+      "You say that every year!",
+      "Tu dis ça chaque année !"
+     ],
+     [
+      "I",
+      "I know, but this time I'm serious. I booked a half marathon for June. What about you?",
+      "Je sais, mais cette fois c'est sérieux. Je me suis inscrite à un semi-marathon en juin. Et toi ?"
+     ],
+     [
+      "K",
+      "I'm going to look for a new job. And I'm going to save money for a trip to Japan.",
+      "Je vais chercher un nouveau boulot. Et je vais économiser pour un voyage au Japon."
+     ],
+     [
+      "I",
+      "Japan! When are you going to go?",
+      "Le Japon ! Tu comptes y aller quand ?"
+     ],
+     [
+      "K",
+      "Maybe next autumn. I'm not going to wait any longer.",
+      "Peut-être l'automne prochain. Je ne vais pas attendre plus longtemps."
+     ],
+     [
+      "I",
+      "Good for you. Oh look, it's almost midnight!",
+      "Bravo. Oh regarde, il est presque minuit !"
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "gonna",
+    "title": "gonna : reconnaître l'oral rapide",
+    "explain": "À l'oral naturel, {{going to}} devant un verbe se réduit très souvent en « gonna » /ˈɡʌnə/ (UK) ou /ˈɡɑːnə/ (US) : I'm gonna call you. C'est normal et partout dans les films, les séries et les conversations. Même logique : {{want to}} → « wanna », {{got to}} → « gotta ».",
+    "words": [
+     "going to",
+     "gonna",
+     "want to",
+     "wanna",
+     "got to",
+     "gotta"
+    ],
+    "pairs": [
+     [
+      "I'm going to",
+      "I'm gonna"
+     ],
+     [
+      "I want to",
+      "I wanna"
+     ]
+    ],
+    "sentences": [
+     "I'm going to call you later.",
+     "What are you going to do?",
+     "It's going to rain."
+    ],
+    "tip": "Comprends-le et utilise-le à l'oral détendu, mais **n'écris jamais** gonna dans un e-mail ou un texte formel. Et attention : on ne dit pas « gonna » quand going signifie vraiment « aller quelque part » : I'm going to London."
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "q": "I ___ going to learn the piano.",
+     "o": [
+      "am",
+      "is",
+      "go"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "Look at the sky! It's going ___.",
+     "o": [
+      "to rain",
+      "rain",
+      "raining"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "dans trois jours",
+     "o": [
+      "in three days",
+      "three days ago",
+      "for three days"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "What ___ you going to do tonight?",
+     "o": [
+      "are",
+      "do",
+      "will"
+     ],
+     "a": 0
+    },
+    {
+     "t": "cloze",
+     "q": "She's going ___ change jobs.",
+     "a": [
+      "to"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "We ___ going to stay. (négation)",
+     "a": [
+      "aren't",
+      "are not",
+      "'re not"
+     ]
+    },
+    {
+     "t": "cloze",
+     "instr": "Complète : la semaine prochaine.",
+     "q": "They're going to move ___ week.",
+     "a": [
+      "next"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je vais réserver un hôtel.",
+     "a": [
+      "I'm going to book a hotel.",
+      "I am going to book a hotel."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il va arrêter de fumer.",
+     "a": [
+      "He's going to give up smoking.",
+      "He's going to stop smoking.",
+      "He is going to give up smoking.",
+      "He is going to stop smoking."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Qu'allez-vous faire cet été ?",
+     "a": [
+      "What are you going to do this summer?"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Ils vont se marier l'année prochaine.",
+     "a": [
+      "They're going to get married next year.",
+      "They are going to get married next year."
+     ]
+    },
+    {
+     "t": "order",
+     "a": "I'm meeting my boss tomorrow at nine.",
+     "fr": "Je vois mon patron demain à neuf heures."
+    },
+    {
+     "t": "order",
+     "a": "Are you going to take the exam?",
+     "fr": "Tu vas passer l'examen ?"
+    }
+   ],
+   "task": {
+    "speak": "Présente tes projets : ce soir, ce week-end, l'année prochaine, et un grand rêve pour les cinq prochaines années.",
+    "write": "Écris tes cinq résolutions (dont une sur ton anglais !) avec going to, et une chose que tu ne vas pas faire.",
+    "model": "This year, I'm going to study English every day.\nI'm going to take the B2 exam in December.\nI'm going to run twice a week.\nI'm going to visit my grandparents more often.\nI'm not going to work at the weekend!",
+    "checklist": [
+     "be + going to + base",
+     "Au moins une négative",
+     "Des expressions de temps (next…, this…)",
+     "Pas de « gonna » à l'écrit"
+    ]
+   }
+  },
+  {
+   "id": "a1-17",
+   "goal": "Comparer deux choses ou plus, décrire des personnes, des villes et des objets.",
+   "vocab": [
+    [
+     "big",
+     "grand, gros",
+     "London is bigger than Paris.",
+     "Londres est plus grand que Paris."
+    ],
+    [
+     "small",
+     "petit",
+     "My flat is smaller than yours.",
+     "Mon appart est plus petit que le tien."
+    ],
+    [
+     "tall",
+     "grand (taille)",
+     "He's taller than his father.",
+     "Il est plus grand que son père."
+    ],
+    [
+     "short",
+     "petit, court",
+     "The film was short.",
+     "Le film était court."
+    ],
+    [
+     "young",
+     "jeune",
+     "She's the youngest in the family.",
+     "C'est la plus jeune de la famille."
+    ],
+    [
+     "fast",
+     "rapide",
+     "The train is faster than the bus.",
+     "Le train est plus rapide que le bus."
+    ],
+    [
+     "slow",
+     "lent",
+     "My computer is so slow!",
+     "Mon ordinateur est tellement lent !"
+    ],
+    [
+     "easy",
+     "facile",
+     "English is easier than Chinese.",
+     "L'anglais est plus facile que le chinois."
+    ],
+    [
+     "busy",
+     "occupé, animé",
+     "It's the busiest street in town.",
+     "C'est la rue la plus animée de la ville."
+    ],
+    [
+     "noisy",
+     "bruyant",
+     "The city is noisier than the village.",
+     "La ville est plus bruyante que le village."
+    ],
+    [
+     "quiet",
+     "calme",
+     "The countryside is quieter.",
+     "La campagne est plus calme."
+    ],
+    [
+     "beautiful",
+     "beau, belle",
+     "It's the most beautiful beach.",
+     "C'est la plus belle plage."
+    ],
+    [
+     "interesting",
+     "intéressant",
+     "This book is more interesting.",
+     "Ce livre est plus intéressant."
+    ],
+    [
+     "comfortable",
+     "confortable",
+     "This chair is more comfortable.",
+     "Cette chaise est plus confortable."
+    ],
+    [
+     "better",
+     "meilleur, mieux (comparatif de good)",
+     "This one is better.",
+     "Celui-ci est meilleur."
+    ],
+    [
+     "worse",
+     "pire (comparatif de bad)",
+     "The weather is worse today.",
+     "Le temps est pire aujourd'hui."
+    ],
+    [
+     "further",
+     "plus loin (comparatif de far)",
+     "The station is further than the park.",
+     "La gare est plus loin que le parc.",
+     "aussi : farther (surtout US)"
+    ],
+    [
+     "than",
+     "que (comparaison)",
+     "She's older than me.",
+     "Elle est plus âgée que moi."
+    ],
+    [
+     "as … as",
+     "aussi … que",
+     "He's as tall as his brother.",
+     "Il est aussi grand que son frère."
+    ],
+    [
+     "in the world",
+     "du monde",
+     "It's the biggest city in the world.",
+     "C'est la plus grande ville du monde."
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "Le comparatif : plus … que"
+    },
+    {
+     "table": [
+      [
+       "1 syllabe",
+       "+ er",
+       "tall → taller, cheap → cheaper"
+      ],
+      [
+       "1 syllabe en -e",
+       "+ r",
+       "nice → nicer, large → larger"
+      ],
+      [
+       "consonne-voyelle-consonne",
+       "on double",
+       "big → bigger, hot → hotter"
+      ],
+      [
+       "2 syllabes en -y",
+       "y → ier",
+       "easy → easier, busy → busier"
+      ],
+      [
+       "2 syllabes ou plus",
+       "more + adj.",
+       "more expensive, more interesting"
+      ]
+     ],
+     "head": [
+      "Adjectif",
+      "Règle",
+      "Exemple"
+     ]
+    },
+    {
+     "rule": "« que » dans une comparaison = **than** : {{Paris is bigger than Lyon.}} {{She's more patient than me.}}"
+    },
+    {
+     "trap": "Ne cumule jamais les deux : *more bigger* est faux. Soit -er (court), soit more (long)."
+    },
+    {
+     "h": "Le superlatif : le plus …"
+    },
+    {
+     "table": [
+      [
+       "tall → the tallest",
+       "expensive → the most expensive"
+      ],
+      [
+       "big → the biggest",
+       "interesting → the most interesting"
+      ],
+      [
+       "easy → the easiest",
+       "beautiful → the most beautiful"
+      ]
+     ],
+     "head": [
+      "Adjectifs courts : the …-est",
+      "Adjectifs longs : the most …"
+     ]
+    },
+    {
+     "p": "« de la ville / du monde » = {{in the city}}, {{in the world}} (et non *of the world*) : {{the tallest building in the world}}."
+    },
+    {
+     "h": "Les irréguliers"
+    },
+    {
+     "table": [
+      [
+       "good",
+       "better",
+       "the best"
+      ],
+      [
+       "bad",
+       "worse",
+       "the worst"
+      ],
+      [
+       "far",
+       "further / farther",
+       "the furthest / farthest"
+      ]
+     ],
+     "head": [
+      "Adjectif",
+      "Comparatif",
+      "Superlatif"
+     ]
+    },
+    {
+     "h": "L'égalité et l'infériorité"
+    },
+    {
+     "ex": [
+      [
+       "He's as tall as me.",
+       "Il est aussi grand que moi."
+      ],
+      [
+       "The bus isn't as fast as the train.",
+       "Le bus n'est pas aussi rapide que le train."
+      ],
+      [
+       "This hotel is less expensive.",
+       "Cet hôtel est moins cher."
+      ]
+     ]
+    },
+    {
+     "tip": "À l'oral, après than et as, on utilise le pronom complément : {{taller than me}}, {{as old as her}}. C'est l'usage normal."
+    }
+   ],
+   "dialogue": {
+    "title": "City or countryside?",
+    "scene": "Un couple hésite entre deux maisons : une en ville, une à la campagne.",
+    "cast": {
+     "P": {
+      "name": "Paul",
+      "accent": "uk"
+     },
+     "L": {
+      "name": "Laura",
+      "accent": "us"
+     }
+    },
+    "lines": [
+     [
+      "L",
+      "OK, let's compare. The house in the city is smaller, but it's closer to work.",
+      "Bon, comparons. La maison en ville est plus petite, mais plus proche du travail."
+     ],
+     [
+      "P",
+      "True. But the country house is bigger and much quieter.",
+      "C'est vrai. Mais la maison de campagne est plus grande et beaucoup plus calme."
+     ],
+     [
+      "L",
+      "It's also further from the shops. And the city house is more modern.",
+      "Elle est aussi plus loin des magasins. Et la maison en ville est plus moderne."
+     ],
+     [
+      "P",
+      "Yes, but it's more expensive. The country house is the cheapest one we saw.",
+      "Oui, mais elle est plus chère. La maison de campagne est la moins chère qu'on a vue."
+     ],
+     [
+      "L",
+      "The garden is the best thing about it.",
+      "Le jardin, c'est ce qu'elle a de mieux."
+     ],
+     [
+      "P",
+      "And the air is cleaner. It's better for the kids.",
+      "Et l'air est plus pur. C'est mieux pour les enfants."
+     ],
+     [
+      "L",
+      "But the commute is worse. An hour by car!",
+      "Mais le trajet est pire. Une heure en voiture !"
+     ],
+     [
+      "P",
+      "Hmm. This is the most difficult decision of the year.",
+      "Hmm. C'est la décision la plus difficile de l'année."
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "schwa",
+    "title": "Le schwa /ə/ : -er, than",
+    "explain": "Le **schwa** /ə/ est le son le plus fréquent de l'anglais : un « e » très court et neutre, bouche détendue. Il remplace presque toutes les voyelles non accentuées. Dans {{bigger}}, {{faster}}, le -er final est un schwa (UK) ou un /ɚ/ (US). {{than}} se réduit à /ðən/ : bigger th'n.",
+    "words": [
+     "bigger",
+     "faster",
+     "better",
+     "than",
+     "the",
+     "a",
+     "about",
+     "banana"
+    ],
+    "pairs": [
+     [
+      "better than",
+      "better th'n"
+     ],
+     [
+      "as tall as",
+      "'z tall 'z"
+     ]
+    ],
+    "sentences": [
+     "She's taller than her sister.",
+     "It's better than the other one."
+    ],
+    "tip": "Pour parler naturellement : accentue l'adjectif, écrase le reste. she's TALLer th'n her SIster."
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "q": "The train is ___ than the bus.",
+     "o": [
+      "faster",
+      "more fast",
+      "fastest"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "This book is ___ than the film.",
+     "o": [
+      "more interesting",
+      "interestinger",
+      "most interesting"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "It's the ___ restaurant in town.",
+     "o": [
+      "best",
+      "better",
+      "goodest"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "C'est la plus grande ville du monde.",
+     "o": [
+      "It's the biggest city in the world.",
+      "It's the biggest city of the world.",
+      "It's the most big city in the world."
+     ],
+     "a": 0
+    },
+    {
+     "t": "cloze",
+     "instr": "Comparatif.",
+     "q": "Today is ___ than yesterday. (hot)",
+     "a": [
+      "hotter"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "English is ___ than Russian. (easy)",
+     "a": [
+      "easier"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "The weather is ___ than last week. (bad)",
+     "a": [
+      "worse"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "She's older ___ me.",
+     "a": [
+      "than"
+     ]
+    },
+    {
+     "t": "cloze",
+     "instr": "Superlatif.",
+     "q": "It's the ___ day of my life. (happy)",
+     "a": [
+      "happiest"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Mon frère est plus grand que moi.",
+     "a": [
+      "My brother is taller than me.",
+      "My brother's taller than me.",
+      "My brother is taller than I am."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Cet hôtel est plus cher.",
+     "a": [
+      "This hotel is more expensive."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il est aussi intelligent que sa sœur.",
+     "a": [
+      "He's as intelligent as his sister.",
+      "He is as intelligent as his sister.",
+      "He's as smart as his sister."
+     ]
+    },
+    {
+     "t": "order",
+     "a": "The bus isn't as fast as the train.",
+     "fr": "Le bus n'est pas aussi rapide que le train."
+    },
+    {
+     "t": "order",
+     "a": "What's the most beautiful place in your country?",
+     "fr": "Quel est le plus bel endroit de ton pays ?"
+    }
+   ],
+   "task": {
+    "speak": "Compare ta ville et une autre ville que tu connais : taille, prix, ambiance, météo. Termine par l'endroit que tu préfères au monde.",
+    "write": "Écris un texte de 6 phrases qui compare deux personnes de ta famille ou deux endroits, avec comparatifs et superlatifs.",
+    "model": "My sister Clara is younger than me, but she's taller!\nShe's more patient and she's better at maths.\nI'm funnier, of course.\nOur brother is the oldest and the quietest of the three of us.\nBut he's not as organised as Clara.",
+    "checklist": [
+     "-er / more bien choisis",
+     "than après le comparatif",
+     "Un superlatif avec the",
+     "Un irrégulier (better, worse…)"
+    ]
+   }
+  },
+  {
+   "id": "a1-18",
+   "goal": "Te présenter au travail, téléphoner, épeler une adresse e-mail et écrire un e-mail simple.",
+   "vocab": [
+    [
+     "colleague",
+     "collègue",
+     "This is my colleague, Sarah.",
+     "Voici ma collègue, Sarah."
+    ],
+    [
+     "meeting",
+     "réunion",
+     "I'm in a meeting.",
+     "Je suis en réunion."
+    ],
+    [
+     "email",
+     "e-mail",
+     "I'll send you an email.",
+     "Je t'enverrai un e-mail."
+    ],
+    [
+     "call",
+     "appel / appeler",
+     "Thanks for your call.",
+     "Merci pour votre appel."
+    ],
+    [
+     "phone number",
+     "numéro de téléphone",
+     "What's your phone number?",
+     "Quel est votre numéro ?"
+    ],
+    [
+     "message",
+     "message",
+     "Can I take a message?",
+     "Je peux prendre un message ?"
+    ],
+    [
+     "speak to",
+     "parler à",
+     "Can I speak to Mr Brown, please?",
+     "Puis-je parler à M. Brown ?"
+    ],
+    [
+     "hold on",
+     "ne quittez pas",
+     "Hold on, please.",
+     "Ne quittez pas, s'il vous plaît."
+    ],
+    [
+     "call back",
+     "rappeler",
+     "Could you call me back?",
+     "Pourriez-vous me rappeler ?"
+    ],
+    [
+     "available",
+     "disponible",
+     "Are you available on Monday?",
+     "Êtes-vous disponible lundi ?"
+    ],
+    [
+     "busy",
+     "occupé",
+     "She's busy at the moment.",
+     "Elle est occupée en ce moment."
+    ],
+    [
+     "at",
+     "arobase (@)",
+     "anna at gmail dot com",
+     "anna arobase gmail point com"
+    ],
+    [
+     "dot",
+     "point (dans une adresse)",
+     "company dot co dot uk",
+     "company point co point uk"
+    ],
+    [
+     "underscore",
+     "tiret bas (_)",
+     "john underscore smith",
+     "john tiret bas smith"
+    ],
+    [
+     "dash",
+     "tiret (-)",
+     "marie dash claire",
+     "marie tiret claire",
+     "aussi : hyphen"
+    ],
+    [
+     "attach",
+     "joindre",
+     "I attach the document.",
+     "Je joins le document."
+    ],
+    [
+     "Dear",
+     "Cher, Chère (début de lettre)",
+     "Dear Ms Taylor,",
+     "Chère Madame Taylor,"
+    ],
+    [
+     "Best regards",
+     "Cordialement",
+     "Best regards, Paul",
+     "Cordialement, Paul"
+    ],
+    [
+     "I look forward to",
+     "j'attends avec impatience",
+     "I look forward to meeting you.",
+     "Au plaisir de vous rencontrer."
+    ],
+    [
+     "Could you…?",
+     "Pourriez-vous… ?",
+     "Could you send me the file?",
+     "Pourriez-vous m'envoyer le fichier ?"
+    ]
+   ],
+   "lesson": [
+    {
+     "h": "Se présenter au travail"
+    },
+    {
+     "ex": [
+      [
+       "Hello, I'm Léa Martin. I'm the new project manager.",
+       "Bonjour, je suis Léa Martin, la nouvelle cheffe de projet."
+      ],
+      [
+       "I work in the marketing department.",
+       "Je travaille au service marketing."
+      ],
+      [
+       "Let me introduce my colleague, Tom.",
+       "Permettez-moi de vous présenter mon collègue, Tom."
+      ],
+      [
+       "Nice to meet you. – Nice to meet you too.",
+       "Enchanté. – Moi de même."
+      ]
+     ]
+    },
+    {
+     "h": "Au téléphone"
+    },
+    {
+     "table": [
+      [
+       "Hello, this is Léa from Atlas.",
+       "Bonjour, c'est Léa de la société Atlas."
+      ],
+      [
+       "Can I speak to Mr Brown, please?",
+       "Puis-je parler à M. Brown ?"
+      ],
+      [
+       "Hold on, please.",
+       "Ne quittez pas."
+      ],
+      [
+       "I'm afraid he's in a meeting.",
+       "Je suis désolé, il est en réunion."
+      ],
+      [
+       "Can I take a message?",
+       "Puis-je prendre un message ?"
+      ],
+      [
+       "Could you ask him to call me back?",
+       "Pourriez-vous lui demander de me rappeler ?"
+      ]
+     ],
+     "head": [
+      "Anglais",
+      "Français"
+     ]
+    },
+    {
+     "trap": "Au téléphone, on ne dit pas *I am Léa* mais {{This is Léa}} (ou {{It's Léa}}). Et pour demander qui appelle : {{Who's calling, please?}}"
+    },
+    {
+     "h": "Épeler une adresse e-mail"
+    },
+    {
+     "p": "@ = {{at}}, . = {{dot}}, _ = {{underscore}}, - = {{dash}} ou {{hyphen}}. Exemple : léa.martin@atlas-group.fr = « lea dot martin at atlas dash group dot f r »."
+    },
+    {
+     "tip": "Épelle les lettres difficiles avec un mot : {{B for Bravo}}, {{M as in Mike}}. Rappel des pièges de l'alphabet : E se dit « i », I se dit « aï », G « dji », J « djeï »."
+    },
+    {
+     "h": "Would like et could : la politesse pro"
+    },
+    {
+     "p": "{{I'd like to…}} (je voudrais) et {{Could you…?}} (pourriez-vous) sont les deux formules clés de la politesse professionnelle. Elles adoucissent toute demande."
+    },
+    {
+     "h": "Un e-mail simple"
+    },
+    {
+     "rule": "Structure : salutation ({{Dear Ms Taylor,}} / {{Hi Tom,}}) → raison ({{I'm writing to…}}) → demande ({{Could you…?}}) → conclusion ({{Thanks in advance.}}) → formule finale ({{Best regards,}} / {{Kind regards,}})."
+    },
+    {
+     "ukus": "Les titres : {{Mr}} (M.), {{Ms}} (Mme, neutre, recommandé), {{Mrs}} (Mme, mariée), {{Dr}}. En anglais britannique sans point ({{Mr Smith}}) ; en américain avec un point ({{Mr. Smith}})."
+    }
+   ],
+   "dialogue": {
+    "title": "A business call",
+    "scene": "Léa, responsable commerciale française, appelle un fournisseur à Londres.",
+    "cast": {
+     "R": {
+      "name": "Receptionist",
+      "accent": "uk"
+     },
+     "L": {
+      "name": "Léa",
+      "accent": "us"
+     }
+    },
+    "lines": [
+     [
+      "R",
+      "Good morning, Brightline. How can I help you?",
+      "Bonjour, Brightline. Que puis-je pour vous ?"
+     ],
+     [
+      "L",
+      "Hello, this is Léa Martin from Atlas. Could I speak to Mr Davies, please?",
+      "Bonjour, ici Léa Martin de chez Atlas. Pourrais-je parler à M. Davies, s'il vous plaît ?"
+     ],
+     [
+      "R",
+      "Hold on, please… I'm afraid he's in a meeting. Can I take a message?",
+      "Ne quittez pas… Je suis désolée, il est en réunion. Puis-je prendre un message ?"
+     ],
+     [
+      "L",
+      "Yes, please. Could you ask him to call me back this afternoon?",
+      "Oui, s'il vous plaît. Pourriez-vous lui demander de me rappeler cet après-midi ?"
+     ],
+     [
+      "R",
+      "Of course. What's your number?",
+      "Bien sûr. Quel est votre numéro ?"
+     ],
+     [
+      "L",
+      "It's double three, six four, eight one, nine two, five seven.",
+      "C'est le 33 64 81 92 57."
+     ],
+     [
+      "R",
+      "And your email address, in case?",
+      "Et votre adresse e-mail, au cas où ?"
+     ],
+     [
+      "L",
+      "It's lea dot martin at atlas dash group dot fr.",
+      "C'est lea point martin arobase atlas tiret group point fr."
+     ],
+     [
+      "R",
+      "Perfect. I'll give him the message.",
+      "Parfait. Je lui transmets le message."
+     ],
+     [
+      "L",
+      "Thank you very much. Goodbye!",
+      "Merci beaucoup. Au revoir !"
+     ]
+    ]
+   },
+   "pron": {
+    "focus": "spelling",
+    "title": "Dicter un e-mail : at, dot, underscore",
+    "explain": "Pour dicter une adresse ou un numéro, articule et fais des pauses. Les chiffres se disent un par un ; deux chiffres identiques : {{double three}} (UK) ou {{three three}} (US) ; le 0 se dit {{oh}} (UK) ou {{zero}} (US).",
+    "words": [
+     "at",
+     "dot",
+     "underscore",
+     "dash",
+     "hyphen",
+     "slash",
+     "double"
+    ],
+    "pairs": [
+     [
+      "E",
+      "I"
+     ],
+     [
+      "G",
+      "J"
+     ],
+     [
+      "A",
+      "R"
+     ]
+    ],
+    "sentences": [
+     "My email is anna dot lee at mail dot com.",
+     "My number is oh seven, double five, one two."
+    ],
+    "tip": "Les lettres les plus confondues par les francophones : {{E}} (« i ») / {{I}} (« aï »), {{G}} (« dji ») / {{J}} (« djeï »), {{A}} (« eï ») / {{R}} (« ar »). Révise-les avant chaque appel important !"
+   },
+   "exercises": [
+    {
+     "t": "mcq",
+     "instr": "Au téléphone, pour te présenter :",
+     "q": "Hello, ___ Léa from Atlas.",
+     "o": [
+      "this is",
+      "I am",
+      "here is"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "Ne quittez pas.",
+     "o": [
+      "Hold on, please.",
+      "Don't leave, please.",
+      "Stay here, please."
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "q": "Le signe @ se dit…",
+     "o": [
+      "at",
+      "arobase",
+      "dot"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "instr": "Quelle formule finale convient à un e-mail professionnel ?",
+     "q": "Fin d'un e-mail à un client :",
+     "o": [
+      "Best regards,",
+      "Kisses,",
+      "Bye bye,"
+     ],
+     "a": 0
+    },
+    {
+     "t": "cloze",
+     "q": "Could you call me ___? (rappeler)",
+     "a": [
+      "back"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "Can I ___ a message?",
+     "a": [
+      "take"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "I'm writing ___ ask about the meeting.",
+     "a": [
+      "to"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "I look forward ___ hearing from you.",
+     "a": [
+      "to"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Puis-je parler à Mme Taylor, s'il vous plaît ?",
+     "a": [
+      "Can I speak to Ms Taylor, please?",
+      "Could I speak to Ms Taylor, please?",
+      "May I speak to Ms Taylor, please?"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Elle est en réunion.",
+     "a": [
+      "She's in a meeting.",
+      "She is in a meeting."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Pourriez-vous m'envoyer le document ?",
+     "a": [
+      "Could you send me the document?"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Voici mon collègue, Marc.",
+     "a": [
+      "This is my colleague, Marc.",
+      "This is my colleague Marc."
+     ]
+    },
+    {
+     "t": "order",
+     "a": "I'm afraid he isn't available today.",
+     "fr": "Je suis désolé, il n'est pas disponible aujourd'hui."
+    },
+    {
+     "t": "order",
+     "a": "I attach the document to this email.",
+     "fr": "Je joins le document à cet e-mail."
+    }
+   ],
+   "task": {
+    "speak": "Simule un appel : présente-toi, demande à parler à quelqu'un, laisse un message avec ton numéro et ton adresse e-mail épelée.",
+    "write": "Écris un e-mail professionnel court pour proposer une réunion à un partenaire (salutation, raison, deux créneaux, formule finale).",
+    "model": "Dear Mr Davies,\n\nI'm writing to arrange a meeting about our new project.\nAre you available on Tuesday at 10 a.m. or on Thursday at 2 p.m.?\nCould you let me know which day is better for you?\n\nI look forward to hearing from you.\n\nBest regards,\nLéa Martin",
+    "checklist": [
+     "Dear … / Best regards",
+     "I'm writing to…",
+     "Could you…?",
+     "I look forward to + -ing"
+    ]
+   }
+  }
+ ]
+}

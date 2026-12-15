@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Journal de Bord — Cap sur l'anglais</title>
+  <meta name="description" content="Apprendre l'anglais de zéro jusqu'au niveau C2, hors ligne.">
+  <meta name="theme-color" content="#e9dab7">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Logbook">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preload" href="fonts/im-fell-english-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body class="booting">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <!-- Grain du papier et bords irréguliers, générés sans image. -->
+    <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter>
+  </svg>
+  <div class="paper-bg" aria-hidden="true"></div>
+  <main id="view" class="view" tabindex="-1">
+    <section class="page boot-screen">
+      <p class="display">Journal de Bord</p>
+      <p class="hand">On hisse les voiles…</p>
+    </section>
+  </main>
+  <nav id="tabs" class="tabs" aria-label="Navigation principale"></nav>
+  <noscript><p class="page">Cette application a besoin de JavaScript.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

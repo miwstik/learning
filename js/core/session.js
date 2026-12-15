@@ -15,9 +15,12 @@ export const EXAM_MIN = 15;
  * @param {{type: string, unit?: string, level?: string}} o.target  cible de progression
  * @param {string|null} o.step     prochaine étape de l'unité en cours
  * @param {boolean} o.listening    phrases d'écoute disponibles
+ * @param {string|null} [o.grammar] prochain point de grammaire à travailler (parcours « Le pourquoi »)
  * @returns {Array<{kind: string, min: number, count?: number, unit?: string, step?: string, level?: string}>}
  */
-export function buildSession({ minutes, due, reefs = 0, target, step, listening = true }) {
+export const GRAMMAR_MIN = 8;
+
+export function buildSession({ minutes, due, reefs = 0, target, step, listening = true, grammar = null }) {
   const budget = minutes ?? 30;
   let left = budget;
   const blocks = [];
@@ -37,7 +40,13 @@ export function buildSession({ minutes, due, reefs = 0, target, step, listening 
     left -= 2;
   }
 
-  if (target?.type === 'unit' && step) {
+  // Le point de grammaire prioritaire passe avant l'unité : c'est le « pourquoi » qui manque le plus.
+  if (grammar) {
+    blocks.push({ kind: 'grammar', point: grammar, min: GRAMMAR_MIN });
+    left -= GRAMMAR_MIN;
+  }
+
+  if (target?.type === 'unit' && step && (!grammar || left >= 4)) {
     const start = STEPS.findIndex(s => s.id === step);
     for (let i = start; i < STEPS.length; i++) {
       const s = STEPS[i];

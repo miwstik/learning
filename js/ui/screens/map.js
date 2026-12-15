@@ -7,6 +7,7 @@ import * as C from '../../services/content.js';
 import { state, setCando } from '../../services/state.js';
 import { startExam } from '../flows.js';
 import { go } from '../router.js';
+import { pathSwitch } from './grammar.js';
 
 export function renderMap(view) {
   const cur = C.getCurriculum();
@@ -15,6 +16,7 @@ export function renderMap(view) {
   const doneUnits = cur.levels.reduce((a, l) => a + levelStats(cur, state.progress, l.id).done, 0);
   mount(view, html`
     <section class="page map">
+      ${pathSwitch('map')}
       <header class="screen-head">
         <h1 class="display">La Carte</h1>
         <p class="muted">${doneUnits} unités validées sur ${totalUnits} · de grand débutant à la maîtrise.</p>

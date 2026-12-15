@@ -8,7 +8,7 @@ import { shuffle } from '../../core/exercises.js';
 import { currentTarget } from '../../core/progress.js';
 import * as C from '../../services/content.js';
 import * as web from '../../services/web.js';
-import { state, saveWriting, addMinutes } from '../../services/state.js';
+import { state, saveWriting, addMinutes, recordError } from '../../services/state.js';
 import { dueCards, reefList, startReview, startReefs, startListening, startSpeaking, comprehensibleSentences } from '../flows.js';
 import { renderMatches } from './unit.js';
 
@@ -46,6 +46,7 @@ export function renderAtelier(view) {
   const reefs = reefList().length;
   const lv = reachedLevel();
   const tiles = [
+    ['why', 'key', 'Pourquoi ?', 'fais expliquer une phrase'],
     ['review', 'chest', 'Révisions', due ? `${plural(due, 'carte')} à revoir` : 'à jour : révision anticipée'],
     ['reefs', 'reef', 'Récifs', reefs ? `${plural(reefs, 'erreur')} à contourner` : 'aucune erreur en attente'],
     ['listen', 'ear', 'Dictées natives', 'phrases enregistrées par des natifs'],
@@ -74,6 +75,7 @@ export function renderAtelier(view) {
     speak: () => startSpeaking({ count: 6, done: back }),
     translate: () => translateDrill(back),
     pairs: () => pairsDrill(back),
+    why: () => whySheet(),
     write: () => writeSheet(lv),
     talk: () => talkSheet(lv),
     immersion: () => immersionSheet(lv),
@@ -100,6 +102,59 @@ function pairsDrill(back) {
     return { id: `pair:${a}/${b}`, t: 'mcq', instr: 'Quel mot entends-tu ?', q: null, audio: target, autoplay: true, opts, a: opts.indexOf(target) };
   });
   runPlayer({ title: 'Paires minimales', items, mode: 'free', onDone: back });
+}
+
+/** Applique la première suggestion de chaque erreur détectée. */
+function corrected(text, matches) {
+  let out = text;
+  for (const m of [...matches].sort((a, b) => b.offset - a.offset)) {
+    if (m.replacements[0] != null) out = out.slice(0, m.offset) + m.replacements[0] + out.slice(m.offset + m.length);
+  }
+  return out;
+}
+
+function whySheet() {
+  const variant = state.settings.accent === 'uk' ? 'en-GB' : 'en-US';
+  const s = sheet(html`
+    <h2 class="hand-title">Pourquoi ?</h2>
+    <p class="small">Écris une phrase (ou quelques-unes) dont tu veux comprendre la grammaire : une phrase dont tu doutes, ou une phrase « que tu sens juste » sans savoir l'expliquer.</p>
+    <textarea class="writing" rows="4" lang="en" spellcheck="false" placeholder="I live here since three years."></textarea>
+    <input class="field" type="text" placeholder="Ton doute (facultatif) : since ou for ? I did ou I have done ?">
+    <div class="row wrap">
+      <button class="btn" data-check>Vérifier</button>
+      <button class="btn ghost small" data-claude>${icon('copy')} Le pourquoi par Claude</button>
+    </div>
+    <div class="lt-out"></div>`, { wide: true });
+  const el = s.el;
+  const area = $('.writing', el);
+  const doubt = $('.field', el);
+  $('[data-check]', el).onclick = async () => {
+    const text = area.value.trim();
+    const out = $('.lt-out', el);
+    if (!text) return area.focus();
+    mount(out, html`<p class="muted">Vérification…</p>`);
+    try {
+      const matches = await web.grammarCheck(text, variant);
+      const grammarIssues = matches.filter(m => m.replacements.length);
+      mount(out, html`${renderMatches(text, matches)}
+        ${matches.length ? html`<p class="small">Version proposée : <b lang="en">${corrected(text, matches)}</b></p>` : ''}
+        <p class="small muted">LanguageTool signale les erreurs, mais n'explique pas toujours la logique et ne voit pas les tournures peu naturelles. Pour le vrai « pourquoi », demande à Claude.</p>`);
+      if (grammarIssues.length) {
+        // L'erreur devient un récif : il faudra retrouver la phrase correcte plus tard.
+        await recordError({
+          id: `why:${text.toLowerCase().replace(/\s+/g, ' ').slice(0, 80)}`, t: 'type', instr: 'Corrige cette phrase.',
+          q: text, a: [corrected(text, matches)], lang: 'en', why: grammarIssues.map(m => m.message).join(' '),
+        }, text);
+        toast('Phrase ajoutée à tes Récifs : tu la recorrigeras plus tard.');
+      }
+    } catch (e) { mount(out, html`<p class="warn small">${e.message}</p>`); }
+  };
+  $('[data-claude]', el).onclick = async () => {
+    const text = area.value.trim();
+    if (!text) return area.focus();
+    const ok = await web.askClaude(web.whyPrompt({ text, doubt: doubt.value.trim() }));
+    toast(ok ? 'Prompt copié : colle-le dans Claude.' : 'Copie impossible.');
+  };
 }
 
 function writeSheet(lv) {

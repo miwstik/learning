@@ -1,6 +1,6 @@
 // Service worker : l'application fonctionne entièrement hors ligne après la première visite.
 // La liste SHELL et VERSION sont générées par tools/build-sw.mjs.
-const VERSION = 'a6ed063c79';
+const VERSION = '8dea9d5707';
 const SHELL = [
   "./",
   "index.html",
@@ -10,6 +10,7 @@ const SHELL = [
   "js/core/check.js",
   "js/core/exercises.js",
   "js/core/fsrs.js",
+  "js/core/grammar.js",
   "js/core/progress.js",
   "js/core/session.js",
   "js/core/stats.js",
@@ -26,6 +27,7 @@ const SHELL = [
   "js/ui/router.js",
   "js/ui/screens/atelier.js",
   "js/ui/screens/chest.js",
+  "js/ui/screens/grammar.js",
   "js/ui/screens/journal.js",
   "js/ui/screens/map.js",
   "js/ui/screens/today.js",
@@ -46,6 +48,7 @@ const SHELL = [
   "data/units/a0.json",
   "data/units/a1.json",
   "data/units/index.json",
+  "data/grammar/points.json",
   "data/lexicon/wordlists.json",
   "data/lexicon/forms.json"
 ];

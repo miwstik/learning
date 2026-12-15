@@ -33,6 +33,10 @@ export function fromData(ex, unitId, i) {
       return { id, t: 'type', instr: ex.instr ?? 'Traduis en anglais.', q: ex.fr, a: ex.a, lang: 'en', why, hint: ex.hint ?? null };
     case 'tf':
       return { id, t: 'type', instr: ex.instr, q: ex.q, a: ex.a, lang: 'en', why, hint: ex.hint ?? null };
+    case 'why':
+      // Choisir la bonne phrase, puis la bonne raison (options et raisons : la bonne en premier
+      // dans les données, sauf indication contraire ; mélangées à l'affichage par prepareWhy).
+      return { id, t: 'why', instr: ex.instr ?? 'Choisis la phrase correcte, puis explique pourquoi.', q: ex.q ?? null, opts: ex.o, a: ex.a ?? 0, reasons: ex.r, r: ex.ra ?? 0, why };
     case 'order':
       return { id, t: 'order', instr: ex.instr ?? 'Remets les mots dans l’ordre.', fr: ex.fr ?? null, a: [].concat(ex.a), why };
     default:
@@ -151,6 +155,14 @@ export function levelExam(units, rng = Math.random) {
  * Exercice de révision pour une carte. Le format devient plus exigeant à mesure que le
  * souvenir se consolide : reconnaître → entendre → produire.
  */
+/** Mélange les phrases et les raisons d'un exercice « pourquoi » en suivant les bonnes réponses. */
+export function prepareWhy(it, rng = Math.random) {
+  if (it.t !== 'why') return it;
+  const o = shuffle(it.opts.map((x, k) => [x, k]), rng);
+  const r = shuffle(it.reasons.map((x, k) => [x, k]), rng);
+  return { ...it, opts: o.map(x => x[0]), a: o.findIndex(x => x[1] === it.a), reasons: r.map(x => x[0]), r: r.findIndex(x => x[1] === it.r) };
+}
+
 export function reviewExercise(card, item, rng = Math.random) {
   if (card.id.startsWith('v:')) {
     const v = item;
@@ -162,7 +174,7 @@ export function reviewExercise(card, item, rng = Math.random) {
   // Carte de grammaire : l'exercice rédigé lui-même.
   const ex = { ...item, ref: card.id, hint: null };
   if (ex.t === 'order') ex.tiles = tilesFor(ex.a[0], rng);
-  return ex;
+  return prepareWhy(ex, rng);
 }
 
 export const flipCard = v => ({ id: vocabId(v), t: 'flip', front: v.en, back: v.fr, ex: v.ex ?? null, exFr: v.exFr ?? null, audio: v.en, reveal: v });

@@ -17,7 +17,7 @@ fs.writeFileSync(path.join(ROOT, 'data/units/index.json'), JSON.stringify(levels
 // Les gros fichiers (phrases, phonétique) sont mis en cache à la première utilisation.
 const shell = ['index.html', 'manifest.webmanifest', ...walk('css'), ...walk('js'), ...walk('fonts'),
   'icons/icon.svg', 'icons/apple-touch-icon.png', 'icons/icon-192.png',
-  'data/curriculum.json', ...walk('data/units'), 'data/lexicon/wordlists.json', 'data/lexicon/forms.json']
+  'data/curriculum.json', ...walk('data/units'), 'data/grammar/points.json', 'data/lexicon/wordlists.json', 'data/lexicon/forms.json']
   .map(p => p.split(path.sep).join('/'));
 
 const hash = crypto.createHash('sha256');

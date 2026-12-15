@@ -13,17 +13,20 @@ import { state, tick, flushTime, reviewCard, recordError, recordReefSuccess } fr
  * @param {object} o
  * @param {string} o.title
  * @param {Array} o.items          exercices
- * @param {'learn'|'test'|'review'|'reefs'|'free'} o.mode
+ * @param {'learn'|'test'|'review'|'reefs'|'free'|'diag'} o.mode
  *        learn  : leçon (erreurs reposées, notes collectées pour créer les cartes)
  *        test   : épreuve (pas d'indice, pas de deuxième chance, score compté)
  *        review : révisions espacées (chaque réponse reprogramme la carte)
  *        reefs  : retravail des erreurs
  *        free   : pratique libre (rien n'est enregistré sauf les erreurs)
+ *        diag   : diagnostic (aucune correction affichée ; chaque réponse est transmise à onAnswer)
  * @param {(r: object) => void} [o.onDone]   appelé avec le résultat à la fermeture
  * @param {(r: object) => any} [o.summary]   contenu HTML additionnel du bilan
  * @param {string} [o.doneLabel]
+ * @param {(it: object, a: object) => any} [o.onAnswer]  diagnostic : { ok, conf, reasonOk } par question
+ * @param {boolean} [o.skipResult]  fermer directement à la fin, sans écran de bilan
  */
-export function runPlayer({ title, items, mode = 'learn', onDone, summary, doneLabel = 'Continuer' }) {
+export function runPlayer({ title, items, mode = 'learn', onDone, summary, doneLabel = 'Continuer', onAnswer, skipResult = false }) {
   const root = document.createElement('div');
   root.className = 'player';
   document.body.append(root);
@@ -124,6 +127,7 @@ export function runPlayer({ title, items, mode = 'learn', onDone, summary, doneL
         ${diff?.length && !ok ? html`<p class="diff">${diff.map(d => html`<span class="d-${d.k}">${d.k === 'bad' ? d.w : d.w}</span> `)}</p>` : ''}
         ${showExpected ? html`<p class="expected">Réponse : <b lang="en">${expected}</b></p>` : ''}
         ${note ? html`<p class="note">${note}</p>` : ''}
+        ${it.t === 'why' ? html`<p class="why"><b>Pourquoi :</b> ${rich(it.reasons[it.r])}</p>` : ''}
         ${it.why ? html`<p class="why">${rich(it.why)}</p>` : ''}
         ${it.after ? html`<p class="after">${it.after}</p>` : ''}
         ${it.reveal && !ok ? html`<p class="after">${it.reveal.en} = ${it.reveal.fr}</p>` : ''}
@@ -160,6 +164,7 @@ export function runPlayer({ title, items, mode = 'learn', onDone, summary, doneL
     flushTime();
     const score = total ? st.correct / total : 1;
     const result = { score, total, correct: st.correct, grades: st.grades, errors: st.errors, ms: Date.now() - st.started };
+    if (skipResult) return close(result);
     const extra = summary?.(result);
     const good = score >= 0.8;
     mount(root, html`
@@ -194,6 +199,63 @@ export function runPlayer({ title, items, mode = 'learn', onDone, summary, doneL
           $$('.choice', root)[it.a].classList.add('right');
           $$('.choice', root).forEach(x => x.disabled = true);
           grade(ok, { given: it.opts[k], expected: ok ? null : it.opts[it.a] });
+        });
+      },
+    },
+
+    why: {
+      body: it => html`
+        ${it.q ? html`<p class="question why-q">${gap(it.q)}</p>` : ''}
+        <div class="choices">${it.opts.map((o, k) => html`<button class="choice" data-k="${k}" lang="en">${o}</button>`)}</div>
+        <div class="why-step" aria-live="polite"></div>`,
+      bind: it => {
+        const diag = mode === 'diag';
+        const step = $('.why-step', root);
+        let picked = null, conf = null;
+        const askReason = () => {
+          const title = diag ? 'Pourquoi as-tu choisi cette phrase ?' : picked === it.a ? 'Juste ! Mais sais-tu pourquoi ?' : 'Ce n’est pas celle-ci : la bonne est en vert. Pourquoi est-elle correcte ?';
+          mount(step, html`<p class="why-title">${title}</p>
+            <div class="reasons">${it.reasons.map((r, k) => html`<button class="reason" data-r="${k}">${rich(r)}</button>`)}
+              <button class="reason dunno" data-r="-1">Je ne sais pas l'expliquer</button></div>`);
+          step.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+          $$('.reason', step).forEach(b => b.onclick = async () => {
+            if (st.answered) return;
+            const k = Number(b.dataset.r);
+            const ok = picked === it.a;
+            const reasonOk = k === it.r;
+            $$('.reason', step).forEach(x => x.disabled = true);
+            tick();
+            if (diag) {
+              st.answered = true;
+              b.classList.add('picked');
+              st.done++;
+              if (ok) st.correct++;
+              await onAnswer?.(it, { ok, conf, reasonOk });
+              return setTimeout(next, 180);
+            }
+            b.classList.add(reasonOk ? 'right' : 'wrong');
+            $$('.reason', step)[it.r]?.classList.add('right');
+            grade(ok && reasonOk, {
+              close: ok && !reasonOk, given: it.opts[picked], expected: ok ? null : it.opts[it.a],
+              note: ok && !reasonOk ? 'Bonne phrase, mais la raison compte autant : relis l’explication.' : null,
+            });
+          });
+        };
+        $$('.choice', root).forEach(b => b.onclick = () => {
+          if (picked != null) return;
+          picked = Number(b.dataset.k);
+          $$('.choice', root).forEach(x => x.disabled = true);
+          tick();
+          if (diag) {
+            b.classList.add('picked');
+            mount(step, html`<p class="why-title">Tu étais…</p>
+              <div class="row conf">${[['sure', 'Sûr'], ['unsure', 'Hésitant'], ['guess', 'Au hasard']].map(([v, l]) => html`<button class="btn ghost grow" data-conf="${v}">${l}</button>`)}</div>`);
+            $$('[data-conf]', step).forEach(c => c.onclick = () => { conf = c.dataset.conf; askReason(); });
+          } else {
+            b.classList.add(picked === it.a ? 'right' : 'wrong');
+            $$('.choice', root)[it.a].classList.add('right');
+            askReason();
+          }
         });
       },
     },
@@ -421,12 +483,13 @@ function dedupe(errors) {
 export function describe(it) {
   if (it.t === 'type') return it.q ?? (it.audio ? `« ${it.audio} » (dictée)` : '');
   if (it.t === 'mcq') return it.q ?? it.audio ?? '';
+  if (it.t === 'why') return it.q ?? 'Phrase correcte';
   if (it.t === 'order') return it.fr ?? 'Ordre des mots';
   if (it.t === 'match') return 'Associations';
   return it.text ?? it.front ?? '';
 }
 export function answerOf(it) {
-  if (it.t === 'mcq') return it.opts[it.a];
+  if (it.t === 'mcq' || it.t === 'why') return it.opts[it.a];
   if (it.t === 'type' || it.t === 'order') return [].concat(it.a)[0];
   if (it.t === 'match') return it.pairs.map(p => p.join(' = ')).join(', ');
   return it.text ?? it.back ?? '';

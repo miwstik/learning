@@ -79,8 +79,34 @@ export function itemForCard(cardId, custom = {}) {
     const ex = u?.exercises?.[Number(i)];
     return ex ? fromData(ex, unitId, Number(i)) : null;
   }
+  if (cardId.startsWith('w:')) {
+    const [, pointId, i] = cardId.split(':');
+    const { ref, ...item } = getPoint(pointId)?.drill?.[Number(i)] ?? {};
+    return item.t ? item : null;
+  }
   return null;
 }
+
+// ---------- Points de grammaire (parcours « Le pourquoi ») ----------
+let grammar = null;
+const pointsById = new Map();
+
+export async function loadGrammar() {
+  if (grammar) return grammar;
+  const data = await load('data/grammar/points.json');
+  grammar = data.points.map(p => ({
+    ...p,
+    diag: p.diag.map((ex, i) => ({ ...fromData(ex, `${p.id}@d`, i), point: p.id })),
+    drill: [...p.diag, ...p.drill].map((ex, i) => ({ ...fromData(ex, `${p.id}@w`, i), point: p.id, ref: whyId(p.id, i) })),
+  }));
+  for (const p of grammar) pointsById.set(p.id, p);
+  return grammar;
+}
+export const getGrammar = () => grammar ?? [];
+export const getPoint = id => pointsById.get(id) ?? null;
+export const whyId = (pointId, i) => `w:${pointId}:${i}`;
+/** Points de grammaire liés à une unité. */
+export const pointsForUnit = unitId => getGrammar().filter(p => (p.units ?? []).includes(unitId));
 
 /** Exercices rédigés d'une unité qui deviennent des cartes de grammaire. */
 export function grammarCards(unit) {

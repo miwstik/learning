@@ -29,9 +29,15 @@ const S = {
   custom: {},     // mots ajoutés par l'apprenant
   writings: [],   // textes écrits (atelier, tâches)
   cando: {},      // auto-évaluation des objectifs CECRL
+  grammar: emptyGrammar(), // diagnostic et parcours « Le pourquoi »
   started: 0,
 };
 export const state = S;
+
+function emptyGrammar() {
+  // answers : réponses du diagnostic par question ; points : { diag, trained: { best, last, tries } }
+  return { answers: {}, diagDone: 0, points: {} };
+}
 
 const listeners = new Set();
 export const subscribe = fn => (listeners.add(fn), () => listeners.delete(fn));
@@ -45,6 +51,7 @@ export async function loadState() {
   S.custom = kv.custom ?? {};
   S.writings = kv.writings ?? [];
   S.cando = kv.cando ?? {};
+  S.grammar = { ...emptyGrammar(), ...(kv.grammar ?? {}) };
   S.started = kv.started ?? Date.now();
   if (!kv.started) await db.put('kv', 'started', S.started);
   S.cards = cards;
@@ -192,20 +199,49 @@ export async function setCando(key, value) {
   emit();
 }
 
+// ---------- Parcours « Le pourquoi » ----------
+/** Enregistre une réponse du diagnostic (sauvegardée au fil de l'eau : on peut s'arrêter et reprendre). */
+export async function saveDiagAnswer(id, answer) {
+  S.grammar = { ...S.grammar, answers: { ...S.grammar.answers, [id]: answer } };
+  await saveKv('grammar');
+}
+/** Clôt le diagnostic : chaque point reçoit son profil. */
+export async function finishDiagnostic(byPoint) {
+  const points = { ...S.grammar.points };
+  for (const [id, status] of Object.entries(byPoint)) points[id] = { ...points[id], diag: status };
+  S.grammar = { ...S.grammar, points, diagDone: Date.now() };
+  await saveKv('grammar');
+  emit();
+}
+export async function resetDiagnostic() {
+  S.grammar = { ...S.grammar, answers: {}, diagDone: 0 };
+  await saveKv('grammar');
+  emit();
+}
+/** Résultat d'un entraînement sur un point de grammaire. */
+export async function recordPointTraining(pointId, score) {
+  const prev = S.grammar.points[pointId] ?? {};
+  const t = prev.trained ?? { best: 0, tries: 0 };
+  const trained = { best: Math.max(t.best, score), last: score, tries: t.tries + 1, at: Date.now() };
+  S.grammar = { ...S.grammar, points: { ...S.grammar.points, [pointId]: { ...prev, trained } } };
+  await saveKv('grammar');
+  emit();
+}
+
 // ---------- Sauvegarde / restauration ----------
 export async function exportData() {
   const log = await db.getAll('log');
   return {
     app: 'journal-de-bord', version: 1, exported: new Date().toISOString(),
     settings: S.settings, progress: S.progress, days: S.days, custom: S.custom, writings: S.writings,
-    cando: S.cando, started: S.started, cards: S.cards, errors: S.errors, log,
+    cando: S.cando, grammar: S.grammar, started: S.started, cards: S.cards, errors: S.errors, log,
   };
 }
 
 export async function importData(data) {
   if (data?.app !== 'journal-de-bord') throw new Error('Ce fichier n’est pas une sauvegarde du Journal de Bord.');
   for (const s of db.STORES) await db.clear(s);
-  for (const k of ['settings', 'progress', 'days', 'custom', 'writings', 'cando', 'started']) if (data[k] != null) await db.put('kv', k, data[k]);
+  for (const k of ['settings', 'progress', 'days', 'custom', 'writings', 'cando', 'grammar', 'started']) if (data[k] != null) await db.put('kv', k, data[k]);
   await db.putMany('cards', Object.entries(data.cards ?? {}));
   await db.putMany('errors', Object.entries(data.errors ?? {}));
   for (const e of data.log ?? []) await db.put('log', null, e);

@@ -614,3 +614,65 @@ body.in-player .toast { bottom: calc(110px + var(--safe-b)); }
   .display { font-size: 3rem; }
   .stats-grid { grid-template-columns: repeat(6, 1fr); }
 }
+
+/* ---------- Le pourquoi ---------- */
+.seg { display: flex; gap: 0; margin: calc(.6rem + var(--safe-t)) 0 .2rem; border: 1.5px solid var(--ink-3); border-radius: 999px; overflow: hidden; max-width: 420px; }
+.seg a { flex: 1; display: flex; align-items: center; justify-content: center; gap: .35em; min-height: 44px; font-family: var(--f-sc); color: var(--ink-2); text-decoration: none; font-size: .95rem; }
+.seg a.on { background: var(--ink); color: var(--paper); }
+.seg .ic { width: 1.1em; height: 1.1em; }
+
+.st { display: inline-block; font-family: var(--f-sc); font-size: .8rem; letter-spacing: .03em; padding: .05em .55em .15em; border-radius: 3px; border: 1px solid currentColor; white-space: nowrap; }
+.st-anchored { color: #fff; background: var(--red); border-color: var(--red); }
+.st-learn { color: var(--red); }
+.st-fragile { color: var(--gold); }
+.st-implicit { color: var(--blue); }
+.st-mastered { color: var(--green); }
+.st-none { color: var(--ink-3); }
+
+.profiles { list-style: none; padding: 0; margin: 0; }
+.profiles li { display: flex; flex-direction: column; gap: .15rem; padding: .45rem 0; border-bottom: 1px dashed var(--line); }
+.profiles li .st { align-self: flex-start; }
+
+.profile-bar { display: flex; gap: 2px; margin: .6rem 0 1rem; border-radius: 6px; overflow: hidden; }
+.profile-bar .pb { min-width: 52px; padding: .4rem .3rem; display: flex; flex-direction: column; align-items: center; text-align: center; line-height: 1.1; }
+.profile-bar b { font-family: var(--f-fell); font-size: 1.3rem; font-weight: 400; }
+.profile-bar small { font-family: var(--f-sc); font-size: .64rem; }
+.pb-anchored { background: var(--red); color: #fff; }
+.pb-learn { background: rgba(140, 36, 22, .16); color: var(--red); }
+.pb-fragile { background: rgba(154, 107, 20, .16); color: var(--gold); }
+.pb-implicit { background: rgba(31, 61, 92, .14); color: var(--blue); }
+.pb-mastered { background: rgba(61, 90, 38, .16); color: var(--green); }
+
+.next-point { display: flex; flex-direction: column; gap: .35rem; text-decoration: none; color: var(--ink); border-left: 4px solid var(--red); }
+.next-point b { font-family: var(--f-fell); font-size: 1.3rem; font-weight: 400; }
+.next-point .st { align-self: flex-start; }
+
+.why-group { margin-top: 1.2rem; }
+.group-title { font-size: 1rem; font-weight: 400; display: flex; align-items: center; gap: .5rem; margin: 0 0 .3rem; }
+.point-list { list-style: none; padding: 0; margin: 0; }
+.point-list a { display: flex; align-items: center; gap: .7rem; padding: .65rem .2rem; min-height: 52px; border-bottom: 1px dashed var(--line); color: var(--ink); text-decoration: none; }
+.point-list .lv { font-family: var(--f-sc); font-size: .8rem; color: var(--ink-3); border: 1px solid var(--line); border-radius: 3px; padding: 0 .35em; flex: none; }
+.point-list .pt { flex: 1; display: flex; flex-direction: column; line-height: 1.25; }
+.point-list .pt b { font-weight: 400; font-size: 1.05rem; }
+.point-list .pt small { color: var(--ink-3); font-size: .82rem; }
+.point-list .ic { color: var(--ink-3); flex: none; }
+
+.point-title { font-family: var(--f-fell); font-style: normal; font-size: 1.7rem; color: var(--ink); margin: .1em 0 .3em; line-height: 1.15; }
+.diag-card { border-left: 4px solid var(--blue); }
+
+/* Exercice « la phrase, puis la raison » */
+.question.why-q { font-family: var(--f-body); font-style: italic; color: var(--ink-2); }
+.why-step { margin-top: 1rem; }
+.why-title { font-family: var(--f-sc); color: var(--ink-2); margin: 0 0 .5rem; letter-spacing: .02em; }
+.reasons { display: flex; flex-direction: column; gap: .5rem; }
+.reason {
+  min-height: 48px; padding: .55rem .85rem; border: 1px solid var(--ink-3); border-radius: 8px; background: var(--card);
+  font: inherit; font-size: 1rem; color: var(--ink); text-align: left; cursor: pointer; line-height: 1.35;
+}
+.reason.dunno { border-style: dashed; background: transparent; color: var(--ink-2); font-style: italic; }
+.reason.right { border-color: var(--green); background: rgba(61, 90, 38, .14); }
+.reason.wrong { border-color: var(--red); background: rgba(140, 36, 22, .1); }
+.reason.picked, .choice.picked { border-color: var(--ink); background: rgba(74, 48, 18, .12); box-shadow: inset 0 0 0 1px var(--ink); }
+.reason:disabled { cursor: default; }
+.row.conf .btn { min-height: 48px; }
+.point .paper-card .btn { width: 100%; margin-top: .5rem; }

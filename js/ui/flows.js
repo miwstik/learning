@@ -4,11 +4,12 @@
 import { html, toast } from './dom.js';
 import { runPlayer } from './player.js';
 import { completeStep, completeExam, unitProgress, UNIT_PASS, EXAM_PASS, STEPS } from '../core/progress.js';
-import { reviewExercise, practiceSet, unitTest, levelExam, vocabDrill, vocabId, dictation, speakEx, shuffle } from '../core/exercises.js';
+import { reviewExercise, practiceSet, unitTest, levelExam, vocabDrill, vocabId, dictation, speakEx, shuffle, prepareWhy, tilesFor } from '../core/exercises.js';
+import { diagnosticReport } from '../core/grammar.js';
 import { tokenize } from '../core/text.js';
 import { endOfDay } from '../core/stats.js';
 import * as C from '../services/content.js';
-import { state, setProgress, addCards } from '../services/state.js';
+import { state, setProgress, addCards, saveDiagAnswer, finishDiagnostic, recordPointTraining } from '../services/state.js';
 
 // ---------- Séance du jour (en mémoire, réinitialisée chaque jour) ----------
 export const session = { day: null, blocks: [], done: new Set() };
@@ -76,6 +77,58 @@ export function runUnitSeries(unitId, stepId, done) {
     });
   }
   throw new Error(`Étape non jouable : ${stepId}`);
+}
+
+// ---------- Parcours « Le pourquoi » ----------
+const LEVEL_ORDER = ['a0', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+
+/** Questions du diagnostic pas encore répondues : du plus simple au plus avancé, mélangées par niveau. */
+export function pendingDiagnostic() {
+  const answered = state.grammar.answers;
+  const pts = C.getGrammar();
+  return LEVEL_ORDER.flatMap(lv => shuffle(pts.filter(p => p.level === lv).flatMap(p => p.diag)))
+    .filter(it => !answered[it.id]);
+}
+export const diagnosticSize = () => C.getGrammar().reduce((a, p) => a + p.diag.length, 0);
+
+/** Lance (ou reprend) le diagnostic. Les réponses sont enregistrées une par une. */
+export function startDiagnostic(done) {
+  const items = pendingDiagnostic().map(it => prepareWhy(it));
+  const finish = async () => {
+    const report = diagnosticReport(C.getGrammar(), state.grammar.answers);
+    await finishDiagnostic(report.byPoint);
+  };
+  if (!items.length) return finish().then(() => done?.(true));
+  return runPlayer({
+    title: 'Diagnostic', items, mode: 'diag', skipResult: true,
+    onAnswer: (it, a) => saveDiagAnswer(it.id, { point: it.point, ...a }),
+    onDone: async r => {
+      if (!pendingDiagnostic().length) await finish();
+      done?.(!!r);
+    },
+  });
+}
+
+/** Entraînement sur un point : la phrase, puis la raison ; production en anglais. */
+export function startPointDrill(pointId, done) {
+  const p = C.getPoint(pointId);
+  const items = p.drill.map(it => it.t === 'order' ? { ...it, tiles: tilesFor(it.a[0]) } : prepareWhy(it));
+  return runPlayer({
+    title: p.title, items, mode: 'learn', doneLabel: 'Retour au point',
+    summary: r => r.score >= 0.8
+      ? html`<p class="center stamp good">Point maîtrisé</p><p class="center">Ces questions reviendront dans tes révisions pour que la règle tienne dans le temps.</p>`
+      : html`<p class="center stamp bad">Pas encore</p><p class="center">Relis la logique et le piège, puis recommence : il faut 80 %, phrase <b>et</b> raison justes.</p>`,
+    onDone: async r => {
+      if (r) {
+        await recordPointTraining(pointId, r.score);
+        // Toutes les questions du point entrent dans les révisions (une ratée revient dès demain).
+        const ids = p.drill.map(it => it.ref);
+        await addCards(ids, Object.fromEntries(ids.map(id => [id, Math.max(2, r.grades[id] ?? 3)])), { point: pointId });
+        markBlock({ kind: 'grammar', point: pointId });
+      }
+      done?.(r);
+    },
+  });
 }
 
 // ---------- Révisions espacées ----------

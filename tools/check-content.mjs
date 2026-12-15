@@ -65,6 +65,38 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json') && f !== 'in
   }
 }
 console.log(`Unités rédigées : ${written}/${ids.length}`);
+
+// ---------- Points de grammaire (parcours « Le pourquoi ») ----------
+const gpath = path.join(ROOT, 'data/grammar/points.json');
+if (fs.existsSync(gpath)) {
+  const LEVELS = new Set(cur.levels.map(l => l.id));
+  const { points } = JSON.parse(fs.readFileSync(gpath, 'utf8'));
+  const seenP = new Set();
+  for (const p of points) {
+    const where = `grammaire ${p.id}`;
+    if (seenP.has(p.id)) err(where, 'identifiant en double');
+    seenP.add(p.id);
+    if (!LEVELS.has(p.level)) err(where, `niveau inconnu ${p.level}`);
+    for (const k of ['title', 'cat', 'logic', 'image', 'french']) if (!p[k]) err(where, `champ manquant : ${k}`);
+    for (const u of p.units ?? []) if (!known.has(u)) err(where, `unité inconnue ${u}`);
+    if ((p.diag ?? []).length !== 2) err(where, 'il faut 2 questions de diagnostic');
+    [...(p.diag ?? []).map((x, i) => [x, `diag ${i}`]), ...(p.drill ?? []).map((x, i) => [x, `drill ${i}`])].forEach(([ex, label]) => {
+      try {
+        const e = fromData(ex, p.id, 0);
+        if (e.t === 'why') {
+          if (e.opts.length < 2 || new Set(e.opts).size !== e.opts.length) err(where, `${label} : options invalides`);
+          if (!(e.reasons?.length >= 2) || new Set(e.reasons).size !== e.reasons.length) err(where, `${label} : raisons invalides`);
+          if (!(e.a >= 0 && e.a < e.opts.length) || !(e.r >= 0 && e.r < e.reasons.length)) err(where, `${label} : index hors limites`);
+        }
+        if (e.t === 'type') for (const a of e.a) if (!check(a, e.a).ok) err(where, `${label} : réponse « ${a} » refusée par le vérificateur`);
+        if (label.startsWith('diag') && e.t !== 'why') err(where, `${label} : le diagnostic n'utilise que des questions « pourquoi »`);
+      } catch (x) { err(where, `${label} : ${x.message}`); }
+    });
+    const text = JSON.stringify(p);
+    if (((text.match(/\*\*/g) ?? []).length) % 2) err(where, 'gras ** non fermé');
+  }
+  console.log(`Points de grammaire : ${points.length}`);
+}
 warn.forEach(w => console.log('  ⚠', w));
 if (errors.length) { errors.forEach(e => console.log('  ✗', e)); process.exit(1); }
 console.log('Contenu cohérent ✓');

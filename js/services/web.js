@@ -90,3 +90,30 @@ ${words.length ? `Vocabulaire à réutiliser : ${words.join(', ')}.\n` : ''}Règ
 - Après 10 échanges, fais un bilan en français : mes erreurs récurrentes, 3 expressions à retenir, et une note sur 10.
 Commence la conversation.`;
 }
+
+/** Prompt « pourquoi » : faire expliquer une ou plusieurs phrases, ou un doute entre deux formulations. */
+export function whyPrompt({ text, doubt = '' }) {
+  return `Tu es mon professeur d'anglais. Je suis francophone : je me fais comprendre en anglais, mais je veux comprendre POURQUOI une phrase est juste ou fausse, pour pouvoir me corriger seul.
+Voici ce que j'ai écrit ou voulu dire :
+"""
+${text}
+"""
+${doubt ? `Mon doute : ${doubt}\n` : ''}Pour chaque phrase :
+1. Est-elle correcte ? Est-elle naturelle pour un natif ? Donne la version corrigée ou plus naturelle.
+2. Nomme la règle en jeu et explique sa LOGIQUE en une ou deux phrases (le sens que l'anglais exprime), avec une image mentale simple.
+3. Explique pourquoi un francophone a tendance à se tromper ici (comparaison précise avec le français).
+4. Si plusieurs formulations sont possibles, explique la différence de sens ou de registre entre elles.
+5. Donne 2 phrases d'exemple de plus, et une mini-question pour vérifier que j'ai compris (sans la réponse).
+Réponds en français, exemples en anglais. Indique les différences britannique / américain quand il y en a.`;
+}
+
+/** Prompt d'approfondissement d'un point de grammaire. */
+export function pointPrompt(point) {
+  return `Tu es mon professeur d'anglais. Je suis francophone et je travaille ce point : « ${point.title} ».
+Ce que j'ai compris de la logique : ${point.logic.replace(/\*\*/g, '')}
+1. Confirme ou nuance cette logique en 3 phrases maximum.
+2. Donne-moi 6 paires de phrases qui s'opposent (une correcte, une fautive ou de sens différent) et explique en une ligne ce qui change à chaque fois.
+3. Signale 2 cas limites ou exceptions qu'un apprenant de niveau B1-B2 rencontre vraiment.
+4. Termine par 5 phrases à compléter ou corriger moi-même ; attends mes réponses avant de corriger, puis explique chaque erreur par la logique.
+Réponds en français, exemples en anglais.`;
+}

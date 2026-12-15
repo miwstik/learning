@@ -1,0 +1,3342 @@
+{
+ "points": [
+  {
+   "id": "be-states",
+   "level": "a1",
+   "cat": "Les bases",
+   "title": "Be pour l'âge, la faim, avoir raison",
+   "units": [
+    "a0-04",
+    "a1-01"
+   ],
+   "logic": "L'anglais décrit ces états comme des **qualités du sujet** : on **est** affamé, on **est** dans l'erreur, on **est** âgé de 30 ans. Il n'y a rien à « avoir ».",
+   "image": "Pense à un adjectif collé à la personne : I'm hungry = je suis affamé.",
+   "french": "Le français dit « avoir faim, avoir 30 ans, avoir raison, avoir froid ». Traduit mot à mot, ça donne *I have hunger*, *I have 30 years* : incompréhensible ou très bizarre.",
+   "examples": [
+    [
+     "I'm thirty.",
+     "J'ai trente ans."
+    ],
+    [
+     "Are you hungry?",
+     "Tu as faim ?"
+    ],
+    [
+     "You're right, I'm wrong.",
+     "Tu as raison, j'ai tort."
+    ],
+    [
+     "I'm cold.",
+     "J'ai froid."
+    ],
+    [
+     "Don't be afraid.",
+     "N'aie pas peur."
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "J'ai 35 ans.",
+     "o": [
+      "I'm 35.",
+      "I have 35 years.",
+      "I have 35."
+     ],
+     "r": [
+      "L'âge est un état du sujet : on l'exprime avec be.",
+      "On utilise have pour tout ce qu'on possède, y compris les années.",
+      "Il faut toujours ajouter « years old »."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Tu as raison.",
+     "o": [
+      "You're right.",
+      "You have right.",
+      "You have reason."
+     ],
+     "r": [
+      "« Avoir raison » se dit avec be + adjectif : be right.",
+      "Reason veut dire raison, donc have reason est correct.",
+      "Right est un nom, il faut have."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "J'ai peur des chiens.",
+     "o": [
+      "I'm afraid of dogs.",
+      "I have fear of dogs.",
+      "I have afraid of dogs."
+     ],
+     "r": [
+      "Afraid est un adjectif : on l'utilise avec be.",
+      "Fear est plus naturel que afraid à l'oral.",
+      "Afraid se construit toujours avec have."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Il a froid.",
+     "o": [
+      "He's cold.",
+      "He has cold.",
+      "He has a cold."
+     ],
+     "r": [
+      "Une sensation passagère se dit avec be + adjectif ; « have a cold » veut dire « être enrhumé ».",
+      "Cold est un nom, donc il faut have.",
+      "Les deux premières phrases veulent dire la même chose."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Quel âge as-tu ?",
+     "a": [
+      "How old are you?"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Nous avons faim et soif.",
+     "a": [
+      "We're hungry and thirsty.",
+      "We are hungry and thirsty."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pres-s",
+   "level": "a1",
+   "cat": "Les bases",
+   "title": "Le -s de la 3e personne",
+   "units": [
+    "a1-03"
+   ],
+   "logic": "Au présent simple, **he, she, it** (et tout sujet singulier) prennent un **-s**. C'est le seul accord du présent anglais, donc il saute aux oreilles quand il manque.",
+   "image": "Un seul sujet, un seul -s : she work**s**, my boss want**s**, it rain**s**.",
+   "french": "En français, « il travaille » et « ils travaillent » se prononcent pareil : ton oreille n'a pas l'habitude d'entendre l'accord. En anglais, l'oublier sonne aussi faux que « il mangent ».",
+   "examples": [
+    [
+     "She works in London.",
+     "Elle travaille à Londres."
+    ],
+    [
+     "My brother lives in Spain.",
+     "Mon frère vit en Espagne."
+    ],
+    [
+     "The shop opens at nine.",
+     "Le magasin ouvre à 9 h."
+    ],
+    [
+     "Everybody knows him.",
+     "Tout le monde le connaît."
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Mon patron veut un rapport.",
+     "o": [
+      "My boss wants a report.",
+      "My boss want a report.",
+      "My boss is wanting a report."
+     ],
+     "r": [
+      "Sujet singulier (= he) au présent simple : le verbe prend -s.",
+      "Want est irrégulier et ne prend jamais de -s.",
+      "Want se met au présent continu quand c'est maintenant."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Tout le monde aime ce film.",
+     "o": [
+      "Everybody likes this film.",
+      "Everybody like this film.",
+      "Everybody are liking this film."
+     ],
+     "r": [
+      "Everybody est grammaticalement singulier, comme he : verbe en -s.",
+      "Everybody désigne plusieurs personnes, donc pluriel sans -s.",
+      "Like se conjugue toujours en -ing avec everybody."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Elle n'aime pas le café.",
+     "o": [
+      "She doesn't like coffee.",
+      "She doesn't likes coffee.",
+      "She don't like coffee."
+     ],
+     "r": [
+      "Le -s passe sur l'auxiliaire (does) : le verbe reste à la base.",
+      "Il faut deux -s : un sur does, un sur like.",
+      "Don't s'utilise avec toutes les personnes."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Le train part à 8 h.",
+     "o": [
+      "The train leaves at 8.",
+      "The train leave at 8.",
+      "The train is leave at 8."
+     ],
+     "r": [
+      "The train = it : -s au présent simple.",
+      "Les horaires n'ont pas d'accord en anglais.",
+      "Il faut be devant le verbe pour un horaire."
+     ]
+    },
+    {
+     "t": "cloze",
+     "instr": "Mets le verbe au présent simple.",
+     "q": "My sister ___ (watch) a lot of series.",
+     "a": [
+      "watches"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il ne parle pas espagnol.",
+     "a": [
+      "He doesn't speak Spanish.",
+      "He does not speak Spanish."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "do-aux",
+   "level": "a1",
+   "cat": "Les bases",
+   "title": "Do : l'auxiliaire des questions et des négations",
+   "units": [
+    "a1-04",
+    "a1-15"
+   ],
+   "logic": "Un verbe ordinaire ne peut pas former seul une question ni une négation : il lui faut un **auxiliaire**. Au présent et au passé simples, cet auxiliaire est **do / does / did**, et le verbe revient à la **base**.",
+   "image": "Do est un porteur : il prend le temps et la personne (does, did) à la place du verbe, qui se repose à la base.",
+   "french": "En français, on inverse ou on ajoute « ne… pas » directement sur le verbe : « Tu parles ? », « Je ne sais pas ». Calqué, ça donne *You speak English?* ou *I know not*, qui sonnent faux ou archaïques.",
+   "examples": [
+    [
+     "Do you speak English?",
+     "Tu parles anglais ?"
+    ],
+    [
+     "Where does she work?",
+     "Où travaille-t-elle ?"
+    ],
+    [
+     "I don't know.",
+     "Je ne sais pas."
+    ],
+    [
+     "Did you see it? – No, I didn't.",
+     "Tu l'as vu ? – Non."
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Où habite ton frère ?",
+     "o": [
+      "Where does your brother live?",
+      "Where lives your brother?",
+      "Where your brother lives?"
+     ],
+     "r": [
+      "Une question au présent simple se forme avec does + sujet + verbe à la base.",
+      "On inverse le verbe et le sujet, comme en français.",
+      "L'ordre ne change pas, c'est l'intonation qui fait la question."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Je ne l'ai pas vu hier.",
+     "o": [
+      "I didn't see him yesterday.",
+      "I didn't saw him yesterday.",
+      "I saw not him yesterday."
+     ],
+     "r": [
+      "Did porte le passé : le verbe revient à la base.",
+      "Il faut marquer le passé deux fois, sur did et sur le verbe.",
+      "En anglais, not se place après le verbe."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Qu'est-ce que tu as dit ?",
+     "o": [
+      "What did you say?",
+      "What you said?",
+      "What did you said?"
+     ],
+     "r": [
+      "Question au passé simple : did + sujet + base.",
+      "L'intonation suffit pour une question au passé.",
+      "Il faut garder le prétérit après did."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Tu es fatigué ?",
+     "o": [
+      "Are you tired?",
+      "Do you are tired?",
+      "Do you be tired?"
+     ],
+     "r": [
+      "Be est lui-même un auxiliaire : il s'inverse seul, sans do.",
+      "Tous les verbes ont besoin de do pour une question.",
+      "Do s'utilise seulement avec les adjectifs."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Tu travailles le samedi ?",
+     "a": [
+      "Do you work on Saturdays?",
+      "Do you work on Saturday?",
+      "Do you work Saturdays?"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Elle n'a pas compris.",
+     "a": [
+      "She didn't understand.",
+      "She did not understand."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "simple-cont",
+   "level": "a1",
+   "cat": "Les temps",
+   "title": "Présent simple ou présent continu ?",
+   "units": [
+    "a1-02",
+    "a1-11"
+   ],
+   "logic": "Le **simple** présente un fait **stable** : habitude, vérité, situation permanente. Le **continu** (be + -ing) montre une action **en cours**, **temporaire** ou en train d'évoluer.",
+   "image": "Le simple est une photo de ta vie ; le continu est une vidéo de cet instant (ou de cette période).",
+   "french": "Le français n'a qu'un présent : « je travaille » couvre les deux. L'anglais t'oblige à choisir un point de vue. Autre piège : les verbes d'état (know, want, like, understand, need) refusent presque toujours le continu.",
+   "examples": [
+    [
+     "I work in a bank.",
+     "fait stable"
+    ],
+    [
+     "I'm working from home this week.",
+     "temporaire"
+    ],
+    [
+     "Water boils at 100°C.",
+     "vérité générale"
+    ],
+    [
+     "Look, it's snowing!",
+     "en ce moment"
+    ],
+    [
+     "I know what you mean.",
+     "verbe d'état, jamais *I'm knowing*"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "(Au téléphone) – Désolé, je ne peux pas parler, je conduis.",
+     "o": [
+      "Sorry, I can't talk, I'm driving.",
+      "Sorry, I can't talk, I drive.",
+      "Sorry, I can't talk, I'm drive."
+     ],
+     "r": [
+      "L'action est en cours au moment où l'on parle : présent continu.",
+      "Le présent simple suffit puisque le français dit « je conduis ».",
+      "Drive est un verbe d'état, il ne prend pas -ing."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Je comprends ce que tu veux dire.",
+     "o": [
+      "I understand what you mean.",
+      "I'm understanding what you mean.",
+      "I'm understand what you mean."
+     ],
+     "r": [
+      "Understand est un verbe d'état (pensée) : il reste au présent simple.",
+      "C'est vrai maintenant, donc il faut le continu.",
+      "Les deux premières sont correctes et équivalentes."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "D'habitude je prends le bus, mais cette semaine je prends le vélo.",
+     "o": [
+      "I usually take the bus, but this week I'm cycling.",
+      "I'm usually taking the bus, but this week I cycle.",
+      "I usually take the bus, but this week I cycle."
+     ],
+     "r": [
+      "Habitude → simple ; situation temporaire (this week) → continu.",
+      "Usually impose le continu.",
+      "Les deux actions sont des habitudes, donc deux présents simples."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Qu'est-ce que tu fais (dans la vie) ?",
+     "o": [
+      "What do you do?",
+      "What are you doing?",
+      "What are you do?"
+     ],
+     "r": [
+      "On demande une situation stable (le métier) : présent simple.",
+      "What are you doing? est la question normale pour le métier.",
+      "On utilise toujours le continu dans les questions."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Elle est en train de cuisiner.",
+     "a": [
+      "She's cooking.",
+      "She is cooking."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "J'ai besoin d'aide.",
+     "a": [
+      "I need help.",
+      "I need some help."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "articles",
+   "level": "a1",
+   "cat": "Les bases",
+   "title": "Les articles : a, the ou rien",
+   "units": [
+    "a0-06",
+    "a1-03",
+    "a1-06"
+   ],
+   "logic": "**The** = une chose **précise**, que l'auditeur peut identifier. **Rien** = la chose **en général** (pluriels et indénombrables). **A / an** = une chose parmi d'autres, et **obligatoire** devant un métier au singulier.",
+   "image": "Demande-toi : « lequel ? » Si l'auditeur peut répondre, c'est the. Si c'est « en général », pas d'article.",
+   "french": "Le français met « le, la, les » aussi pour les généralités : « J'aime **le** fromage », « **La** vie est belle ». L'anglais n'en met pas : I love cheese, Life is beautiful. À l'inverse, « Il est ingénieur » n'a pas d'article en français, mais l'anglais l'exige : He's **an** engineer.",
+   "examples": [
+    [
+     "I love cheese.",
+     "le fromage en général"
+    ],
+    [
+     "The cheese is in the fridge.",
+     "ce fromage-là"
+    ],
+    [
+     "Life is short.",
+     "la vie en général"
+    ],
+    [
+     "She's a doctor.",
+     "métier : a obligatoire"
+    ],
+    [
+     "an hour, a university",
+     "an devant un son voyelle"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Les chats sont indépendants.",
+     "o": [
+      "Cats are independent.",
+      "The cats are independent.",
+      "The cats is independent."
+     ],
+     "r": [
+      "On parle des chats en général : pas d'article.",
+      "En anglais comme en français, les généralités prennent the.",
+      "Cats sans article signifie « des chats », donc ce serait faux."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Ma sœur est avocate.",
+     "o": [
+      "My sister is a lawyer.",
+      "My sister is lawyer.",
+      "My sister is the lawyer."
+     ],
+     "r": [
+      "Un métier au singulier prend toujours a / an en anglais.",
+      "Comme en français, on ne met pas d'article devant un métier.",
+      "The est nécessaire car on parle d'une personne précise."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "La musique m'aide à me concentrer.",
+     "o": [
+      "Music helps me concentrate.",
+      "The music helps me concentrate.",
+      "A music helps me concentrate."
+     ],
+     "r": [
+      "La musique en général, indénombrable : pas d'article.",
+      "On garde the comme en français.",
+      "Music est dénombrable, il faut a."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Il attend depuis une heure.",
+     "o": [
+      "He's been waiting for an hour.",
+      "He's been waiting for a hour.",
+      "He's been waiting for one hours."
+     ],
+     "r": [
+      "Le h de hour est muet : on entend une voyelle, donc an.",
+      "A devant toute consonne écrite, y compris h.",
+      "On utilise one pour les durées."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Le temps, c'est de l'argent.",
+     "a": [
+      "Time is money."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il est ingénieur.",
+     "a": [
+      "He's an engineer.",
+      "He is an engineer."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "countable",
+   "level": "a1",
+   "cat": "Les bases",
+   "title": "Dénombrable ou indénombrable",
+   "units": [
+    "a1-06"
+   ],
+   "logic": "Un **indénombrable** est une masse qu'on ne compte pas directement : il n'a **ni pluriel ni a/an**, et se combine avec **much, a little, some**. Pour compter, on passe par une unité : **a piece of** advice, **a slice of** bread.",
+   "image": "Si tu ne peux pas mettre « deux » devant, c'est une masse : deux eaux ? deux conseils(-masse) ? → indénombrable.",
+   "french": "Certains noms sont comptables en français mais pas en anglais : informations, conseils, nouvelles, meubles, bagages, devoirs, progrès, travail. *Informations*, *advices*, *furnitures* sont des fautes typiques de francophones.",
+   "examples": [
+    [
+     "Can you give me some advice?",
+     "des conseils"
+    ],
+    [
+     "That's a good piece of advice.",
+     "un conseil"
+    ],
+    [
+     "I need more information.",
+     "plus d'informations"
+    ],
+    [
+     "How much luggage do you have?",
+     "combien de bagages"
+    ],
+    [
+     "The news is good.",
+     "news est singulier"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Merci pour les informations.",
+     "o": [
+      "Thanks for the information.",
+      "Thanks for the informations.",
+      "Thanks for an information."
+     ],
+     "r": [
+      "Information est indénombrable : pas de -s, pas de a.",
+      "On met un -s car il y en a plusieurs.",
+      "Les deux premières sont correctes."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Combien d'argent as-tu ?",
+     "o": [
+      "How much money do you have?",
+      "How many money do you have?",
+      "How many moneys do you have?"
+     ],
+     "r": [
+      "Money est indénombrable : how much.",
+      "Money se compte (des euros), donc how many.",
+      "Much et many sont interchangeables."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Elle m'a donné un bon conseil.",
+     "o": [
+      "She gave me a good piece of advice.",
+      "She gave me a good advice.",
+      "She gave me good advices."
+     ],
+     "r": [
+      "Advice est indénombrable : pour un seul conseil, a piece of advice.",
+      "Advice se comporte comme en français.",
+      "Il faut le pluriel car c'est un nom abstrait."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "On a fait beaucoup de progrès.",
+     "o": [
+      "We've made a lot of progress.",
+      "We've made a lot of progresses.",
+      "We've made many progress."
+     ],
+     "r": [
+      "Progress est indénombrable : a lot of, sans -s.",
+      "Many s'utilise avec tous les noms abstraits.",
+      "Progress prend -s au pluriel comme en français."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je n'ai pas beaucoup de temps.",
+     "a": [
+      "I don't have much time.",
+      "I haven't got much time.",
+      "I don't have a lot of time."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Les nouvelles sont mauvaises.",
+     "a": [
+      "The news is bad."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "possessives",
+   "level": "a1",
+   "cat": "Les bases",
+   "title": "His ou her, et le 's",
+   "units": [
+    "a1-01",
+    "a1-12"
+   ],
+   "logic": "Le possessif s'accorde avec le **possesseur**, jamais avec l'objet : **his** = à lui, **her** = à elle, **their** = à eux. Pour « le X de quelqu'un », on met le possesseur **devant** avec **'s** : Tom's car.",
+   "image": "Pointe du doigt le propriétaire : homme → his, femme → her. L'objet ne compte pas.",
+   "french": "« Sa mère » ne dit pas si la mère est celle d'un homme ou d'une femme ; le français accorde « son/sa » avec l'objet. Les francophones disent donc *Paul and her mother*. Et « la voiture de Tom » se calque en *the car of Tom*, qui sonne très étrange.",
+   "examples": [
+    [
+     "Paul loves his mother.",
+     "sa mère (à lui)"
+    ],
+    [
+     "Anna loves her father.",
+     "son père (à elle)"
+    ],
+    [
+     "Tom's car",
+     "la voiture de Tom"
+    ],
+    [
+     "my parents' house",
+     "la maison de mes parents"
+    ],
+    [
+     "a friend of mine",
+     "un de mes amis"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Marc appelle sa mère tous les jours.",
+     "o": [
+      "Marc calls his mother every day.",
+      "Marc calls her mother every day.",
+      "Marc calls the mother of him every day."
+     ],
+     "r": [
+      "Le possessif dépend du possesseur (Marc, un homme) : his.",
+      "Mother est féminin, donc her.",
+      "On évite les possessifs avec la famille."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "C'est la voiture de ma sœur.",
+     "o": [
+      "It's my sister's car.",
+      "It's the car of my sister.",
+      "It's my sister car."
+     ],
+     "r": [
+      "Pour une personne qui possède, on utilise possesseur + 's + objet.",
+      "The car of my sister est la forme normale.",
+      "On colle simplement les deux noms."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Les enfants ont rangé leur chambre.",
+     "o": [
+      "The children tidied their room.",
+      "The children tidied his room.",
+      "The children tidied theirs room."
+     ],
+     "r": [
+      "Plusieurs possesseurs : their.",
+      "Chaque enfant a sa chambre, donc his.",
+      "Theirs s'utilise devant un nom."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "C'est un ami à moi.",
+     "o": [
+      "He's a friend of mine.",
+      "He's a friend of me.",
+      "He's a my friend."
+     ],
+     "r": [
+      "La tournure fixe est a friend of + pronom possessif (mine, yours…).",
+      "Après of, on met le pronom complément (me).",
+      "On met deux déterminants pour insister."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Julie et son mari habitent à Lyon.",
+     "a": [
+      "Julie and her husband live in Lyon."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "la maison de mes parents",
+     "a": [
+      "my parents' house"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "word-order",
+   "level": "a1",
+   "cat": "Les bases",
+   "title": "L'ordre des mots",
+   "units": [
+    "a0-07",
+    "a1-05"
+   ],
+   "logic": "L'anglais suit un ordre fixe : **sujet + verbe + complément**, et on ne glisse rien entre le verbe et son complément. L'adjectif va **avant** le nom. Les adverbes de fréquence vont **avant** le verbe (mais après be).",
+   "image": "Verbe et complément sont aimantés : rien ne passe entre les deux. I speak English **well**, pas *I speak well English*.",
+   "french": "Le français place volontiers l'adverbe juste après le verbe : « Je parle **bien** anglais », « Je bois **souvent** du café ». En anglais, ça casse le bloc verbe + complément.",
+   "examples": [
+    [
+     "I speak English very well.",
+     "Je parle très bien anglais."
+    ],
+    [
+     "I often drink coffee.",
+     "Je bois souvent du café."
+    ],
+    [
+     "She's always late.",
+     "Elle est toujours en retard."
+    ],
+    [
+     "a big black car",
+     "une grosse voiture noire"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Il parle très bien français.",
+     "o": [
+      "He speaks French very well.",
+      "He speaks very well French.",
+      "He very well speaks French."
+     ],
+     "r": [
+      "On ne sépare pas le verbe de son complément : l'adverbe va à la fin.",
+      "L'adverbe se place juste après le verbe, comme en français.",
+      "Well se place toujours avant le verbe."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Je bois souvent du thé.",
+     "o": [
+      "I often drink tea.",
+      "I drink often tea.",
+      "Often I drink the tea."
+     ],
+     "r": [
+      "Les adverbes de fréquence se placent avant le verbe principal.",
+      "Ils se placent après le verbe, comme en français.",
+      "Ils se placent toujours en début de phrase."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Nous sommes rarement à la maison.",
+     "o": [
+      "We're rarely at home.",
+      "We rarely are at home.",
+      "We're at home rarely."
+     ],
+     "r": [
+      "Avec be, l'adverbe de fréquence se place après le verbe.",
+      "L'adverbe va toujours avant le verbe, même be.",
+      "Rarely doit terminer la phrase."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "J'aime beaucoup ce film.",
+     "o": [
+      "I really like this film.",
+      "I like very much this film.",
+      "I like a lot this film."
+     ],
+     "r": [
+      "On ne sépare pas like de son complément : I like this film very much, ou I really like this film.",
+      "Very much se place juste après like.",
+      "A lot se met entre le verbe et le complément."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Elle conduit toujours prudemment.",
+     "a": [
+      "She always drives carefully."
+     ]
+    },
+    {
+     "t": "order",
+     "a": "They have a beautiful old house.",
+     "fr": "Ils ont une belle vieille maison."
+    }
+   ]
+  },
+  {
+   "id": "prep-time",
+   "level": "a1",
+   "cat": "Les prépositions",
+   "title": "In, on, at pour le temps",
+   "units": [
+    "a1-02",
+    "a1-05",
+    "a1-13"
+   ],
+   "logic": "Du plus précis au plus large : **at** pour un point (une heure, night, the weekend en UK), **on** pour un jour (une date, Monday), **in** pour une période (mois, année, saison, the morning).",
+   "image": "Un entonnoir : at = un point, on = un jour sur le calendrier, in = un espace de temps qui contient le reste.",
+   "french": "Le français dit « à 8 h », « le lundi », « en mai », « le matin » : trois logiques différentes. Les pièges : *in Monday*, *at the morning*, *in the night*. Et devant next / last / every / this, pas de préposition : next Monday.",
+   "examples": [
+    [
+     "at 7 o'clock, at night, at Christmas",
+     "un point"
+    ],
+    [
+     "on Monday, on 3 May, on my birthday",
+     "un jour"
+    ],
+    [
+     "in May, in 2020, in the morning, in summer",
+     "une période"
+    ],
+    [
+     "next week, last Friday, every day",
+     "pas de préposition"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "On se voit lundi.",
+     "o": [
+      "See you on Monday.",
+      "See you in Monday.",
+      "See you at Monday."
+     ],
+     "r": [
+      "Un jour précis du calendrier : on.",
+      "In s'utilise pour les jours de la semaine.",
+      "At s'utilise pour tous les moments."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Il est parti la semaine dernière.",
+     "o": [
+      "He left last week.",
+      "He left in the last week.",
+      "He left on last week."
+     ],
+     "r": [
+      "Devant last, next, this, every : pas de préposition.",
+      "Une semaine est une période, donc in the.",
+      "On s'utilise avec last."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Je travaille la nuit.",
+     "o": [
+      "I work at night.",
+      "I work in the night.",
+      "I work on the night."
+     ],
+     "r": [
+      "Night est traité comme un point : at night (expression fixe).",
+      "La nuit est une période, donc in the night.",
+      "On s'utilise pour les moments de la journée."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Je suis né en 1995, le 4 avril.",
+     "o": [
+      "I was born in 1995, on 4 April.",
+      "I was born on 1995, in 4 April.",
+      "I was born at 1995, at 4 April."
+     ],
+     "r": [
+      "L'année est une période (in), la date est un jour (on).",
+      "On pour l'année, in pour la date.",
+      "At pour toutes les dates."
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "The meeting is ___ Friday morning.",
+     "a": [
+      "on"
+     ],
+     "why": "Un jour précis (même avec morning) : **on**."
+    },
+    {
+     "t": "tr",
+     "fr": "Il fait froid le matin.",
+     "a": [
+      "It's cold in the morning.",
+      "It is cold in the morning."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comparatives",
+   "level": "a1",
+   "cat": "Les bases",
+   "title": "Comparatifs et superlatifs",
+   "units": [
+    "a1-17"
+   ],
+   "logic": "Adjectif court (1 syllabe, ou 2 en -y) : **-er / the -est**. Adjectif long : **more / the most**. On ne cumule jamais les deux. « Que » se dit **than**, et « du monde / de la ville » se dit **in** the world / in the city.",
+   "image": "Les mots courts acceptent un petit suffixe ; les mots longs prennent un mot devant.",
+   "french": "Le français utilise « plus » pour tout, d'où *more big* ou *more bigger*. « Que » se traduit par réflexe *that* ou *as* au lieu de than. Et « le plus grand **du** monde » donne *of the world*.",
+   "examples": [
+    [
+     "cheaper, the cheapest",
+     "court"
+    ],
+    [
+     "easier, the easiest",
+     "2 syllabes en -y"
+    ],
+    [
+     "more expensive, the most expensive",
+     "long"
+    ],
+    [
+     "better, the best / worse, the worst",
+     "irréguliers"
+    ],
+    [
+     "the tallest building in the world",
+     "in, pas of"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Londres est plus chère que Paris.",
+     "o": [
+      "London is more expensive than Paris.",
+      "London is expensiver than Paris.",
+      "London is more expensive that Paris."
+     ],
+     "r": [
+      "Adjectif long → more ; « que » d'une comparaison = than.",
+      "Tous les adjectifs prennent -er ; that = que.",
+      "More et than sont corrects, mais that aussi."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "C'est le meilleur restaurant de la ville.",
+     "o": [
+      "It's the best restaurant in town.",
+      "It's the better restaurant of the town.",
+      "It's the most good restaurant in town."
+     ],
+     "r": [
+      "Good est irrégulier (better, the best), et on dit in town / in the world.",
+      "Superlatif de good = the better ; « de » = of.",
+      "Good est court mais prend most car c'est un superlatif."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Mon frère est plus grand que moi.",
+     "o": [
+      "My brother is taller than me.",
+      "My brother is more tall than me.",
+      "My brother is more taller than me."
+     ],
+     "r": [
+      "Tall est court : -er, et jamais more en plus.",
+      "More s'utilise avec les personnes.",
+      "On peut mettre more et -er pour insister."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Ce n'est pas aussi facile que ça en a l'air.",
+     "o": [
+      "It isn't as easy as it looks.",
+      "It isn't so easy than it looks.",
+      "It isn't as easy than it looks."
+     ],
+     "r": [
+      "Égalité : as + adjectif + as (than est réservé à « plus/moins … que »).",
+      "On mélange so et than à la négative.",
+      "As … than est la forme normale."
+     ]
+    },
+    {
+     "t": "cloze",
+     "instr": "Comparatif de bad.",
+     "q": "Today is ___ than yesterday.",
+     "a": [
+      "worse"
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "C'est la plus belle plage du monde.",
+     "a": [
+      "It's the most beautiful beach in the world.",
+      "It is the most beautiful beach in the world."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "future",
+   "level": "a1",
+   "cat": "Les temps",
+   "title": "Going to, will ou présent continu ?",
+   "units": [
+    "a1-16"
+   ],
+   "logic": "**Going to** : intention déjà décidée, ou prédiction fondée sur un indice visible. **Will** : décision prise **sur le moment**, promesse, offre, prévision générale. **Présent continu** : rendez-vous organisé (date, billet, agenda).",
+   "image": "Going to = c'est dans ma tête depuis un moment. Will = ça me vient maintenant. Présent continu = c'est dans mon agenda.",
+   "french": "Le français mélange futur proche et futur simple assez librement. En anglais, le choix change le sens : « Je vais t'aider » dit spontanément est **I'll help you**, pas *I'm going to help you* (qui sonne comme un plan préparé à l'avance).",
+   "examples": [
+    [
+     "I'm going to study medicine.",
+     "intention"
+    ],
+    [
+     "Look at the clouds, it's going to rain.",
+     "indice visible"
+    ],
+    [
+     "The phone's ringing. – I'll get it!",
+     "décision immédiate"
+    ],
+    [
+     "I'll call you tomorrow, I promise.",
+     "promesse"
+    ],
+    [
+     "I'm meeting Tom at 6.",
+     "rendez-vous fixé"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "(Quelqu'un porte des sacs lourds) – Attends, je vais t'aider !",
+     "o": [
+      "Wait, I'll help you!",
+      "Wait, I'm going to help you!",
+      "Wait, I help you!"
+     ],
+     "r": [
+      "Décision prise sur le moment : will.",
+      "Futur proche en français → going to en anglais.",
+      "Le présent simple exprime le futur immédiat."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Regarde ce ciel ! Il va pleuvoir.",
+     "o": [
+      "Look at the sky! It's going to rain.",
+      "Look at the sky! It will raining.",
+      "Look at the sky! It rains."
+     ],
+     "r": [
+      "Prédiction appuyée sur un indice présent : going to.",
+      "Will + -ing pour une action imminente.",
+      "Le présent simple suffit pour la météo."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "On a décidé : on va déménager à Bordeaux.",
+     "o": [
+      "We've decided: we're going to move to Bordeaux.",
+      "We've decided: we'll move to Bordeaux.",
+      "We've decided: we move to Bordeaux."
+     ],
+     "r": [
+      "Intention déjà décidée : going to.",
+      "Will exprime toujours une décision.",
+      "Le présent simple suffit pour les projets."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Je vois le dentiste demain à 10 h.",
+     "o": [
+      "I'm seeing the dentist tomorrow at 10.",
+      "I see the dentist tomorrow at 10.",
+      "I'll see the dentist tomorrow at 10 probably."
+     ],
+     "r": [
+      "Rendez-vous organisé avec une heure fixée : présent continu.",
+      "Présent simple pour les rendez-vous personnels.",
+      "Will est obligatoire avec tomorrow."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je te promets que je t'appellerai.",
+     "a": [
+      "I promise I'll call you.",
+      "I promise I will call you.",
+      "I promise that I'll call you."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Qu'est-ce que tu vas faire ce week-end ?",
+     "a": [
+      "What are you going to do this weekend?",
+      "What are you doing this weekend?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "modals",
+   "level": "a1",
+   "cat": "Les modaux",
+   "title": "Can, must, should : les modaux",
+   "units": [
+    "a1-10"
+   ],
+   "logic": "Les modaux (can, could, must, should, will, would, may, might) sont des **auxiliaires** : jamais de -s, jamais de **to** après, et ils forment seuls leurs questions et négations (sans do).",
+   "image": "Un modal est un panneau posé devant le verbe nu : can + swim, must + go. Le verbe ne bouge plus.",
+   "french": "« Je dois partir » donne par réflexe *I must to go* ; « elle peut » donne *she cans*. Et la question *Do you can…?* vient du réflexe de mettre do partout.",
+   "examples": [
+    [
+     "She can swim.",
+     "pas de -s, pas de to"
+    ],
+    [
+     "You should see a doctor.",
+     "conseil"
+    ],
+    [
+     "Can I come in?",
+     "question sans do"
+    ],
+    [
+     "You mustn't smoke here.",
+     "interdiction"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Elle sait jouer du piano.",
+     "o": [
+      "She can play the piano.",
+      "She cans play the piano.",
+      "She can to play the piano."
+     ],
+     "r": [
+      "Can est un modal : invariable, suivi du verbe sans to.",
+      "Can prend -s à la 3e personne comme les autres verbes.",
+      "Tous les verbes qui en suivent un autre prennent to."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Tu devrais te reposer.",
+     "o": [
+      "You should rest.",
+      "You should to rest.",
+      "You should resting."
+     ],
+     "r": [
+      "Should est un modal : verbe à la base, sans to.",
+      "Should se construit comme want (want to).",
+      "Après un modal, on met -ing."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Tu peux m'aider ?",
+     "o": [
+      "Can you help me?",
+      "Do you can help me?",
+      "You can help me?"
+     ],
+     "r": [
+      "Un modal forme seul sa question en s'inversant avec le sujet.",
+      "Il faut do pour toutes les questions.",
+      "L'ordre ne change jamais."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Il doit travailler ce soir.",
+     "o": [
+      "He has to work tonight.",
+      "He must to work tonight.",
+      "He musts work tonight."
+     ],
+     "r": [
+      "Obligation (souvent extérieure) : have to + base ; must ne prend ni to ni -s.",
+      "Must est suivi de to comme have.",
+      "Must s'accorde à la 3e personne."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je ne peux pas venir demain.",
+     "a": [
+      "I can't come tomorrow.",
+      "I cannot come tomorrow."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Tu ne devrais pas fumer.",
+     "a": [
+      "You shouldn't smoke.",
+      "You should not smoke."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pp-past",
+   "level": "a2",
+   "cat": "Les temps",
+   "title": "Present perfect ou prétérit ?",
+   "units": [],
+   "logic": "Le **prétérit** (I did) raconte un fait **terminé**, situé dans un passé **coupé du présent** (yesterday, in 2010, when I was a child). Le **present perfect** (I have done) relie le passé à **maintenant** : un résultat actuel, une expérience de vie, une période pas encore finie (today, this week, ever, never, yet, already, just).",
+   "image": "Prétérit = une photo dans un vieil album, datée. Present perfect = une flèche qui part du passé et touche aujourd'hui.",
+   "french": "Le passé composé français couvre les deux : « J'ai perdu mes clés » / « J'ai vu ce film en 2010 ». Le piège n°1 : utiliser le present perfect avec un moment passé précis (*I have seen him yesterday*), ou le prétérit pour une expérience (*Did you ever go to London?* est américain et familier, mais Have you ever been… est la forme standard).",
+   "examples": [
+    [
+     "I've lost my keys.",
+     "je ne les ai toujours pas"
+    ],
+    [
+     "I lost my keys yesterday.",
+     "moment passé précis"
+    ],
+    [
+     "Have you ever been to Japan?",
+     "expérience de vie"
+    ],
+    [
+     "I've already eaten.",
+     "résultat : je n'ai plus faim"
+    ],
+    [
+     "She worked there for 5 years.",
+     "c'est fini, elle n'y est plus"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Je l'ai vu hier.",
+     "o": [
+      "I saw him yesterday.",
+      "I've seen him yesterday.",
+      "I've saw him yesterday."
+     ],
+     "r": [
+      "Yesterday situe l'action dans un passé terminé : prétérit.",
+      "Passé composé français = present perfect anglais.",
+      "Les deux premières sont correctes."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Tu es déjà allé aux États-Unis ?",
+     "o": [
+      "Have you ever been to the US?",
+      "Did you ever go to the US?",
+      "Were you ever in the US?"
+     ],
+     "r": [
+      "Expérience de vie, sans date précise : present perfect avec ever.",
+      "Toute action passée se met au prétérit.",
+      "Be se met au prétérit pour les voyages."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Oh non, j'ai oublié mon téléphone ! (je ne l'ai pas)",
+     "o": [
+      "Oh no, I've forgotten my phone!",
+      "Oh no, I forget my phone!",
+      "Oh no, I've forgot my phone!"
+     ],
+     "r": [
+      "Le résultat compte maintenant (pas de téléphone) : present perfect, avec le participe forgotten.",
+      "Le prétérit s'utilise pour toute action terminée.",
+      "Have + prétérit forme le present perfect."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Shakespeare a écrit 37 pièces.",
+     "o": [
+      "Shakespeare wrote 37 plays.",
+      "Shakespeare has written 37 plays.",
+      "Shakespeare has wrote 37 plays."
+     ],
+     "r": [
+      "Sa vie est terminée : plus de lien avec le présent, donc prétérit.",
+      "Les œuvres existent encore, donc present perfect.",
+      "On utilise has + prétérit pour les faits historiques."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je n'ai pas encore fini.",
+     "a": [
+      "I haven't finished yet.",
+      "I have not finished yet."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Nous sommes allés à Rome en 2019.",
+     "a": [
+      "We went to Rome in 2019."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "for-since",
+   "level": "a2",
+   "cat": "Les temps",
+   "title": "Depuis : for, since et le present perfect",
+   "units": [],
+   "logic": "Une action **commencée dans le passé et qui dure encore** se met au **present perfect** (simple ou continu), jamais au présent. **For** + durée (for 3 years), **since** + point de départ (since 2020, since Monday).",
+   "image": "Une ligne qui part d'un point (since) et s'étire sur une longueur (for) jusqu'à aujourd'hui.",
+   "french": "« J'habite ici depuis 3 ans » est au présent en français. Calqué : *I live here since 3 years* : deux erreurs d'un coup, le temps et la préposition. C'est l'une des fautes les plus reconnaissables des francophones.",
+   "examples": [
+    [
+     "I've lived here for three years.",
+     "durée"
+    ],
+    [
+     "I've lived here since 2021.",
+     "point de départ"
+    ],
+    [
+     "How long have you known her?",
+     "question de durée"
+    ],
+    [
+     "She's been working all day.",
+     "action continue"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "J'habite à Paris depuis cinq ans.",
+     "o": [
+      "I've lived in Paris for five years.",
+      "I live in Paris since five years.",
+      "I'm living in Paris since five years."
+     ],
+     "r": [
+      "Ça dure encore depuis le passé : present perfect ; durée → for.",
+      "Le présent suffit puisque c'est toujours vrai ; depuis = since.",
+      "Présent continu, car l'action continue."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Je le connais depuis l'école.",
+     "o": [
+      "I've known him since school.",
+      "I know him since school.",
+      "I've known him for school."
+     ],
+     "r": [
+      "Present perfect pour ce qui dure jusqu'à maintenant ; point de départ → since.",
+      "Know est un verbe d'état, donc présent simple.",
+      "For s'utilise avec un événement."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Depuis combien de temps apprends-tu l'anglais ?",
+     "o": [
+      "How long have you been learning English?",
+      "Since when do you learn English?",
+      "How long do you learn English?"
+     ],
+     "r": [
+      "Action commencée dans le passé et toujours en cours : present perfect continu.",
+      "Since when + présent est la question normale.",
+      "Le présent simple suffit pour une durée."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Il pleut depuis ce matin.",
+     "o": [
+      "It's been raining since this morning.",
+      "It rains since this morning.",
+      "It's raining for this morning."
+     ],
+     "r": [
+      "Ça continue depuis un point de départ : present perfect continu + since.",
+      "Présent simple + since, comme en français.",
+      "Présent continu + for."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Elle travaille ici depuis deux mois.",
+     "a": [
+      "She's worked here for two months.",
+      "She has worked here for two months.",
+      "She's been working here for two months.",
+      "She has been working here for two months."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je ne l'ai pas vu depuis lundi.",
+     "a": [
+      "I haven't seen him since Monday.",
+      "I have not seen him since Monday."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "past-cont",
+   "level": "a2",
+   "cat": "Les temps",
+   "title": "Prétérit simple ou continu ?",
+   "units": [],
+   "logic": "Le **prétérit continu** (was/were + -ing) décrit une action **en cours** à un moment du passé : c'est le décor. Le **prétérit simple** raconte les **événements** qui se produisent, souvent en interrompant ce décor.",
+   "image": "Le continu est le film qui tourne en fond ; le simple est l'événement qui surgit à l'écran.",
+   "french": "C'est exactement l'imparfait (décor, action en cours) face au passé composé ou passé simple (événement). Mais attention : l'imparfait d'**habitude** (« je jouais au foot le mercredi ») ne se traduit pas par le continu, mais par used to ou le prétérit simple.",
+   "examples": [
+    [
+     "I was cooking when he called.",
+     "décor + événement"
+    ],
+    [
+     "While we were walking, it started to rain.",
+     "while + continu"
+    ],
+    [
+     "At 8 p.m. I was watching TV.",
+     "en cours à un moment précis"
+    ],
+    [
+     "When I was young, I played football every Wednesday.",
+     "habitude : simple"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Je prenais ma douche quand le téléphone a sonné.",
+     "o": [
+      "I was having a shower when the phone rang.",
+      "I had a shower when the phone was ringing.",
+      "I was having a shower when the phone was ringing."
+     ],
+     "r": [
+      "Action en cours (décor) au continu, événement qui l'interrompt au simple.",
+      "Le premier verbe raconte l'événement, le second le décor.",
+      "Deux actions passées en même temps : deux continus."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Quand j'étais petit, j'allais à la plage tous les étés.",
+     "o": [
+      "When I was little, I went to the beach every summer.",
+      "When I was little, I was going to the beach every summer.",
+      "When I was being little, I was going to the beach every summer."
+     ],
+     "r": [
+      "Une habitude passée se dit au prétérit simple (ou used to), pas au continu.",
+      "L'imparfait français se traduit toujours par le continu.",
+      "Be se met au continu pour l'enfance."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Que faisais-tu hier à 20 h ?",
+     "o": [
+      "What were you doing at 8 p.m. yesterday?",
+      "What did you do at 8 p.m. yesterday?",
+      "What did you doing at 8 p.m. yesterday?"
+     ],
+     "r": [
+      "Action en cours à un moment précis du passé : prétérit continu.",
+      "Le prétérit simple est obligatoire avec une heure.",
+      "Did + -ing forme le passé continu."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Il est tombé pendant qu'il courait.",
+     "o": [
+      "He fell while he was running.",
+      "He was falling while he ran.",
+      "He fell while he ran."
+     ],
+     "r": [
+      "While introduit le décor (continu) ; la chute est l'événement (simple).",
+      "La chute dure, donc continu.",
+      "Deux prétérits simples, car tout est fini."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il neigeait quand nous sommes arrivés.",
+     "a": [
+      "It was snowing when we arrived."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je dormais quand tu as appelé.",
+     "a": [
+      "I was sleeping when you called.",
+      "I was asleep when you called."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gerund-inf",
+   "level": "a2",
+   "cat": "Les constructions",
+   "title": "Verbe + -ing ou verbe + to ?",
+   "units": [
+    "a1-04"
+   ],
+   "logic": "Le verbe qui suit dépend du **premier verbe**. Tendance utile : **to** regarde vers l'**avenir**, un but, une intention (want to, decide to, hope to, plan to). **-ing** désigne l'**activité elle-même**, souvent déjà vécue (enjoy, finish, avoid, mind, suggest). Après une **préposition**, toujours -ing.",
+   "image": "to = une flèche vers ce qu'on vise ; -ing = l'action qu'on vit ou qu'on a vécue.",
+   "french": "Le français met l'infinitif partout : « J'aime nager, j'ai fini de manger, je pense à partir ». D'où *I enjoy to swim*, *I finished to eat*, *I think about to leave*. Retiens aussi : après look forward to, be used to, l'élément **to** est une préposition, donc -ing.",
+   "examples": [
+    [
+     "I want to learn.",
+     "visée"
+    ],
+    [
+     "I enjoy learning.",
+     "activité"
+    ],
+    [
+     "She stopped smoking.",
+     "elle a arrêté de fumer"
+    ],
+    [
+     "She stopped to smoke.",
+     "elle s'est arrêtée pour fumer"
+    ],
+    [
+     "I'm looking forward to seeing you.",
+     "to préposition"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "J'ai fini de travailler à 18 h.",
+     "o": [
+      "I finished working at 6 p.m.",
+      "I finished to work at 6 p.m.",
+      "I finished work to at 6 p.m."
+     ],
+     "r": [
+      "Finish est suivi de -ing : l'activité qu'on termine.",
+      "Comme en français, « de » + infinitif = to.",
+      "Finish peut être suivi de to ou -ing indifféremment."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "J'ai hâte de te voir.",
+     "o": [
+      "I'm looking forward to seeing you.",
+      "I'm looking forward to see you.",
+      "I look forward see you."
+     ],
+     "r": [
+      "Dans look forward to, to est une préposition : elle est suivie de -ing.",
+      "To est toujours suivi de la base verbale.",
+      "On supprime to à l'oral."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Elle a décidé de quitter son travail.",
+     "o": [
+      "She decided to quit her job.",
+      "She decided quitting her job.",
+      "She decided for quit her job."
+     ],
+     "r": [
+      "Decide regarde vers l'avenir : to + base.",
+      "Decide est suivi de -ing comme enjoy.",
+      "Decide se construit avec for."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Ça te dérange d'attendre ?",
+     "o": [
+      "Do you mind waiting?",
+      "Do you mind to wait?",
+      "Do you mind wait?"
+     ],
+     "r": [
+      "Mind est toujours suivi de -ing.",
+      "Mind exprime un futur, donc to.",
+      "Les modaux sont suivis de la base, et mind en est un."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il a arrêté de fumer.",
+     "a": [
+      "He stopped smoking.",
+      "He's stopped smoking.",
+      "He has stopped smoking.",
+      "He gave up smoking.",
+      "He quit smoking."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je veux apprendre à cuisiner.",
+     "a": [
+      "I want to learn to cook.",
+      "I want to learn how to cook."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "obligation",
+   "level": "a2",
+   "cat": "Les modaux",
+   "title": "Must, have to, mustn't, don't have to",
+   "units": [],
+   "logic": "À l'affirmatif, **must** et **have to** expriment l'obligation (must = souvent l'avis de celui qui parle, have to = une règle extérieure). Au négatif, ils divergent totalement : **mustn't** = interdiction, **don't have to** = absence d'obligation.",
+   "image": "mustn't = feu rouge. don't have to = feu orange clignotant : tu peux, mais rien ne t'oblige.",
+   "french": "« Tu ne dois pas » (interdit) et « tu n'es pas obligé » sont bien distincts en français. Le piège : traduire « tu n'as pas besoin de » par *you mustn't*, qui veut dire « c'est interdit » !",
+   "examples": [
+    [
+     "You must wear a seatbelt.",
+     "obligation"
+    ],
+    [
+     "I have to get up at 6 for work.",
+     "contrainte extérieure"
+    ],
+    [
+     "You mustn't touch that.",
+     "interdiction"
+    ],
+    [
+     "You don't have to come.",
+     "pas obligé"
+    ],
+    [
+     "You don't need to pay.",
+     "pas besoin"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Tu n'es pas obligé de répondre maintenant.",
+     "o": [
+      "You don't have to answer now.",
+      "You mustn't answer now.",
+      "You must not to answer now."
+     ],
+     "r": [
+      "Absence d'obligation : don't have to.",
+      "Mustn't est la négation de must, donc « pas obligé ».",
+      "Must not to est la forme écrite."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Il est interdit de fumer ici.",
+     "o": [
+      "You mustn't smoke here.",
+      "You don't have to smoke here.",
+      "You haven't to smoke here."
+     ],
+     "r": [
+      "Interdiction : mustn't.",
+      "Don't have to exprime l'interdiction.",
+      "Haven't to est la négation britannique de must."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Hier, j'ai dû travailler tard.",
+     "o": [
+      "Yesterday I had to work late.",
+      "Yesterday I must work late.",
+      "Yesterday I musted work late."
+     ],
+     "r": [
+      "Must n'a pas de passé : on utilise had to.",
+      "Must reste identique au passé.",
+      "Must prend -ed au passé."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Le week-end, je n'ai pas besoin de me lever tôt.",
+     "o": [
+      "At the weekend, I don't have to get up early.",
+      "At the weekend, I mustn't get up early.",
+      "At the weekend, I don't must get up early."
+     ],
+     "r": [
+      "Pas d'obligation : don't have to.",
+      "Mustn't = pas besoin.",
+      "Don't must est la négation de must."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Vous ne devez pas courir dans les couloirs.",
+     "a": [
+      "You mustn't run in the corridors.",
+      "You must not run in the corridors.",
+      "You mustn't run in the hallways.",
+      "You must not run in the hallways."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Elle doit porter des lunettes pour conduire.",
+     "a": [
+      "She has to wear glasses to drive.",
+      "She must wear glasses to drive.",
+      "She has to wear glasses for driving."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "first-cond",
+   "level": "a2",
+   "cat": "Les constructions",
+   "title": "If et when : jamais de will derrière",
+   "units": [],
+   "logic": "Après **if, when, as soon as, before, after, until** (quand ils parlent du futur), on utilise le **présent**, pas will. Le will va dans l'autre partie de la phrase : If it rains, we'll stay home.",
+   "image": "La condition est posée au présent comme une hypothèse ; seule la conséquence est projetée dans le futur.",
+   "french": "Le français met le futur après « quand » : « Quand je **serai** à Londres, je t'appellerai ». Calqué : *When I will be in London*, une faute très typique. Avec « si », le français utilise déjà le présent : là, l'intuition est bonne.",
+   "examples": [
+    [
+     "If it rains, we'll stay home.",
+     "si + présent"
+    ],
+    [
+     "When I get home, I'll call you.",
+     "quand + présent"
+    ],
+    [
+     "I'll wait until you're ready.",
+     "until + présent"
+    ],
+    [
+     "As soon as she arrives, we'll start.",
+     "dès que + présent"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Quand j'arriverai, je t'enverrai un message.",
+     "o": [
+      "When I arrive, I'll text you.",
+      "When I'll arrive, I'll text you.",
+      "When I will arrive, I text you."
+     ],
+     "r": [
+      "Après when (futur), présent ; will seulement dans la conséquence.",
+      "Le futur français se traduit par will dans les deux parties.",
+      "Will va dans la partie avec when, pas dans l'autre."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "S'il fait beau demain, on ira à la plage.",
+     "o": [
+      "If it's sunny tomorrow, we'll go to the beach.",
+      "If it will be sunny tomorrow, we'll go to the beach.",
+      "If it's sunny tomorrow, we go to the beach."
+     ],
+     "r": [
+      "If + présent pour la condition, will pour la conséquence future.",
+      "Tomorrow impose will dans la condition.",
+      "Il faut le présent dans les deux parties."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Je t'attendrai jusqu'à ce que tu reviennes.",
+     "o": [
+      "I'll wait until you come back.",
+      "I'll wait until you'll come back.",
+      "I wait until you will come back."
+     ],
+     "r": [
+      "Until parlant du futur → présent.",
+      "Until est suivi de will.",
+      "Le présent va dans la principale."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Dès qu'il aura fini, il partira.",
+     "o": [
+      "As soon as he's finished, he'll leave.",
+      "As soon as he'll have finished, he'll leave.",
+      "As soon as he will finish, he leaves."
+     ],
+     "r": [
+      "Après as soon as : présent (ou present perfect pour l'antériorité), pas will.",
+      "Le futur antérieur français se traduit par will have.",
+      "Will va après as soon as."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Si tu as besoin d'aide, appelle-moi.",
+     "a": [
+      "If you need help, call me.",
+      "If you need any help, call me.",
+      "If you need help, give me a call."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Quand je serai riche, j'achèterai une maison.",
+     "a": [
+      "When I'm rich, I'll buy a house.",
+      "When I am rich, I will buy a house.",
+      "When I'm rich, I will buy a house."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relatives",
+   "level": "a2",
+   "cat": "Les constructions",
+   "title": "Who, which, that : les relatifs",
+   "units": [],
+   "logic": "**Who** pour une personne, **which** pour une chose, **that** pour les deux (dans une relative qui définit). Quand le relatif est **complément** (pas sujet), on peut le supprimer : the film (that) I saw. **What** = « ce que », jamais « que » après un nom.",
+   "image": "Si un sujet suit le relatif (the man **I** met), le relatif peut disparaître. S'il n'y en a pas (the man **who** called), il est indispensable.",
+   "french": "« Que » et « qui » se répartissent selon la fonction en français, alors que l'anglais choisit selon personne / chose. Pièges : *the book what I read*, et le **ce que** traduit par *that* : What I need is time (et pas *That I need…*).",
+   "examples": [
+    [
+     "The woman who called you is my boss.",
+     "personne, sujet"
+    ],
+    [
+     "The car (that) I bought is red.",
+     "chose, complément : that facultatif"
+    ],
+    [
+     "What I want is a holiday.",
+     "ce que"
+    ],
+    [
+     "The city where I was born.",
+     "lieu"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Le livre que tu m'as prêté est génial.",
+     "o": [
+      "The book you lent me is great.",
+      "The book what you lent me is great.",
+      "The book who you lent me is great."
+     ],
+     "r": [
+      "Relatif complément : that/which facultatif ; what ne suit jamais un nom.",
+      "What traduit « que » après un nom.",
+      "Who s'utilise pour tous les antécédents."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Ce que je préfère, c'est le week-end.",
+     "o": [
+      "What I like best is the weekend.",
+      "That I like best is the weekend.",
+      "Which I like best is the weekend."
+     ],
+     "r": [
+      "« Ce que » (sans nom avant) se dit what.",
+      "« Ce que » se dit that.",
+      "Which remplace « ce que » en début de phrase."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "C'est la personne qui m'a aidé.",
+     "o": [
+      "That's the person who helped me.",
+      "That's the person helped me.",
+      "That's the person which helped me."
+     ],
+     "r": [
+      "Relatif sujet (aucun sujet derrière) : obligatoire, et who pour une personne.",
+      "On peut toujours supprimer le relatif.",
+      "Which s'utilise pour les personnes."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "La ville où j'habite est petite.",
+     "o": [
+      "The town where I live is small.",
+      "The town where I live in is small.",
+      "The town which I live is small."
+     ],
+     "r": [
+      "Where pour un lieu (ou which/that … in, mais pas les deux).",
+      "Il faut where et in ensemble.",
+      "Which remplace where sans préposition."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "C'est l'homme que j'ai rencontré hier.",
+     "a": [
+      "That's the man I met yesterday.",
+      "That's the man who I met yesterday.",
+      "That's the man that I met yesterday.",
+      "That is the man I met yesterday.",
+      "That's the man whom I met yesterday."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je ne comprends pas ce que tu dis.",
+     "a": [
+      "I don't understand what you're saying.",
+      "I don't understand what you are saying.",
+      "I don't understand what you say."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "say-make",
+   "level": "a2",
+   "cat": "Les constructions",
+   "title": "Say ou tell, make ou do",
+   "units": [],
+   "logic": "**Tell** a toujours un **destinataire** juste après (tell **someone**) ; **say** n'en a pas (say something, say **to** someone). **Make** = créer, produire, fabriquer un résultat ; **do** = accomplir une activité, une tâche.",
+   "image": "Tell + personne. Make = on obtient quelque chose qui n'existait pas ; do = on effectue une tâche.",
+   "french": "« Dire » et « faire » couvrent chacun deux verbes. D'où *He said me*, *Tell me what you said*… et *do a mistake*, *make my homework*. Beaucoup de ces combinaisons sont à mémoriser en bloc.",
+   "examples": [
+    [
+     "She told me the truth.",
+     "tell + personne"
+    ],
+    [
+     "She said (that) she was tired.",
+     "say + contenu"
+    ],
+    [
+     "make a mistake, make a decision, make money",
+     "créer un résultat"
+    ],
+    [
+     "do your homework, do the shopping, do a job",
+     "accomplir"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Il m'a dit qu'il était malade.",
+     "o": [
+      "He told me he was ill.",
+      "He said me he was ill.",
+      "He told he was ill to me."
+     ],
+     "r": [
+      "Tell est suivi directement du destinataire ; say ne l'accepte pas.",
+      "Say et tell s'emploient indifféremment avec me.",
+      "Le destinataire se met toujours à la fin avec to."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "J'ai fait une erreur.",
+     "o": [
+      "I made a mistake.",
+      "I did a mistake.",
+      "I did an error."
+     ],
+     "r": [
+      "Make + mistake (on produit un résultat) : collocation fixe.",
+      "Do s'utilise pour toutes les actions.",
+      "Error s'utilise avec do."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Tu as fait tes devoirs ?",
+     "o": [
+      "Have you done your homework?",
+      "Have you made your homework?",
+      "Have you made your homeworks?"
+     ],
+     "r": [
+      "Homework est une tâche à accomplir : do (et indénombrable).",
+      "Make s'utilise pour le travail.",
+      "Homework prend -s au pluriel."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Qu'est-ce qu'elle a dit ?",
+     "o": [
+      "What did she say?",
+      "What did she tell?",
+      "What did she said?"
+     ],
+     "r": [
+      "Pas de destinataire : say ; et la base après did.",
+      "Tell s'utilise sans destinataire.",
+      "Il faut garder le prétérit après did."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Dis-moi la vérité.",
+     "a": [
+      "Tell me the truth."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il faut prendre une décision.",
+     "a": [
+      "We need to make a decision.",
+      "We have to make a decision.",
+      "We must make a decision."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "used-to",
+   "level": "b1",
+   "cat": "Les temps",
+   "title": "Used to, be used to, get used to",
+   "units": [],
+   "logic": "**Used to + base** = une habitude ou un état **passé** qui n'existe plus (I used to smoke). **Be used to + -ing / nom** = être **habitué** à quelque chose. **Get used to + -ing** = **s'habituer**. Dans les deux derniers, to est une préposition, donc -ing.",
+   "image": "used to do = l'ancien temps. be used to doing = c'est devenu normal pour moi. get used to doing = ça le devient.",
+   "french": "« Avoir l'habitude de » peut vouloir dire les deux en français ! « J'avais l'habitude de courir » = I used to run. « J'ai l'habitude de courir » (ça ne me dérange pas) = I'm used to running. Le présent *I use to* n'existe pas.",
+   "examples": [
+    [
+     "I used to live in Paris.",
+     "avant, plus maintenant"
+    ],
+    [
+     "Did you use to play football?",
+     "question : use sans d"
+    ],
+    [
+     "I'm used to working at night.",
+     "j'ai l'habitude"
+    ],
+    [
+     "You'll get used to it.",
+     "tu t'y habitueras"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Avant, je fumais.",
+     "o": [
+      "I used to smoke.",
+      "I was used to smoke.",
+      "I use to smoke."
+     ],
+     "r": [
+      "Habitude passée terminée : used to + base.",
+      "Be used to + base pour une habitude passée.",
+      "Use to au présent pour les habitudes."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "J'ai l'habitude de me lever tôt (ça ne me dérange pas).",
+     "o": [
+      "I'm used to getting up early.",
+      "I'm used to get up early.",
+      "I use to get up early."
+     ],
+     "r": [
+      "Être habitué = be used to, et to (préposition) est suivi de -ing.",
+      "Après to, toujours la base verbale.",
+      "Use to au présent signifie « avoir l'habitude »."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Tu t'habitueras au climat.",
+     "o": [
+      "You'll get used to the weather.",
+      "You'll use to the weather.",
+      "You'll be use to the weather."
+     ],
+     "r": [
+      "S'habituer = get used to + nom ou -ing.",
+      "Use to suffit au futur.",
+      "Be use to est la forme du futur."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Est-ce que tu habitais ici avant ?",
+     "o": [
+      "Did you use to live here?",
+      "Did you used to live here?",
+      "Were you used to live here?"
+     ],
+     "r": [
+      "Après did, la base : use to (sans d).",
+      "Used reste figé même après did.",
+      "Be used to forme la question de used to."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il n'y avait pas de supermarché ici avant.",
+     "a": [
+      "There didn't use to be a supermarket here.",
+      "There used to be no supermarket here.",
+      "There wasn't a supermarket here before."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je ne suis pas habitué à conduire à gauche.",
+     "a": [
+      "I'm not used to driving on the left.",
+      "I am not used to driving on the left."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "second-cond",
+   "level": "b1",
+   "cat": "Les constructions",
+   "title": "Le conditionnel irréel : if + prétérit, would",
+   "units": [],
+   "logic": "Pour une situation **imaginaire ou improbable** au présent ou au futur : **If + prétérit**, **would + base**. Le prétérit ne marque pas le passé : il marque la **distance avec la réalité**. On dit souvent **were** pour toutes les personnes : If I were you.",
+   "image": "Le prétérit éloigne : dans le temps pour un récit, de la réalité pour une hypothèse.",
+   "french": "« Si j'avais de l'argent, j'achèterais… » : la structure est la même qu'en français (imparfait + conditionnel), mais les francophones mettent souvent would des deux côtés : *If I would have money*. Jamais de would après if (sauf politesse : If you would follow me…).",
+   "examples": [
+    [
+     "If I had more time, I'd travel more.",
+     "irréel présent"
+    ],
+    [
+     "If I were you, I'd accept.",
+     "conseil"
+    ],
+    [
+     "What would you do if you won the lottery?",
+     "hypothèse"
+    ],
+    [
+     "I'd help you if I could.",
+     "could = would be able to"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Si j'étais riche, je ne travaillerais plus.",
+     "o": [
+      "If I were rich, I wouldn't work anymore.",
+      "If I would be rich, I wouldn't work anymore.",
+      "If I am rich, I won't work anymore."
+     ],
+     "r": [
+      "Hypothèse irréelle : if + prétérit (were), conséquence avec would.",
+      "Conditionnel français → would dans les deux parties.",
+      "Le présent suffit pour une hypothèse."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "À ta place, je l'appellerais.",
+     "o": [
+      "If I were you, I'd call her.",
+      "If I would be you, I'd call her.",
+      "At your place, I would call her."
+     ],
+     "r": [
+      "Formule fixe de conseil : If I were you + would.",
+      "At your place traduit « à ta place ».",
+      "Would se met dans les deux parties."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Qu'est-ce que tu ferais si tu perdais ton travail ?",
+     "o": [
+      "What would you do if you lost your job?",
+      "What would you do if you would lose your job?",
+      "What will you do if you lost your job?"
+     ],
+     "r": [
+      "Hypothèse : would dans la conséquence, prétérit après if.",
+      "Would dans les deux propositions.",
+      "Will avec un prétérit après if."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "S'il pleut demain, on restera à la maison. (assez probable)",
+     "o": [
+      "If it rains tomorrow, we'll stay at home.",
+      "If it rained tomorrow, we'll stay at home.",
+      "If it would rain tomorrow, we'd stay at home."
+     ],
+     "r": [
+      "Situation réellement possible : if + présent, will.",
+      "Tomorrow impose le prétérit après if.",
+      "Would après if pour le futur."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Si j'avais le temps, je t'aiderais.",
+     "a": [
+      "If I had time, I'd help you.",
+      "If I had the time, I'd help you.",
+      "If I had time, I would help you.",
+      "If I had the time, I would help you."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je serais content si tu venais.",
+     "a": [
+      "I'd be happy if you came.",
+      "I would be happy if you came.",
+      "I'd be glad if you came."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "passive",
+   "level": "b1",
+   "cat": "Les constructions",
+   "title": "Le passif",
+   "units": [],
+   "logic": "**Be (au bon temps) + participe passé**. On l'utilise quand l'**auteur** de l'action est inconnu, évident ou sans importance, ou pour mettre l'objet en avant. L'auteur, s'il est utile, arrive avec **by**.",
+   "image": "Le passif retourne la caméra : on filme celui qui subit l'action.",
+   "french": "Le français utilise souvent « on » là où l'anglais met un passif : « On m'a volé mon vélo » = My bike was stolen. « On parle anglais ici » = English is spoken here. Traduire « on » par *one* sonne très formel.",
+   "examples": [
+    [
+     "My bike was stolen.",
+     "on m'a volé"
+    ],
+    [
+     "English is spoken here.",
+     "on parle"
+    ],
+    [
+     "The bridge was built in 1890.",
+     "auteur peu important"
+    ],
+    [
+     "I was told to wait.",
+     "on m'a dit"
+    ],
+    [
+     "The film was directed by Nolan.",
+     "by + auteur"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "On m'a volé mon portefeuille.",
+     "o": [
+      "My wallet was stolen.",
+      "One stole my wallet.",
+      "My wallet has stolen."
+     ],
+     "r": [
+      "Auteur inconnu : passif (be + participe).",
+      "« On » se traduit par one.",
+      "Le present perfect actif suffit."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "On m'a dit d'attendre ici.",
+     "o": [
+      "I was told to wait here.",
+      "It was told me to wait here.",
+      "They said me to wait here."
+     ],
+     "r": [
+      "Le destinataire devient sujet du passif : I was told.",
+      "Comme en français, le passif commence par it.",
+      "Say accepte un destinataire direct."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "La réunion a été annulée.",
+     "o": [
+      "The meeting has been cancelled.",
+      "The meeting has cancelled.",
+      "The meeting is cancel."
+     ],
+     "r": [
+      "Passif au present perfect : has been + participe.",
+      "Cancel est intransitif, pas besoin de be.",
+      "Be + base forme le passif."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Ce pont est en train d'être réparé.",
+     "o": [
+      "This bridge is being repaired.",
+      "This bridge is repairing.",
+      "This bridge is been repaired."
+     ],
+     "r": [
+      "Passif en cours : is being + participe.",
+      "Le continu actif a un sens passif.",
+      "Is been forme le passif continu."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Ce roman a été écrit en 1950.",
+     "a": [
+      "This novel was written in 1950."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "On parle français au Québec.",
+     "a": [
+      "French is spoken in Quebec.",
+      "French is spoken in Québec.",
+      "They speak French in Quebec.",
+      "People speak French in Quebec."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reported",
+   "level": "b1",
+   "cat": "Les constructions",
+   "title": "Le discours rapporté",
+   "units": [],
+   "logic": "Quand on rapporte des paroles avec un verbe au passé (said, told), on **recule d'un temps** : présent → prétérit, will → would, prétérit/present perfect → past perfect. Les questions rapportées gardent l'**ordre affirmatif** (sujet + verbe) et perdent do/did.",
+   "image": "Tout glisse d'une marche vers le passé, parce que les paroles sont maintenant derrière nous.",
+   "french": "Le français fait la même concordance (« il a dit qu'il viendrait »). Les vrais pièges : *He said me* (→ told me) et l'inversion dans la question rapportée : *She asked where was the station* (→ where the station was).",
+   "examples": [
+    [
+     "\"I'm tired.\" → She said she was tired.",
+     "présent → prétérit"
+    ],
+    [
+     "\"I'll call.\" → He said he would call.",
+     "will → would"
+    ],
+    [
+     "\"Where do you live?\" → He asked me where I lived.",
+     "ordre affirmatif"
+    ],
+    [
+     "\"Do you like it?\" → She asked if I liked it.",
+     "if / whether"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Il m'a demandé où j'habitais.",
+     "o": [
+      "He asked me where I lived.",
+      "He asked me where did I live.",
+      "He asked me where do I live."
+     ],
+     "r": [
+      "Question rapportée : ordre affirmatif, pas d'auxiliaire do.",
+      "On garde la forme de question avec did.",
+      "On garde la question telle qu'elle a été posée."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Elle a dit qu'elle viendrait.",
+     "o": [
+      "She said she would come.",
+      "She said she will come.",
+      "She told she would come."
+     ],
+     "r": [
+      "Concordance : will recule en would ; say sans destinataire.",
+      "Will reste will dans le discours rapporté.",
+      "Tell s'utilise sans destinataire."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Je lui ai demandé s'il était prêt.",
+     "o": [
+      "I asked him if he was ready.",
+      "I asked him was he ready.",
+      "I asked to him if he was ready."
+     ],
+     "r": [
+      "Question fermée rapportée : if/whether + ordre affirmatif.",
+      "On inverse le verbe be dans la question rapportée.",
+      "Ask est suivi de to + personne."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Il nous a dit de nous asseoir.",
+     "o": [
+      "He told us to sit down.",
+      "He said us to sit down.",
+      "He told us that we sit down."
+     ],
+     "r": [
+      "Ordre rapporté : tell + personne + to + base.",
+      "Say + personne + to.",
+      "Tell + that + présent."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Elle m'a dit qu'elle était fatiguée.",
+     "a": [
+      "She told me she was tired.",
+      "She told me that she was tired.",
+      "She said she was tired."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il m'a demandé ce que je voulais.",
+     "a": [
+      "He asked me what I wanted."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deduction",
+   "level": "b1",
+   "cat": "Les modaux",
+   "title": "Déduire : must be, can't be, might be",
+   "units": [],
+   "logic": "Pour exprimer une **certitude logique** : **must** (sûr que oui), **can't** (sûr que non), **might / may / could** (possible). Au passé : **must have done**, **can't have done**, **might have done**.",
+   "image": "Une échelle de certitude : must (95 %) … might (50 %) … can't (5 %).",
+   "french": "« Il doit être fatigué » se traduit bien par must. Mais le contraire, « il ne doit pas être chez lui » (= sûrement pas), se dit **can't**, pas *mustn't* (qui est une interdiction).",
+   "examples": [
+    [
+     "She must be tired.",
+     "j'en suis presque sûr"
+    ],
+    [
+     "He can't be at home, the lights are off.",
+     "impossible"
+    ],
+    [
+     "They might be late.",
+     "possible"
+    ],
+    [
+     "You must have been surprised.",
+     "déduction au passé"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "(Il ne répond pas) Il ne doit pas être chez lui.",
+     "o": [
+      "He can't be at home.",
+      "He mustn't be at home.",
+      "He doesn't must be at home."
+     ],
+     "r": [
+      "Certitude négative : can't (mustn't exprime l'interdiction).",
+      "Mustn't est la négation logique de must.",
+      "Doesn't must forme la déduction négative."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Tu as dû être déçu.",
+     "o": [
+      "You must have been disappointed.",
+      "You must be disappointed yesterday.",
+      "You had to be disappointed."
+     ],
+     "r": [
+      "Déduction sur le passé : must have + participe.",
+      "Must + base suivi d'un repère passé.",
+      "Had to est le passé de must, même pour une déduction."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Elle est peut-être dans le bus.",
+     "o": [
+      "She might be on the bus.",
+      "She must be on the bus.",
+      "She can be on the bus."
+     ],
+     "r": [
+      "Simple possibilité : might / may / could.",
+      "Must exprime la possibilité.",
+      "Can exprime une possibilité ponctuelle."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Ce n'est pas possible qu'il ait oublié.",
+     "o": [
+      "He can't have forgotten.",
+      "He mustn't have forgotten.",
+      "He can't forget."
+     ],
+     "r": [
+      "Impossibilité logique sur le passé : can't have + participe.",
+      "Mustn't have est la forme négative.",
+      "Can't + base suffit pour le passé."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Ils ont dû se perdre.",
+     "a": [
+      "They must have got lost.",
+      "They must have gotten lost."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il se peut qu'il pleuve ce soir.",
+     "a": [
+      "It might rain tonight.",
+      "It may rain tonight.",
+      "It could rain tonight."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indirect-q",
+   "level": "b1",
+   "cat": "Les constructions",
+   "title": "Questions indirectes et polies",
+   "units": [],
+   "logic": "Après **Do you know…, Can you tell me…, I wonder…, I don't know…**, la question perd sa forme interrogative : **ordre affirmatif** (sujet + verbe) et **pas de do/does/did**.",
+   "image": "La vraie question est déjà posée par « Do you know » ; la suite redevient une phrase normale.",
+   "french": "« Savez-vous où est la gare ? » invite à garder l'inversion : *Do you know where is the station?* Très fréquent même à un bon niveau, et immédiatement repérable.",
+   "examples": [
+    [
+     "Do you know where the station is?",
+     "pas *where is*"
+    ],
+    [
+     "Can you tell me what time it starts?",
+     "pas *does it start*"
+    ],
+    [
+     "I wonder why she left.",
+     "pas *why did she leave*"
+    ],
+    [
+     "I don't know if he's coming.",
+     "if = si"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Savez-vous où se trouve la gare ?",
+     "o": [
+      "Do you know where the station is?",
+      "Do you know where is the station?",
+      "Do you know where does the station is?"
+     ],
+     "r": [
+      "Question indirecte : ordre affirmatif (sujet + verbe).",
+      "On garde l'inversion de la question directe.",
+      "Il faut does pour marquer la question."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Pouvez-vous me dire à quelle heure ça commence ?",
+     "o": [
+      "Can you tell me what time it starts?",
+      "Can you tell me what time does it start?",
+      "Can you tell me what time starts it?"
+     ],
+     "r": [
+      "Dans une question indirecte, pas d'auxiliaire do et ordre sujet + verbe.",
+      "Does reste obligatoire avec what time.",
+      "On inverse comme en français."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Je me demande pourquoi elle est partie.",
+     "o": [
+      "I wonder why she left.",
+      "I wonder why did she leave.",
+      "I wonder why she did leave?"
+     ],
+     "r": [
+      "Question indirecte : ordre affirmatif, pas de did.",
+      "Wonder exige la forme interrogative.",
+      "Did + base pour insister, avec un point d'interrogation."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Tu sais s'il vient ?",
+     "o": [
+      "Do you know if he's coming?",
+      "Do you know is he coming?",
+      "Do you know that he's coming?"
+     ],
+     "r": [
+      "Question fermée indirecte : if/whether + ordre affirmatif.",
+      "On inverse be dans une question.",
+      "That traduit « si »."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je ne sais pas où il habite.",
+     "a": [
+      "I don't know where he lives.",
+      "I do not know where he lives."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Pourriez-vous me dire combien ça coûte ?",
+     "a": [
+      "Could you tell me how much it costs?",
+      "Could you tell me how much it is?",
+      "Can you tell me how much it costs?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "past-perfect",
+   "level": "b2",
+   "cat": "Les temps",
+   "title": "Le past perfect : l'antériorité",
+   "units": [],
+   "logic": "**Had + participe passé** situe une action **avant** un autre moment du passé. Il est indispensable quand l'ordre n'est pas évident ; inutile quand les actions s'enchaînent dans l'ordre du récit.",
+   "image": "Le passé du passé : on recule encore d'un cran depuis le moment raconté.",
+   "french": "C'est le plus-que-parfait (« il **était parti** quand je suis arrivé »). L'erreur vient surtout de l'oubli : *When I arrived, he left* veut dire qu'il est parti **à mon arrivée**, pas avant.",
+   "examples": [
+    [
+     "When I arrived, he had left.",
+     "il était déjà parti"
+    ],
+    [
+     "When I arrived, he left.",
+     "il est parti à ce moment"
+    ],
+    [
+     "I'd never seen snow before that trip.",
+     "expérience antérieure"
+    ],
+    [
+     "She was tired because she hadn't slept.",
+     "cause antérieure"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Quand je suis arrivé à la gare, le train était déjà parti.",
+     "o": [
+      "When I got to the station, the train had already left.",
+      "When I got to the station, the train already left.",
+      "When I got to the station, the train has already left."
+     ],
+     "r": [
+      "Le départ précède l'arrivée dans le passé : past perfect.",
+      "Already suffit à marquer l'antériorité.",
+      "Present perfect avec already."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Je n'avais jamais mangé de sushi avant ce voyage.",
+     "o": [
+      "I had never eaten sushi before that trip.",
+      "I never ate sushi before that trip.",
+      "I have never eaten sushi before that trip."
+     ],
+     "r": [
+      "Expérience mesurée jusqu'à un moment passé : past perfect.",
+      "Never impose le prétérit simple.",
+      "Never impose le present perfect."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Elle était fatiguée parce qu'elle avait travaillé toute la nuit.",
+     "o": [
+      "She was tired because she had worked all night.",
+      "She was tired because she has worked all night.",
+      "She was tired because she worked all night since."
+     ],
+     "r": [
+      "Cause antérieure au moment passé décrit : past perfect.",
+      "Present perfect pour la durée.",
+      "Since marque l'antériorité."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Il a ouvert la porte, est entré et s'est assis.",
+     "o": [
+      "He opened the door, came in and sat down.",
+      "He had opened the door, had come in and had sat down.",
+      "He opened the door, had come in and sat down."
+     ],
+     "r": [
+      "Actions racontées dans l'ordre : prétérit simple suffit.",
+      "Une suite d'actions passées exige le past perfect.",
+      "On alterne pour varier."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Il avait déjà mangé quand je suis arrivé.",
+     "a": [
+      "He had already eaten when I arrived.",
+      "He'd already eaten when I arrived.",
+      "He had already eaten when I got there."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je ne l'avais jamais vu avant.",
+     "a": [
+      "I had never seen him before.",
+      "I'd never seen him before."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "third-cond",
+   "level": "b2",
+   "cat": "Les constructions",
+   "title": "Le regret : if + had done, would have done",
+   "units": [],
+   "logic": "Pour imaginer un **passé différent** : **If + past perfect**, **would have + participe**. Pour un passé imaginaire avec une conséquence **présente** (conditionnel mixte) : If + past perfect, would + base.",
+   "image": "On recule d'un cran de plus que l'irréel présent : had pour la condition, have dans la conséquence.",
+   "french": "« Si j'avais su, je serais venu » : plus-que-parfait + conditionnel passé, la structure est parallèle. Le piège est de mettre would après if (*If I would have known*), très répandu à l'oral américain mais considéré comme fautif.",
+   "examples": [
+    [
+     "If I had known, I would have come.",
+     "passé irréel"
+    ],
+    [
+     "If she hadn't missed the bus, she wouldn't have been late.",
+     "négatif"
+    ],
+    [
+     "If I'd studied medicine, I'd be a doctor now.",
+     "mixte : conséquence actuelle"
+    ],
+    [
+     "I would have called you if I'd had your number.",
+     "ordre inversé"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Si j'avais su, je serais venu.",
+     "o": [
+      "If I had known, I would have come.",
+      "If I would have known, I would have come.",
+      "If I knew, I would come."
+     ],
+     "r": [
+      "Passé irréel : if + past perfect, would have + participe.",
+      "Would have dans les deux parties.",
+      "Le prétérit suffit pour le passé."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Si j'avais accepté ce poste, je vivrais à Londres aujourd'hui.",
+     "o": [
+      "If I had accepted that job, I would live in London now.",
+      "If I accepted that job, I would have lived in London now.",
+      "If I would have accepted that job, I would live in London now."
+     ],
+     "r": [
+      "Condition passée (had accepted), conséquence présente (would + base) : conditionnel mixte.",
+      "Le prétérit pour la condition et would have pour le présent.",
+      "Would have après if, puis would."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "On aurait gagné si tu avais joué.",
+     "o": [
+      "We would have won if you had played.",
+      "We would win if you had played.",
+      "We would have won if you would have played."
+     ],
+     "r": [
+      "Résultat passé imaginaire : would have + participe ; if + had.",
+      "Would + base pour un résultat passé.",
+      "Would have des deux côtés."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "S'il n'avait pas plu, nous serions sortis.",
+     "o": [
+      "If it hadn't rained, we would have gone out.",
+      "If it didn't rain, we would go out.",
+      "If it hadn't rained, we would go out yesterday."
+     ],
+     "r": [
+      "Passé irréel : had + participe, would have + participe.",
+      "Le prétérit suffit après if.",
+      "Would + base avec yesterday."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Si tu m'avais appelé, je t'aurais aidé.",
+     "a": [
+      "If you had called me, I would have helped you.",
+      "If you'd called me, I'd have helped you.",
+      "If you had called me, I'd have helped you.",
+      "If you'd called me, I would have helped you."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je ne serais pas venu si j'avais su.",
+     "a": [
+      "I wouldn't have come if I had known.",
+      "I wouldn't have come if I'd known.",
+      "I would not have come if I had known."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wish",
+   "level": "b2",
+   "cat": "Les constructions",
+   "title": "Wish et if only : regretter",
+   "units": [],
+   "logic": "Regret sur le **présent** : wish + **prétérit** (I wish I had more time). Regret sur le **passé** : wish + **past perfect** (I wish I had studied). Agacement ou souhait de changement chez quelqu'un : wish + **would** (I wish you would stop).",
+   "image": "Comme le conditionnel irréel : on recule d'un temps pour marquer que ce n'est pas la réalité.",
+   "french": "« J'aimerais avoir plus de temps », « Si seulement j'étais venu » : le français utilise le conditionnel ou le plus-que-parfait. Pièges : *I wish I would have…*, *I wish I have…*, et confondre wish (regret) avec hope (espoir réaliste).",
+   "examples": [
+    [
+     "I wish I spoke Spanish.",
+     "je regrette de ne pas parler"
+    ],
+    [
+     "I wish I had listened to you.",
+     "regret passé"
+    ],
+    [
+     "If only I could stay longer.",
+     "si seulement"
+    ],
+    [
+     "I wish you would stop interrupting.",
+     "agacement"
+    ],
+    [
+     "I hope you get the job.",
+     "espoir réaliste : hope"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "J'aimerais savoir parler japonais.",
+     "o": [
+      "I wish I could speak Japanese.",
+      "I wish I can speak Japanese.",
+      "I hope I could speak Japanese."
+     ],
+     "r": [
+      "Regret présent : wish + prétérit (could).",
+      "Wish + présent pour un souhait présent.",
+      "Hope exprime un regret."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Je regrette de ne pas être venu.",
+     "o": [
+      "I wish I had come.",
+      "I wish I came.",
+      "I wish I would have come."
+     ],
+     "r": [
+      "Regret sur le passé : wish + past perfect.",
+      "Wish + prétérit pour le passé.",
+      "Wish + would have pour le passé."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "J'espère que tu vas bien.",
+     "o": [
+      "I hope you're well.",
+      "I wish you're well.",
+      "I wish you were well."
+     ],
+     "r": [
+      "Souhait réaliste : hope + présent.",
+      "Wish sert pour tous les souhaits.",
+      "Wish + prétérit pour souhaiter quelque chose de possible."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Si seulement il arrêtait de se plaindre !",
+     "o": [
+      "I wish he would stop complaining!",
+      "I wish he stops complaining!",
+      "I wish he will stop complaining!"
+     ],
+     "r": [
+      "Agacement face au comportement de quelqu'un : wish + would.",
+      "Wish + présent pour une action future.",
+      "Will pour un futur souhaité."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "J'aimerais habiter près de la mer.",
+     "a": [
+      "I wish I lived near the sea.",
+      "I wish I lived by the sea.",
+      "I'd like to live near the sea.",
+      "I would like to live near the sea."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Si seulement je l'avais écouté !",
+     "a": [
+      "If only I had listened to him!",
+      "If only I'd listened to him!",
+      "I wish I had listened to him!",
+      "I wish I'd listened to him!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "causative",
+   "level": "b2",
+   "cat": "Les constructions",
+   "title": "Faire faire : have something done",
+   "units": [],
+   "logic": "Quand quelqu'un d'autre fait l'action pour toi (un service) : **have / get + objet + participe passé**. Pour **faire faire à quelqu'un** : **make + personne + base** (obliger) ou **have + personne + base** (demander).",
+   "image": "Have your hair cut : les cheveux subissent l'action (participe), un professionnel la réalise.",
+   "french": "« Je me suis fait couper les cheveux » se calque en *I cut my hair* (= je les ai coupés moi-même !) ou *I made cut my hair*. Et « faire faire » donne *make do*, qui n'a pas ce sens.",
+   "examples": [
+    [
+     "I had my hair cut.",
+     "chez le coiffeur"
+    ],
+    [
+     "We're getting the kitchen repainted.",
+     "par des artisans"
+    ],
+    [
+     "She had her phone stolen.",
+     "elle s'est fait voler"
+    ],
+    [
+     "My boss made me stay late.",
+     "obliger"
+    ],
+    [
+     "I'll have him call you.",
+     "demander à quelqu'un"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "Je me suis fait couper les cheveux.",
+     "o": [
+      "I had my hair cut.",
+      "I cut my hair.",
+      "I made cut my hair."
+     ],
+     "r": [
+      "Service rendu par quelqu'un : have + objet + participe.",
+      "Le verbe pronominal français se traduit par le verbe simple.",
+      "Make + base = faire faire."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Il nous a fait attendre une heure.",
+     "o": [
+      "He made us wait for an hour.",
+      "He made us to wait for an hour.",
+      "He had us waited for an hour."
+     ],
+     "r": [
+      "Obliger quelqu'un : make + personne + base (sans to).",
+      "Make est suivi de to comme force.",
+      "Have + personne + participe."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "On va faire réparer la voiture.",
+     "o": [
+      "We're going to have the car repaired.",
+      "We're going to repair the car.",
+      "We're going to make repair the car."
+     ],
+     "r": [
+      "Service : have + objet + participe passé.",
+      "Le sens est le même sans have.",
+      "Make + base pour un service."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Elle s'est fait voler son sac.",
+     "o": [
+      "She had her bag stolen.",
+      "She stole her bag.",
+      "She was stolen her bag."
+     ],
+     "r": [
+      "Have + objet + participe pour ce qu'on subit.",
+      "Le pronominal français disparaît en anglais.",
+      "Le passif avec la personne comme sujet."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Je dois faire vérifier mes yeux.",
+     "a": [
+      "I need to have my eyes checked.",
+      "I have to have my eyes checked.",
+      "I need to get my eyes checked.",
+      "I have to get my eyes checked."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Ce film m'a fait pleurer.",
+     "a": [
+      "That film made me cry.",
+      "This film made me cry.",
+      "That movie made me cry.",
+      "This movie made me cry."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "modals-past",
+   "level": "b2",
+   "cat": "Les modaux",
+   "title": "Should have, could have : le passé des modaux",
+   "units": [],
+   "logic": "Modal + **have + participe** parle du passé : **should have** = reproche ou regret (ce qui aurait été bien), **could have** = possibilité non réalisée, **might have** = hypothèse, **needn't have** = c'était inutile (mais on l'a fait).",
+   "image": "Le modal donne la nuance, have + participe recule la scène dans le passé.",
+   "french": "« J'aurais dû », « tu aurais pu » : le français conjugue le modal. L'anglais ne le peut pas (*I should had*, *I shoulded*), il met le passé sur le verbe qui suit avec have. À l'oral, should've / could've sonnent « should of », d'où cette faute d'orthographe chez les natifs eux-mêmes.",
+   "examples": [
+    [
+     "You should have told me.",
+     "tu aurais dû"
+    ],
+    [
+     "I could have been killed!",
+     "j'aurais pu"
+    ],
+    [
+     "She might have missed the train.",
+     "peut-être"
+    ],
+    [
+     "You needn't have brought a gift.",
+     "ce n'était pas nécessaire"
+    ]
+   ],
+   "diag": [
+    {
+     "t": "why",
+     "q": "J'aurais dû partir plus tôt.",
+     "o": [
+      "I should have left earlier.",
+      "I should leave earlier.",
+      "I had should leave earlier."
+     ],
+     "r": [
+      "Regret sur le passé : should have + participe.",
+      "Should suffit, le contexte indique le passé.",
+      "On met le modal au passé avec had."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Tu aurais pu me prévenir !",
+     "o": [
+      "You could have warned me!",
+      "You could warn me!",
+      "You can have warned me!"
+     ],
+     "r": [
+      "Possibilité passée non réalisée (reproche) : could have + participe.",
+      "Could est déjà le passé de can.",
+      "Can have + participe exprime le passé."
+     ]
+    }
+   ],
+   "drill": [
+    {
+     "t": "why",
+     "q": "Il a peut-être oublié.",
+     "o": [
+      "He might have forgotten.",
+      "He might forgot.",
+      "He might forget yesterday."
+     ],
+     "r": [
+      "Hypothèse sur le passé : might have + participe.",
+      "Might + prétérit pour le passé.",
+      "Might + base + repère passé."
+     ]
+    },
+    {
+     "t": "why",
+     "q": "Ce n'était pas la peine de venir (tu es venu pour rien).",
+     "o": [
+      "You needn't have come.",
+      "You didn't need come.",
+      "You mustn't have come."
+     ],
+     "r": [
+      "Action faite mais inutile : needn't have + participe.",
+      "Didn't need + base exprime la même idée.",
+      "Mustn't have = ce n'était pas nécessaire."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Nous aurions dû réserver.",
+     "a": [
+      "We should have booked.",
+      "We should've booked.",
+      "We should have made a reservation.",
+      "We should have booked a table."
+     ]
+    },
+    {
+     "t": "tr",
+     "fr": "Elle aurait pu gagner.",
+     "a": [
+      "She could have won.",
+      "She could've won."
+     ]
+    }
+   ]
+  }
+ ]
+}

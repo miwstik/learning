@@ -12,6 +12,7 @@ import { renderUnit, renderStep } from './ui/screens/unit.js';
 import { renderChest } from './ui/screens/chest.js';
 import { renderAtelier } from './ui/screens/atelier.js';
 import { renderJournal, applyLook } from './ui/screens/journal.js';
+import { renderWhy, renderPoint } from './ui/screens/grammar.js';
 
 const TABS = [
   ['#/', 'compass', 'Cap'],
@@ -25,7 +26,7 @@ const view = () => $('#view');
 
 function setTab(hash) {
   const base = '#/' + (hash.split('/')[1] ?? '');
-  const active = base === '#/unite' ? '#/carte' : base;
+  const active = base === '#/unite' || base === '#/pourquoi' ? '#/carte' : base;
   $$('#tabs a').forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === active ? 'page' : 'false'));
 }
 
@@ -46,7 +47,7 @@ async function boot() {
   mount($('#tabs'), html`${TABS.map(([href, ic, label]) => html`<a href="${href}">${icon(ic)}<span>${label}</span></a>`)}`);
   try {
     await Promise.all([C.loadCurriculum(), loadState()]);
-    await C.loadAllLevels();
+    await Promise.all([C.loadAllLevels(), C.loadGrammar()]);
   } catch (e) {
     mount(view(), html`<section class="page"><h1 class="display">Avarie !</h1><p>Le contenu n'a pas pu être chargé (${e.message}). Vérifie ta connexion lors du premier lancement, puis recharge.</p></section>`);
     return;
@@ -58,6 +59,8 @@ async function boot() {
   route('/carte', screen(v => renderMap(v)));
   route('/unite/:id', screen((v, p) => renderUnit(v, p.id)));
   route('/unite/:id/:step', screen((v, p) => renderStep(v, p.id, p.step)));
+  route('/pourquoi', screen(v => renderWhy(v)));
+  route('/pourquoi/:id', screen((v, p) => renderPoint(v, p.id)));
   route('/coffre', screen(v => renderChest(v)));
   route('/atelier', screen(v => renderAtelier(v)));
   route('/journal', screen(v => renderJournal(v)));

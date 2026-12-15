@@ -8,7 +8,8 @@ import { streak, dayKey, summary } from '../../core/stats.js';
 import { DAY } from '../../core/fsrs.js';
 import * as C from '../../services/content.js';
 import { state, setSettings } from '../../services/state.js';
-import { session, setSession, nextBlockIndex, dueCards, reefList, startReview, startReefs, startListening, startSpeaking, startExam, stepLabel } from '../flows.js';
+import { session, setSession, nextBlockIndex, dueCards, reefList, startReview, startReefs, startListening, startSpeaking, startExam, stepLabel, startDiagnostic, pendingDiagnostic, diagnosticSize } from '../flows.js';
+import { studyQueue } from '../../core/grammar.js';
 import { go } from '../router.js';
 
 const DURATIONS = [10, 20, 30, 45, null];
@@ -32,6 +33,7 @@ const KIND = {
   review: { icon: 'chest', label: b => `Révisions · ${plural(b.count, 'carte')}` },
   reefs: { icon: 'reef', label: b => `Récifs · ${plural(b.count, 'erreur')} à retravailler` },
   step: { icon: 'anchor', label: b => `${C.outline(b.unit)?.en} · ${stepLabel(b.step)}` },
+  grammar: { icon: 'key', label: b => `Le pourquoi · ${C.getPoint(b.point)?.title ?? ''}` },
   exam: { icon: 'seal', label: b => `Examen de fin de niveau ${b.level.toUpperCase()}` },
   listen: { icon: 'ear', label: () => 'Dictées de phrases natives' },
   speak: { icon: 'mic', label: () => 'Shadowing : répéter à voix haute' },
@@ -43,7 +45,8 @@ function plan(minutes) {
   const step = target.type === 'unit' ? nextStep(state.progress, target.unit) : null;
   const reefs = reefList().filter(e => Date.now() - e.last > 2 * 3600_000).length;
   const listening = Object.keys(state.cards).length > 0;
-  return buildSession({ minutes, due: dueCards().length, reefs, target, step, listening });
+  const grammar = state.grammar.diagDone ? studyQueue(C.getGrammar(), state.grammar.points)[0]?.point.id ?? null : null;
+  return buildSession({ minutes, due: dueCards().length, reefs, target, step, listening, grammar });
 }
 
 export function renderToday(view) {
@@ -78,6 +81,7 @@ export function renderToday(view) {
         <div class="strip-item">${icon('reef')}<b>${reefs}</b><small>récifs</small></div>
       </div>
 
+      ${state.grammar.diagDone ? '' : diagCard()}
       ${first ? welcome() : ''}
       ${session.blocks.length ? running() : chooser()}
 
@@ -94,12 +98,25 @@ export function renderToday(view) {
 
   if (!session.blocks.length) bindChooser(view);
   else bindRunning(view);
+  const d = $('[data-diag]', view);
+  if (d) d.onclick = () => startDiagnostic(() => (state.grammar.diagDone ? go('#/pourquoi') : renderToday(view)));
+}
+
+function diagCard() {
+  const total = diagnosticSize();
+  const left = pendingDiagnostic().length;
+  return html`<div class="paper-card diag-card">
+    <h2 class="hand-title">Tu as déjà des bases ?</h2>
+    <p>Le <b>diagnostic</b> repère, point de grammaire par point, ce que tu maîtrises, ce que tu fais bien <b>sans savoir pourquoi</b>, et les erreurs ancrées. Ta séance du jour commencera ensuite par ce qui compte le plus pour toi.</p>
+    ${left < total ? html`<p class="small muted">Il te reste ${left} questions sur ${total}.</p>` : html`<p class="small muted">${total} questions, 15 à 20 minutes, reprise possible.</p>`}
+    <div class="row"><button class="btn grow" data-diag>${left < total ? 'Reprendre' : 'Faire le diagnostic'} ${icon('next')}</button><a class="btn ghost small" href="#/pourquoi">En savoir plus</a></div>
+  </div>`;
 }
 
 function welcome() {
   return html`<div class="paper-card welcome">
     <h2 class="hand-title">Bienvenue à bord</h2>
-    <p>Ton parcours va de <b>zéro absolu</b> au niveau <b>C2</b>, île après île. Chaque unité suit le même cap :</p>
+    <p>Deux routes se complètent. <b>Les îles</b> mènent de zéro au C2, unité après unité ; <b>le pourquoi</b> explique la grammaire point par point. Si tu as déjà des bases, commence par le diagnostic ci-dessus. Chaque unité suit le même cap :</p>
     <ol class="small">
       <li><b>Vocabulaire</b> avec la prononciation US et UK,</li>
       <li><b>leçon</b> en français avec les pièges des francophones,</li>
@@ -164,6 +181,10 @@ function launch(i, view) {
   else if (b.kind === 'listen') startListening({ count: b.count, done: back }).then(r => { if (!r) skip(); });
   else if (b.kind === 'speak') startSpeaking({ count: b.count, done: back }).then(r => { if (!r) skip(); });
   else if (b.kind === 'exam') startExam(b.level, back);
+  else if (b.kind === 'grammar') {
+    session.returnTo = `why/${b.point}`;
+    go(`#/pourquoi/${b.point}`);
+  }
   else if (b.kind === 'step') {
     session.returnTo = `${b.unit}/${b.step}`;
     go(`#/unite/${b.unit}/${b.step}`);

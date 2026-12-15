@@ -236,7 +236,7 @@ body.in-player .tabbar { display: none; }
 
 /* ---------- Aujourd'hui ---------- */
 .hero {
-  position: relative; overflow: hidden; margin: 1rem 0 .9rem; padding: 1.3rem 1.2rem 1.2rem; border-radius: 28px; color: #fff;
+  display: block; position: relative; overflow: hidden; margin: 1rem 0 .9rem; padding: 1.3rem 1.2rem 1.2rem; border-radius: 28px; color: #fff;
   background: var(--hero); box-shadow: var(--shadow-lg);
 }
 .hero::after { content: ''; position: absolute; right: -60px; bottom: -80px; width: 220px; height: 220px; border-radius: 50%; background: rgba(255, 255, 255, .07); pointer-events: none; }
@@ -585,7 +585,7 @@ mark sup { color: var(--err-text); font-size: .65em; font-weight: 700; }
 .d-missing { color: var(--err-text); background: color-mix(in srgb, var(--err) 15%, transparent); border-radius: 4px; padding: 0 .2em; }
 .d-extra { color: var(--ink-3); text-decoration: line-through; }
 .expected b { font-size: 1.05rem; }
-.why { color: var(--ink-2); }
+p.why { color: var(--ink-2); }
 .after { color: var(--ink-2); font-size: .9rem; }
 
 /* Bilan d'une série */

@@ -1,6 +1,6 @@
 // Service worker : l'application fonctionne entièrement hors ligne après la première visite.
 // La liste SHELL et VERSION sont générées par tools/build-sw.mjs.
-const VERSION = '35b490b261';
+const VERSION = '4000bc43db';
 const SHELL = [
   "./",
   "index.html",

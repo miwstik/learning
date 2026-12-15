@@ -84,7 +84,7 @@ function overview(points, rec) {
     <section class="card">
       <div class="head-row"><h3 style="margin:0">${points.length} points de grammaire</h3><span class="small muted">après diagnostic</span></div>
       <div class="profile-bar">${STATUS_ORDER.filter(s => counts[s]).map(s => html`<i class="pb-${s}" style="flex:${counts[s]}"></i>`)}</div>
-      <div class="legend">${STATUS_ORDER.map(s => html`<span><i class="pb-${s}"></i>${counts[s]} ${STATUS[s].label.toLowerCase()}</span>`)}</div>
+      <div class="legend">${STATUS_ORDER.map(s => html`<span><i class="pb-${s}"></i>${STATUS[s].label} <b>${counts[s]}</b></span>`)}</div>
     </section>
     ${units.length ? html`<section class="card tinted">
       <h3>${icon('sparkle')} ${plural(units.length, 'unité')} à sauter</h3>
